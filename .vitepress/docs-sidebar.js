@@ -153,6 +153,18 @@ module.exports = [
       { text: 'REST API', link: '/docs/configuration/restdocs' },
       { text: 'WebSocket API', link: '/docs/configuration/websocket' },
       { text: 'API Token Generation', link: '/docs/configuration/apitokens' },
+      {
+        text: 'Agentic AI',
+        link: '/docs/configuration/agentic-ai/',
+        collapsed: true,
+        items: [
+          { text: 'Creating an API Token', link: '/docs/configuration/agentic-ai/api-token' },
+          { text: 'Storing the Token Securely', link: '/docs/configuration/agentic-ai/secure-storage' },
+          { text: 'Injecting the Token', link: '/docs/configuration/agentic-ai/harness' },
+          { text: 'Best Practices', link: '/docs/configuration/agentic-ai/best-practices' },
+          { text: 'Examples', link: '/docs/configuration/agentic-ai/examples' }
+        ]
+      },
       { text: 'Migration from openHAB 2', link: '/docs/configuration/migration/' }
     ]
   },
