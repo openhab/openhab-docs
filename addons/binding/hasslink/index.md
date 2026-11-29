@@ -4,6 +4,7 @@ label: Home Assistant Link
 title: Home Assistant Link - Bindings
 type: binding
 description: The Home Assistant Link binding (`hasslink`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
+logo: images/addons/hasslink.svg
 install: manual
 children:
 - - doc/filtering
@@ -21,6 +22,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Home Assistant Link Binding
+
+<AddonLogo />
 
 The Home Assistant Link binding (`hasslink`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
 
