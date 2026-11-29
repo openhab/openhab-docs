@@ -19,9 +19,13 @@ project.pbxproj
 .vscode
 
 # Built docs
+.prepare-docs-manifest
 .vuepress/thing-types.json
 /addons
 /docs
 vuepress
 
 .DS_Store
+
+# Website clone used by scripts/preview.rb
+/.website
