@@ -10,7 +10,9 @@
     "build-only": "vuepress build .",
     "build-preview": "npm run prepare-docs && npm run build-only",
     "preserve-preview": "npm run build-preview",
-    "serve-preview": "npx http-server vuepress --silent"
+    "serve-preview": "npx http-server vuepress --silent",
+    "preview": "ruby scripts/preview.rb dev",
+    "preview:build": "ruby scripts/preview.rb build"
   },
   "engines": {
     "node": ">=16.20.1 <17"

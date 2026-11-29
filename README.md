@@ -80,47 +80,28 @@ Here is an example of the syntax:
 <f7-icon f7="square_list" />
 ```
 
-### How to build the documentation locally
+### How to preview the documentation locally
 
-It is possible to build a preview version of the documentation on your local machine.
-The following software is required:
-
-- [`NodeJS = 16.20.1`](https://nodejs.org/en)
-- [`Ruby >= 3.3.11`](https://www.ruby-lang.org/en/)
-
-We recommend to use [Node Version Manager](https://github.com/nvm-sh/nvm) as well as [Ruby Version Manager](https://rvm.io/) to easily allow using multiple versions of NodeJS and Ruby for multiple projects.
-If you don't do that, you can simply start by only installing the above mentioned versions.
-
-When using `nvm` and/or `rvm`, setup the NodeJS and/or Ruby version:
+The documentation is published as part of the [openHAB website](https://github.com/openhab/openhab-website).
+To see your local changes (including uncommitted ones) exactly like they will be rendered on the website, you can build them with the website's build stack.
+This requires [NodeJS >= 24](https://nodejs.org/en), [Ruby >= 3.3.11](https://www.ruby-lang.org/en/) and Git:
 
 ```shell script
-nvm use
-rvm use
+npm run preview        # Start a development server that updates while you edit the docs
+npm run preview:build  # Build the static website and serve it
 ```
 
-If `nvm` and/or `rvm` complain about the required versions not being installed, you can install them as following:
+On the first run, the website is cloned into `.website` and its dependencies are installed; later runs update the clone.
+The preview is available under <http://localhost:5173/docs/> (development server) or <http://localhost:4173/docs/> (static build).
 
-```shell script
-nvm install 16.20.1
-rvm install ruby-3.3.11
-```
+Add-on documentation is only included if you have run `npm run fetch-external-content` before.
 
-Next, you can build & serve the documentation preview:
+The following environment variables are supported:
 
-```shell script
-npm install                     # This needs to be run once for initialization
-npm run fetch-external-content  # Optional: Fetch external content (add-ons, ecosystem, etc.) locally
-npm run serve-preview           # Build and serve the local preview
-```
+- `OH_WEBSITE_DIR`: use an existing checkout of the website (e.g. `../openhab-website`) instead of the `.website` clone, e.g. when working on both repositories
+- `OH_WEBSITE_REPO` and `OH_WEBSITE_REF`: clone the website from another repository and/or branch (defaults: `https://github.com/openhab/openhab-website` and `main`)
 
-The local preview is available under the following URLs:
-
-- <http://0.0.0.0:8080/docs>
-- <http://localhost:8080/docs>
-
-This will also allow you to preview how the page renders on different devices using the respective browser tools:
-
-![local preview](images/local-docu-preview.png)
+Use `--no-update` to skip updating the `.website` clone, e.g. `npm run preview -- --no-update`.
 
 ## So what are the other branches for?
 
@@ -148,14 +129,14 @@ We use a GitHub Actions workflow and a Ruby-based pipeline to automatically gath
   The script [fetch-external-content.rb](scripts/fetch-external-content.rb) pulls and clones external repositories (like openhab-distro, openhab-addons, openhab-webui, openhabian, mobile apps, etc.), fetches add-on descriptions and features XML, processes the markdown documentation, and populates the `addons` and `docs` folders.
 
 - **Documentation Preparation**:
-  The script [prepare-docs.rb](fscripts/prepare-docs.rb) processes the documentation directory, copies pages from `src` to `docs`, and handles placeholder pages.
+  The script [prepare-docs.rb](scripts/prepare-docs.rb) processes the documentation directory, copies pages from `src` to `docs`, and handles placeholder pages.
 
 These scripts are integrated into the [Update Final Branch Docs](.github/workflows/update_final_branch_docs.yml) GitHub Actions workflow.
 This workflow:
 
 1. Runs automatically on pushes to the `main` branch, or on a nightly cron schedule.
 1. Clones both the `main` and `final` branches.
-1. Runs the Ruby pipeline (`ruby scripts/fetch-external-content.rb` and `ruby scripts/prepare-docs.rb --no-clean --no-placeholders`).
+1. Runs the Ruby pipeline (`ruby scripts/fetch-external-content.rb` and `ruby scripts/prepare-docs.rb --no-placeholders`).
 1. Commits the updated documentation and assets to the `final` branch.
 
 Commits pushed to the `final` branch automatically trigger our website hosting service to redeploy the preview/next documentation.
