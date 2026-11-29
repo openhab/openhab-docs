@@ -4,6 +4,7 @@ label: XMPPClient
 title: XMPPClient - Bindings
 type: binding
 description: The XMPPClient binding provides support for sending and receiving XMPP (Jabber) messages.
+logo: images/addons/xmppclient.png
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.xmppclient/README.md
 meta:
@@ -16,6 +17,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # XMPPClient Binding
+
+<AddonLogo />
 
 The XMPPClient binding provides support for sending and receiving XMPP (Jabber) messages.
 

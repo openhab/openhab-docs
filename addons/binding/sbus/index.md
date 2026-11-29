@@ -4,6 +4,7 @@ label: Sbus
 title: Sbus - Bindings
 type: binding
 description: This binding integrates Sbus-compatible hardware with openHAB, allowing control and monitoring over UDP networks.
+logo: images/addons/sbus.png
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sbus/README.md
 meta:
@@ -16,6 +17,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Sbus Binding
+
+<AddonLogo />
 
 This binding integrates Sbus-compatible hardware with openHAB, allowing control and monitoring over UDP networks.
 Sbus is a protocol used for home automation that communicates via UDP broadcast messages.

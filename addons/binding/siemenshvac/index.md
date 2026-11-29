@@ -4,6 +4,7 @@ label: SiemensHVAC
 title: SiemensHVAC - Bindings
 type: binding
 description: This binding provides support for the Siemens HVAC controller ecosystem, and the Web Gateway interface OZW672.
+logo: images/addons/siemenshvac.png
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.siemenshvac/README.md
 meta:
@@ -16,6 +17,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # SiemensHVAC Binding
+
+<AddonLogo />
 
 This binding provides support for the Siemens HVAC controller ecosystem, and the Web Gateway interface OZW672.
 A typical system is composed of:

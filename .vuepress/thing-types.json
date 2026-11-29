@@ -11846,6 +11846,11 @@
   },
   {
     "bindingId": "zwave",
+    "id": "zwave:aeotec_ZWA050_00_000",
+    "label": "ZWA050 SmokeShield for Ei Smoke Detectors"
+  },
+  {
+    "bindingId": "zwave",
     "id": "zwave:aeotec_spirit_00_000",
     "label": "Spirit Thermostatic Valve"
   },
@@ -17953,6 +17958,11 @@
     "bindingId": "zwave",
     "id": "zwave:yale_yrl256_01_078",
     "label": "US2.0 CP2-5-3 Yale Real Living™ Z-Wave Module"
+  },
+  {
+    "bindingId": "zwave",
+    "id": "zwave:yale_yrm276_01_080",
+    "label": "YRM276 Yale Assure Lock for Andersen Patio Doors"
   },
   {
     "bindingId": "zwave",

@@ -4,6 +4,7 @@ label: Qolsys IQ
 title: Qolsys IQ - Bindings
 type: binding
 description: This binding directly controls a [Qolsys IQ](https://qolsys.com/security/) security panel.
+logo: images/addons/qolsysiq.png
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.qolsysiq/README.md
 meta:
@@ -16,6 +17,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Qolsys IQ Binding
+
+<AddonLogo />
 
 This binding directly controls a [Qolsys IQ](https://qolsys.com/security/) security panel.
 This allows for local monitoring of alarm and zone statuses as well as arming, disarming and triggering alarms.

@@ -4,6 +4,7 @@ label: Electrolux Appliance
 title: Electrolux Appliance - Bindings
 type: binding
 description: This is a binding for Electrolux appliances.
+logo: images/addons/electroluxappliance.png
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.electroluxappliance/README.md
 meta:
@@ -16,6 +17,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Electrolux Appliance Binding
+
+<AddonLogo />
 
 This is a binding for Electrolux appliances.
 
