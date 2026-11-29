@@ -6,7 +6,8 @@ type: binding
 description: This extension adds support for the Lambda Heat Pump modbus protocol as provided by
 logo: "/logos/modbus.lambda.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.lambda/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.lambda/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.lambda/README.md
 prev: ../modbus/
 head:
   - - meta

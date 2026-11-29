@@ -6,7 +6,8 @@ type: binding
 description: This is a binding for Electrolux appliances.
 logo: "/logos/electroluxappliance.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.electroluxappliance/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.electroluxappliance/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.electroluxappliance/README.md
 head:
   - - meta
     - property: og:title

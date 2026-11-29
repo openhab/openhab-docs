@@ -5,7 +5,8 @@ title: VigiCrues - Bindings
 type: binding
 description: This binding allows you to get data regarding water flow and water height on major French rivers.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.vigicrues/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.vigicrues/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.vigicrues/README.md
 head:
   - - meta
     - property: og:title

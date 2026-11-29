@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Orvibo devices that communicate using UDP.
 logo: "/logos/orvibo.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.orvibo/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.orvibo/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.orvibo/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: Binding for the [Sensor.Community](https://sensor.community/).
 logo: "/logos/sensorcommunity.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sensorcommunity/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sensorcommunity/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sensorcommunity/README.md
 head:
   - - meta
     - property: og:title

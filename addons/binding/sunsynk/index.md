@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Sun Synk Connect web services](https://www.sunsynk.net/).
 logo: "/logos/sunsynk.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sunsynk/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sunsynk/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sunsynk/README.md
 head:
   - - meta
     - property: og:title

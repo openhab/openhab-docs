@@ -1,6 +1,7 @@
 ---
 title: Settings - Scripts
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/scripts.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/scripts.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/scripts.md
 head:
   - - meta
     - property: og:title

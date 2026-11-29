@@ -5,7 +5,8 @@ title: Bluetooth Roaming Adapter - Bindings
 type: binding
 description: This extension adds support for accessing Bluetooth devices from any other configured adapter via a virtual adapter.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.roaming/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.roaming/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.roaming/README.md
 prev: ../bluetooth/
 head:
   - - meta

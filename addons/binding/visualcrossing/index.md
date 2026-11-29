@@ -6,7 +6,8 @@ type: binding
 description: VisualCrossing Binding provides integration with VisualCrossing API
 logo: "/logos/visualcrossing.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.visualcrossing/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.visualcrossing/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.visualcrossing/README.md
 head:
   - - meta
     - property: og:title

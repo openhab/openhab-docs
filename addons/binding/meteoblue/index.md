@@ -6,7 +6,8 @@ type: binding
 description: The meteoblue binding uses the [meteoblue weather service](https://content.meteoblue.com/en/content/view/full/4511)
 logo: "/logos/meteoblue.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.meteoblue/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.meteoblue/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.meteoblue/README.md
 head:
   - - meta
     - property: og:title

@@ -11,7 +11,8 @@ children:
   - Configuration API v1
 - - doc/readme_v2
   - Configuration API v2
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hue/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hue/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hue/README.md
 head:
   - - meta
     - property: og:title

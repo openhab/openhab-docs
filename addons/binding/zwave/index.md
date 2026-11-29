@@ -6,7 +6,8 @@ type: binding
 description: The ZWave binding supports an interface to a wireless Z-Wave home automation network.
 logo: "/logos/zwave.svg"
 install: auto
-source: https://github.com/openhab/org.openhab.binding.zwave/edit/main/README.md
+source: https://github.com/openhab/org.openhab.binding.zwave/blob/main/README.md
+edit: https://github.com/openhab/org.openhab.binding.zwave/edit/main/README.md
 head:
   - - meta
     - property: og:title

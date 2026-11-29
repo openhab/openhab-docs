@@ -5,7 +5,8 @@ title: Pirate Weather - Bindings
 type: binding
 description: This binding integrates the [Pirate Weather API](https://pirate-weather.apiable.io/).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pirateweather/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pirateweather/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pirateweather/README.md
 head:
   - - meta
     - property: og:title

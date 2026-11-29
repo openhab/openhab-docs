@@ -6,7 +6,8 @@ type: binding
 description: This binding supports controlling devices on a DALI bus (Digital Addressable Lighting Interface) via a [daliserver](https://github.com/onitake/daliserver) connection.
 logo: "/logos/dali.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dali/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dali/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dali/README.md
 head:
   - - meta
     - property: og:title

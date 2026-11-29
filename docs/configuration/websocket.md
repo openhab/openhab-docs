@@ -1,6 +1,7 @@
 ---
 title: openHAB WebSocket API
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/websocket.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/websocket.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/websocket.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Audio & Voice
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/audio.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/audio.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/audio.md
 head:
   - - meta
     - property: og:title

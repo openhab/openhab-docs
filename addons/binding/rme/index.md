@@ -5,7 +5,8 @@ title: RME - Bindings
 type: binding
 description: This binding is for the RME RainManager rain water pump and management system
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.rme/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.rme/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.rme/README.md
 head:
   - - meta
     - property: og:title

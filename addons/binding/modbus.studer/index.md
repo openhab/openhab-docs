@@ -6,7 +6,8 @@ type: binding
 description: This extension adds support for the Studer protocol.
 logo: "/logos/modbus.studer.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.studer/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.studer/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.studer/README.md
 prev: ../modbus/
 head:
   - - meta

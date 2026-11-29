@@ -6,7 +6,8 @@ type: binding
 description: The openHAB Google Gemini Binding allows openHAB to communicate with the Gemini family of large language models (LLM) from Google.
 logo: "/logos/gemini.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gemini/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.gemini/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gemini/README.md
 head:
   - - meta
     - property: og:title

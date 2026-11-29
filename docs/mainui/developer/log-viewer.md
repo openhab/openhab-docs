@@ -1,6 +1,7 @@
 ---
 title: Developer Tools - Log Viewer
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/log-viewer.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/developer/log-viewer.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/log-viewer.md
 head:
   - - meta
     - property: og:title

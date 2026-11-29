@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Ondilo ICO pool monitoring devices with openHAB, allowing you to monitor and automate your pool environment using openHAB’s rules and UI.
 logo: "/logos/ondilo.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ondilo/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ondilo/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ondilo/README.md
 head:
   - - meta
     - property: og:title

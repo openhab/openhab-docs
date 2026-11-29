@@ -5,7 +5,8 @@ title: Govee - Bindings
 type: binding
 description: This extension adds support for [Govee](https://www.govee.com/) Bluetooth Devices.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.govee/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.govee/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.govee/README.md
 prev: ../bluetooth/
 head:
   - - meta

@@ -6,7 +6,8 @@ type: binding
 description: This extension supports Bluetooth access via a BlueGiga (BLED112) USB dongle.
 logo: "/logos/bluetooth.bluegiga.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.bluegiga/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.bluegiga/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.bluegiga/README.md
 prev: ../bluetooth/
 head:
   - - meta

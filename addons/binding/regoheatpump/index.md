@@ -5,7 +5,8 @@ title: RegoHeatPump - Bindings
 type: binding
 description: 'The Rego heat pump binding supports:'
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.regoheatpump/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.regoheatpump/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.regoheatpump/README.md
 head:
   - - meta
     - property: og:title

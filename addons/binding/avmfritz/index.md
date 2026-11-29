@@ -6,7 +6,8 @@ type: binding
 description: The binding integrates AVM FRITZ!Boxes with a special focus on the AHA ([AVM Home Automation](https://fritz.com/produkte/smart-home/)) features.
 logo: "/logos/avmfritz.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.avmfritz/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.avmfritz/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.avmfritz/README.md
 head:
   - - meta
     - property: og:title

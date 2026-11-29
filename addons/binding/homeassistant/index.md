@@ -6,7 +6,8 @@ type: binding
 description: Devices that use [Home Assistant MQTT Discovery](https://www.home-assistant.io/integrations/mqtt/#mqtt-discovery) are automatically configured with this binding.
 logo: "/logos/homeassistant.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homeassistant/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homeassistant/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homeassistant/README.md
 head:
   - - meta
     - property: og:title

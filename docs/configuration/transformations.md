@@ -1,6 +1,7 @@
 ---
 title: Transformations
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/transformations.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/transformations.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/transformations.md
 head:
   - - meta
     - property: og:title

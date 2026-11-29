@@ -6,7 +6,8 @@ type: binding
 description: 'The DSMR-binding is targeted towards Dutch, Belgium, Luxembourger and Austrian users having a smart meter (Dutch: ''Slimme meter'').'
 logo: "/logos/dsmr.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dsmr/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dsmr/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dsmr/README.md
 head:
   - - meta
     - property: og:title

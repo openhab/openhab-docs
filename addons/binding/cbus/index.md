@@ -5,7 +5,8 @@ title: C-Bus - Bindings
 type: binding
 description: This is the binding for the [Clipsal C-Bus System](https://www.clipsal.com/products/c-bus-control-and-management-system).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.cbus/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.cbus/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.cbus/README.md
 head:
   - - meta
     - property: og:title

@@ -5,7 +5,8 @@ title: NovaFineDust - Bindings
 type: binding
 description: This binding is for the fine dust sensor (PM Sensor) from Nova Fitness.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.novafinedust/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.novafinedust/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.novafinedust/README.md
 head:
   - - meta
     - property: og:title

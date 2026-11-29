@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [digitalSTROM-System](https://www.digitalstrom.de/).
 logo: "/logos/digitalstrom.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.digitalstrom/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.digitalstrom/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.digitalstrom/README.md
 head:
   - - meta
     - property: og:title

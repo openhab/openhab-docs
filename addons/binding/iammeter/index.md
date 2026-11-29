@@ -6,7 +6,8 @@ type: binding
 description: "[Iammeter](https://www.iammeter.com) provides real-time readings of single-phase (WEM3080, WEM3162) and three-phase (WEM3080T) meters from IAMMETER over Wi-Fi."
 logo: "/logos/iammeter.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.iammeter/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.iammeter/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.iammeter/README.md
 head:
   - - meta
     - property: og:title

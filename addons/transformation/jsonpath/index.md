@@ -6,7 +6,8 @@ type: transform
 description: Extracts values from a JSON string using a [JsonPath](https://github.com/jayway/JsonPath#jayway-jsonpath) expression.
 logo: "/logos/jsonpath.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.jsonpath/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.jsonpath/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.jsonpath/README.md
 head:
   - - meta
     - property: og:title

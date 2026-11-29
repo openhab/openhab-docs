@@ -1,6 +1,7 @@
 ---
 title: Settings - Rules
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/rules.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/rules.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/rules.md
 head:
   - - meta
     - property: og:title

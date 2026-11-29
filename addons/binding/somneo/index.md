@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Philips Somneo HF367X into openHAB.
 logo: "/logos/somneo.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.somneo/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.somneo/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.somneo/README.md
 head:
   - - meta
     - property: og:title

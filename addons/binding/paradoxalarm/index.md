@@ -6,7 +6,8 @@ type: binding
 description: This binding is intended to provide basic support for Paradox Alarm system.
 logo: "/logos/paradoxalarm.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.paradoxalarm/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.paradoxalarm/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.paradoxalarm/README.md
 head:
   - - meta
     - property: og:title

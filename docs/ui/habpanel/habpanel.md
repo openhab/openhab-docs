@@ -1,6 +1,7 @@
 ---
 title: HABPanel
-source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui.habpanel/doc/habpanel.md
+source: https://github.com/openhab/openhab-webui/blob/main/bundles/org.openhab.ui.habpanel/doc/habpanel.md
+edit: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui.habpanel/doc/habpanel.md
 head:
   - - meta
     - property: og:title

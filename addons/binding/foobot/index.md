@@ -6,7 +6,8 @@ type: binding
 description: This binding fetches the Indoor Air Quality data of each of your Foobot devices from the Foobot cloud service.
 logo: "/logos/foobot.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.foobot/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.foobot/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.foobot/README.md
 head:
   - - meta
     - property: og:title

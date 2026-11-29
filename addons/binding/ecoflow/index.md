@@ -6,7 +6,8 @@ type: binding
 description: This binding provides integration for power stations and micro inverters made by EcoFlow (<https://www.ecoflow.com/>).
 logo: "/logos/ecoflow.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecoflow/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ecoflow/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecoflow/README.md
 head:
   - - meta
     - property: og:title

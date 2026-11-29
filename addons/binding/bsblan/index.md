@@ -6,7 +6,8 @@ type: binding
 description: This binding uses the REST API of [BSB-LPB-PPS-LAN](https://github.com/fredlcore/BSB-LAN) to obtain data from the device.
 logo: "/logos/bsblan.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bsblan/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bsblan/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bsblan/README.md
 head:
   - - meta
     - property: og:title

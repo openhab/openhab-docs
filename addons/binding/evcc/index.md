@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates [evcc](https://evcc.io), an extensible **E**lectric **V**ehicle **C**harge **C**ontroller and home energy management system.
 logo: "/logos/evcc.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.evcc/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.evcc/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.evcc/README.md
 head:
   - - meta
     - property: og:title

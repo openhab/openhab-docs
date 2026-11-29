@@ -1,6 +1,7 @@
 ---
 title:  Rules - Scenes
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_scenes.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/rules_scenes.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_scenes.md
 head:
   - - meta
     - property: og:title

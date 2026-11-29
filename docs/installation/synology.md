@@ -1,6 +1,7 @@
 ---
 title: Synology DiskStation
-source: https://github.com/openhab/openhab-docs/edit/main/src/installation/synology.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/installation/synology.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/installation/synology.md
 head:
   - - meta
     - property: og:title

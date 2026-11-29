@@ -5,7 +5,8 @@ title: Generic Bluetooth Device - Bindings
 type: binding
 description: This binding adds support for devices that expose [Bluetooth Generic Attributes (GATT)](https://www.bluetooth.com/specifications/gatt/)
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.generic/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.generic/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.generic/README.md
 prev: ../bluetooth/
 head:
   - - meta

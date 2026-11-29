@@ -1,6 +1,7 @@
 ---
 title: Chart Pages
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/chart-pages.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/chart-pages.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/chart-pages.md
 head:
   - - meta
     - property: og:title

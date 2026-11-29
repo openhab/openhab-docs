@@ -6,7 +6,8 @@ type: binding
 description: The Plugwise binding adds support to openHAB for [Plugwise](https://www.plugwise.com) Zigbee devices using the Stick.
 logo: "/logos/plugwise.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.plugwise/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.plugwise/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.plugwise/README.md
 head:
   - - meta
     - property: og:title

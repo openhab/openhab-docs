@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Value Storage
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-value-storage.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-value-storage.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-value-storage.md
 head:
   - - meta
     - property: og:title

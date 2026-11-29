@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Run & Process and Transformations
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-run-and-process.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-run-and-process.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-run-and-process.md
 head:
   - - meta
     - property: og:title

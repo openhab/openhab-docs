@@ -6,7 +6,8 @@ type: binding
 description: This is an experimental binding to the Ring.com API.
 logo: "/logos/ring.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ring/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ring/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ring/README.md
 head:
   - - meta
     - property: og:title

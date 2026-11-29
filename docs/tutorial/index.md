@@ -1,6 +1,7 @@
 ---
 title: Getting Started - Introduction
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/index.md
 head:
   - - meta
     - property: og:title

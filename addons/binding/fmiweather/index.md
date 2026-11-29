@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates to [the Finnish Meteorological Institute (FMI) Open Data API](https://en.ilmatieteenlaitos.fi/open-data).
 logo: "/logos/fmiweather.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fmiweather/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.fmiweather/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fmiweather/README.md
 head:
   - - meta
     - property: og:title

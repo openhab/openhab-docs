@@ -1,6 +1,7 @@
 ---
 title: Pages - Item Widgets
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/item_widgets.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/item_widgets.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/item_widgets.md
 head:
   - - meta
     - property: og:title

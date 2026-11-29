@@ -6,7 +6,8 @@ type: binding
 description: This binding is for the 'Intelligent Home Control' building automation system originally made by LK, but now owned by Schneider Electric and sold as 'IHC Intelligent Home Control' or 'ELKO living system' depending of the country.
 logo: "/logos/ihc.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ihc/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ihc/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ihc/README.md
 head:
   - - meta
     - property: og:title

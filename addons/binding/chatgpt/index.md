@@ -6,7 +6,8 @@ type: binding
 description: The openHAB ChatGPT Binding allows openHAB to communicate with any OpenAI API-compatible service and access large language models like OpenAI's ChatGPT and many more.
 logo: "/logos/chatgpt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.chatgpt/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.chatgpt/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.chatgpt/README.md
 head:
   - - meta
     - property: og:title

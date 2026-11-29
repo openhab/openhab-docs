@@ -6,7 +6,8 @@ type: binding
 description: Many personal weather stations or similar devices are only capable of submitting measurements to the wunderground.com update site.
 logo: "/logos/wundergroundupdatereceiver.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wundergroundupdatereceiver/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.wundergroundupdatereceiver/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wundergroundupdatereceiver/README.md
 head:
   - - meta
     - property: og:title

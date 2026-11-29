@@ -6,7 +6,8 @@ type: binding
 description: The [Solar-Log Family](https://www.solar-log.com/en/) of monitoring devices for PV installations provide a MODBUS (TCP) and JSON-based API to access a number of internal data related to power generation and consumption. This binding implements access to the data via the JSON API.
 logo: "/logos/solarlog.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarlog/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.solarlog/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarlog/README.md
 head:
   - - meta
     - property: og:title

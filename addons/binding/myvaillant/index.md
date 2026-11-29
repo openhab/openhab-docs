@@ -5,7 +5,8 @@ title: myVAILLANT - Bindings
 type: binding
 description: This binding connects Vaillant heating systems (e.g. aroTHERM plus heat pumps) with a sensoCOMFORT controller (VRC720) to openHAB through the myVAILLANT cloud, the backend of the myVAILLANT app.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.myvaillant/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.myvaillant/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.myvaillant/README.md
 head:
   - - meta
     - property: og:title

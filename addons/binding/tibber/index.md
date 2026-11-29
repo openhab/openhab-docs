@@ -6,7 +6,8 @@ type: binding
 description: The Tibber Binding supports two independent ways to get data from Tibber.
 logo: "/logos/tibber.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tibber/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tibber/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tibber/README.md
 head:
   - - meta
     - property: og:title

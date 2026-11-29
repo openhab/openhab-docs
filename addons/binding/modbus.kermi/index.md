@@ -5,7 +5,8 @@ title: Kermi Heat pump - Bindings
 type: binding
 description: Integrates the X-Center Device (X-Center Pro) of Kermi Heat pump.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.kermi/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.kermi/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.kermi/README.md
 prev: ../modbus/
 head:
   - - meta

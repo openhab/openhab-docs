@@ -6,7 +6,8 @@ type: binding
 description: 'This binding allows you to auto discover and use LED strings based on the WLED project:'
 logo: "/logos/wled.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wled/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.wled/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wled/README.md
 head:
   - - meta
     - property: og:title

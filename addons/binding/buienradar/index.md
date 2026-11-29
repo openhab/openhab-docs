@@ -6,7 +6,8 @@ type: binding
 description: The Buienradar Binding periodically (5 minute intervals) retrieves rainfall predictions from the Dutch [buienradar.nl webservice API.](https://www.buienradar.nl/overbuienradar/gratis-weerdata).
 logo: "/logos/buienradar.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.buienradar/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.buienradar/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.buienradar/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: 'The LaMetric binding allows to connect openHAB to LaMetric Time connected clock devices, providing following features:'
 logo: "/logos/lametrictime.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lametrictime/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lametrictime/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lametrictime/README.md
 head:
   - - meta
     - property: og:title

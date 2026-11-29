@@ -5,7 +5,8 @@ title: Elero Transmitter Stick - Bindings
 type: binding
 description: Allows to control Elero rollershutters through a connected Elero Transmitter Stick.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.elerotransmitterstick/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.elerotransmitterstick/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.elerotransmitterstick/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding adds support to control TP-Link Smart Home Devices from your local openHAB system.
 logo: "/logos/tplinksmarthome.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tplinksmarthome/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tplinksmarthome/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tplinksmarthome/README.md
 head:
   - - meta
     - property: og:title

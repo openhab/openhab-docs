@@ -6,7 +6,8 @@ type: binding
 description: Devices that follow the [Homie convention](https://homieiot.github.io/) 3.x and 4.x are auto-discovered and represented by this binding and the Homie Thing.
 logo: "/logos/homie.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homie/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homie/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homie/README.md
 head:
   - - meta
     - property: og:title

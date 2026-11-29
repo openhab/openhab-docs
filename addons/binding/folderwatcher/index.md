@@ -6,7 +6,8 @@ type: binding
 description: This binding is intended to monitor a local folder, FTP and S3 bucket and their subfolders and notify of new files.
 logo: "/logos/folderwatcher.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.folderwatcher/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.folderwatcher/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.folderwatcher/README.md
 head:
   - - meta
     - property: og:title

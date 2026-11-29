@@ -1,6 +1,7 @@
 ---
 title: openHABian Troubleshooting
-source: https://github.com/openhab/openhabian/edit/main/docs/openhabian-troubleshooting.md
+source: https://github.com/openhab/openhabian/blob/main/docs/openhabian-troubleshooting.md
+edit: https://github.com/openhab/openhabian/edit/main/docs/openhabian-troubleshooting.md
 head:
   - - meta
     - property: og:title

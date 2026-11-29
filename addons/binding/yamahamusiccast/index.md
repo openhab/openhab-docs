@@ -6,7 +6,8 @@ type: binding
 description: Binding to control Yamaha models via their MusicCast protocol (aka Yamaha Extended Control).
 logo: "/logos/yamahamusiccast.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.yamahamusiccast/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.yamahamusiccast/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.yamahamusiccast/README.md
 head:
   - - meta
     - property: og:title

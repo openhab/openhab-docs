@@ -1,6 +1,7 @@
 ---
 title: openHABian Backup
-source: https://github.com/openhab/openhabian/edit/main/docs/openhabian-backup.md
+source: https://github.com/openhab/openhabian/blob/main/docs/openhabian-backup.md
+edit: https://github.com/openhab/openhabian/edit/main/docs/openhabian-backup.md
 head:
   - - meta
     - property: og:title

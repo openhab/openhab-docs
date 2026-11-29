@@ -6,7 +6,8 @@ type: binding
 description: The Siemens RDS binding provides the infrastructure for connecting openHAB to the Siemens Climatix IC cloud server and integrate connected [Siemens RDS Smart thermostats](https://new.siemens.com/global/en/products/buildings/hvac/room-thermostats/smart-thermostat.html) onto the openHAB bus.
 logo: "/logos/siemensrds.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.siemensrds/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.siemensrds/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.siemensrds/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: "[Ecobee Inc.](https://www.ecobee.com/)  of Toronto, Canada, sells a range of Wi-Fi"
 logo: "/logos/ecobee.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecobee/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ecobee/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecobee/README.md
 head:
   - - meta
     - property: og:title

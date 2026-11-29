@@ -6,7 +6,8 @@ type: binding
 description: This binding supports smart curtain motors by Herzborg (<http://www.herzborg.com/pro_list.aspx?TypeID=1>)
 logo: "/logos/herzborg.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.herzborg/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.herzborg/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.herzborg/README.md
 head:
   - - meta
     - property: og:title

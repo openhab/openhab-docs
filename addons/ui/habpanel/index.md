@@ -5,7 +5,8 @@ title: HABPanel - UIs
 type: ui
 description: HABPanel is a lightweight dashboard interface for openHAB.
 install: manual
-source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui.habpanel/README.md
+source: https://github.com/openhab/openhab-webui/blob/main/bundles/org.openhab.ui.habpanel/README.md
+edit: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui.habpanel/README.md
 head:
   - - meta
     - property: og:title

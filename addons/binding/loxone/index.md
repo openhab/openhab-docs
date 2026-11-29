@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates [Loxone Miniserver](https://www.loxone.com/enen/products/miniserver-extensions/) with [openHAB](https://www.openhab.org/).
 logo: "/logos/loxone.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.loxone/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.loxone/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.loxone/README.md
 head:
   - - meta
     - property: og:title

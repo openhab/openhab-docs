@@ -6,7 +6,8 @@ type: io
 description: This is an add-on that exposes your openHAB system as a bridge over the HomeKit protocol.
 logo: "/logos/homekit.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.homekit/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.homekit/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.homekit/README.md
 head:
   - - meta
     - property: og:title

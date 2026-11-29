@@ -1,6 +1,7 @@
 ---
 title: Automation Modules
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/module-types/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/module-types/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/module-types/index.md
 head:
   - - meta
     - property: og:title

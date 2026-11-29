@@ -13,7 +13,8 @@ children:
   - UniFi Protect
 - - doc/access
   - UniFi Access
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.unifi/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.unifi/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.unifi/README.md
 head:
   - - meta
     - property: og:title

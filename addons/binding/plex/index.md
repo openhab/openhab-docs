@@ -6,7 +6,8 @@ type: binding
 description: This binding can read information from multiple PLEX players connected to a PLEX server.
 logo: "/logos/plex.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.plex/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.plex/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.plex/README.md
 head:
   - - meta
     - property: og:title

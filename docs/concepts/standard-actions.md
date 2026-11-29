@@ -1,6 +1,7 @@
 ---
 title: Standard Actions
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/standard-actions.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/standard-actions.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/standard-actions.md
 head:
   - - meta
     - property: og:title

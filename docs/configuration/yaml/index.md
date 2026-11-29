@@ -1,6 +1,7 @@
 ---
 title: YAML Configuration
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/yaml/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/index.md
 head:
   - - meta
     - property: og:title

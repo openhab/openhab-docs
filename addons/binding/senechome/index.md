@@ -5,7 +5,8 @@ title: Senec Home - Bindings
 type: binding
 description: Binding to request status information from Senec Home Batteries to allow home automation decisions based on your current energy management.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.senechome/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.senechome/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.senechome/README.md
 head:
   - - meta
     - property: og:title

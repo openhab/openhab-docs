@@ -1,14 +1,14 @@
 ---
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/addons.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/addons.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/addons.md
 head:
   - - meta
     - property: og:title
-      content: "openHAB"
+      content: "Installation of Add-ons"
   - - meta
     - property: og:description
       content: "a vendor and technology agnostic open source automation software for your home"
 ---
-
 # Installation of Add-ons
 
 Add-ons can be installed in different ways, described below.

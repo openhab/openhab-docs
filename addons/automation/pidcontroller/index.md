@@ -6,7 +6,8 @@ type: automation
 description: This automation implements a [PID](https://en.wikipedia.org/wiki/PID_controller)-T1 controller for openHAB.
 logo: "/logos/pidcontroller.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.pidcontroller/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.pidcontroller/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.pidcontroller/README.md
 head:
   - - meta
     - property: og:title

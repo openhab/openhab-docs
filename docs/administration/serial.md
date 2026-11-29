@@ -1,5 +1,14 @@
 ---
 title: Serial Port Configuration
+source: https://github.com/openhab/openhab-docs/blob/main/src/administration/serial.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/administration/serial.md
+head:
+  - - meta
+    - property: og:title
+      content: "Serial Port Configuration"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Serial Port Configuration

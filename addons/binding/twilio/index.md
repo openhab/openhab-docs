@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates with the [Twilio](https://www.twilio.com/) cloud communications platform.
 logo: "/logos/twilio.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.twilio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.twilio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.twilio/README.md
 head:
   - - meta
     - property: og:title

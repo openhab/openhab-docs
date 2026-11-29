@@ -6,7 +6,8 @@ type: transform
 description: Transforms the input by applying simple math on it.
 logo: "/logos/math.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.math/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.math/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.math/README.md
 head:
   - - meta
     - property: og:title

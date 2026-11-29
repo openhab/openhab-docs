@@ -5,7 +5,8 @@ title: WebThing - Bindings
 type: binding
 description: The WebThing binding supports an interface to smart home device supporting the Web Thing API.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.webthing/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.webthing/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.webthing/README.md
 head:
   - - meta
     - property: og:title

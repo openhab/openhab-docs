@@ -6,7 +6,8 @@ type: binding
 description: This binding connects to WiFi [IntesisHome](https://www.intesis.com/products/cloud-solutions/ac-cloud-control) devices using their local REST Api and to [IntesisBox](https://www.intesis.com/products/ac-interfaces/wifi-gateways) devices using TCP connection.
 logo: "/logos/intesis.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.intesis/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.intesis/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.intesis/README.md
 head:
   - - meta
     - property: og:title

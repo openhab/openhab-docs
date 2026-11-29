@@ -1,6 +1,7 @@
 ---
 title: Developer Tools - Developer Sidebar
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/sidebar.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/developer/sidebar.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/sidebar.md
 head:
   - - meta
     - property: og:title

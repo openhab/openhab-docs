@@ -6,7 +6,8 @@ type: binding
 description: This binding uses the [Weather Underground service](https://www.wunderground.com/weather/api/) for providing weather information for any location worldwide.
 logo: "/logos/weatherunderground.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.weatherunderground/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.weatherunderground/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.weatherunderground/README.md
 head:
   - - meta
     - property: og:title

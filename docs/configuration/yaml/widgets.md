@@ -1,6 +1,7 @@
 ---
 title: YAML Widgets
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/widgets.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/yaml/widgets.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/widgets.md
 head:
   - - meta
     - property: og:title

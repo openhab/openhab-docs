@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Miele@home appliances.
 logo: "/logos/miele.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.miele/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.miele/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.miele/README.md
 head:
   - - meta
     - property: og:title

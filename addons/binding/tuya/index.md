@@ -6,7 +6,8 @@ type: binding
 description: This add-on connects Tuya Wi-Fi devices with openHAB or compatible systems.
 logo: "/logos/tuya.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tuya/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tuya/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tuya/README.md
 head:
   - - meta
     - property: og:title

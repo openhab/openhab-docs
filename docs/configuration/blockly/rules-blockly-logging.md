@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Logging
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-logging.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-logging.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-logging.md
 head:
   - - meta
     - property: og:title

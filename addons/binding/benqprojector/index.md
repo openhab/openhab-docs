@@ -6,7 +6,8 @@ type: binding
 description: This binding is compatible with BenQ projectors that support the control protocol via the built-in Ethernet port, serial port or USB to serial adapter.
 logo: "/logos/benqprojector.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.benqprojector/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.benqprojector/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.benqprojector/README.md
 head:
   - - meta
     - property: og:title

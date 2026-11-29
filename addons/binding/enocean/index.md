@@ -6,7 +6,8 @@ type: binding
 description: The EnOcean binding connects openHAB to the EnOcean ecosystem.
 logo: "/logos/enocean.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.enocean/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.enocean/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.enocean/README.md
 head:
   - - meta
     - property: og:title

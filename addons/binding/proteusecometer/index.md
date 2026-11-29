@@ -5,7 +5,8 @@ title: ProteusEcoMeter - Bindings
 type: binding
 description: This is the binding for the Proteus EcoMeter S, which is able to report the level of a cistern or tank.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.proteusecometer/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.proteusecometer/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.proteusecometer/README.md
 head:
   - - meta
     - property: og:title

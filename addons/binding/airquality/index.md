@@ -6,7 +6,8 @@ type: binding
 description: This binding uses the [AQIcn.org service](https://aqicn.org) for providing air quality information for any location worldwide.
 logo: "/logos/airquality.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.airquality/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.airquality/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.airquality/README.md
 head:
   - - meta
     - property: og:title

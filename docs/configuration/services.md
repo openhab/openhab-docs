@@ -1,6 +1,7 @@
 ---
 title: Services
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/services.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/services.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/services.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Configuration Admin
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/configadmin.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/osgi/configadmin.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/configadmin.md
 head:
   - - meta
     - property: og:title

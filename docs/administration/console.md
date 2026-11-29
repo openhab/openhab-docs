@@ -1,6 +1,7 @@
 ---
 title: The Console
-source: https://github.com/openhab/openhab-docs/edit/main/src/administration/console.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/administration/console.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/administration/console.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Floorplan Pages
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/floorplan-pages.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/floorplan-pages.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/floorplan-pages.md
 head:
   - - meta
     - property: og:title

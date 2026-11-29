@@ -1,6 +1,7 @@
 ---
 title: Developer Tools
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/developer-tools.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/developer-tools.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/developer-tools.md
 head:
   - - meta
     - property: og:title

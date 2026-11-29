@@ -6,7 +6,8 @@ type: io
 description: 'The Metrics service provides:'
 logo: "/logos/metrics.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.metrics/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.metrics/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.metrics/README.md
 head:
   - - meta
     - property: og:title

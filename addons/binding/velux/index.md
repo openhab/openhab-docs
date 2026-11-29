@@ -15,7 +15,8 @@ children:
   - Examples for Sitemaps
 - - rules
   - Examples for Rules
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.velux/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.velux/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.velux/README.md
 head:
   - - meta
     - property: og:title

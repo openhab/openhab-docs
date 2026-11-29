@@ -1,6 +1,7 @@
 ---
 title: Sitemaps
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/sitemaps.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/sitemaps.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/sitemaps.md
 head:
   - - meta
     - property: og:title

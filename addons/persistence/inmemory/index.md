@@ -5,7 +5,8 @@ title: InMemory Persistence - Persistence Services
 type: persistence
 description: The InMemory persistence service provides volatile storage, i.e., it is cleared on shutdown.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.inmemory/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.inmemory/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.inmemory/README.md
 head:
   - - meta
     - property: og:title

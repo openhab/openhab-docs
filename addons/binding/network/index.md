@@ -6,7 +6,8 @@ type: binding
 description: This binding allows checking whether a device is currently available on the network.
 logo: "/logos/network.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.network/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.network/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.network/README.md
 head:
   - - meta
     - property: og:title

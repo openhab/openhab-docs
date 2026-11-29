@@ -6,7 +6,8 @@ type: binding
 description: "[Music Player Daemon (MPD)](https://www.musicpd.org/) is a flexible, powerful, server-side application for playing music. Through plugins and libraries it can play a variety of sound files while being controlled by its network protocol."
 logo: "/logos/mpd.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mpd/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mpd/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mpd/README.md
 head:
   - - meta
     - property: og:title

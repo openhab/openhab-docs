@@ -5,7 +5,8 @@ title: SNCF - Bindings
 type: binding
 description: The SNCF binding provides real-time data(*) for each train, bus, tramway... station in France.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sncf/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sncf/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sncf/README.md
 head:
   - - meta
     - property: og:title

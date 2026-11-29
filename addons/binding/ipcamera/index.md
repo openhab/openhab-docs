@@ -6,7 +6,8 @@ type: binding
 description: This binding allows you to use most IP cameras in openHAB and has many hidden features, so please take the time to read through this guide to learn different ways to work with cameras that you may not know about.
 logo: "/logos/ipcamera.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ipcamera/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ipcamera/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ipcamera/README.md
 head:
   - - meta
     - property: og:title

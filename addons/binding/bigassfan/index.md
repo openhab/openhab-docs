@@ -6,7 +6,8 @@ type: binding
 description: The [BigAssFan](https://www.bigassfans.com/) binding is used to enable communication between openHAB and Big Ass Fans' Haiku family of residential fans and lights that implement the SenseME technology.
 logo: "/logos/bigassfan.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bigassfan/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bigassfan/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bigassfan/README.md
 head:
   - - meta
     - property: og:title

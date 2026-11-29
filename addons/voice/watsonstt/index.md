@@ -6,7 +6,8 @@ type: voice
 description: Watson STT Service uses the non-free IBM Watson Speech-to-Text API to transcript audio data to text.
 logo: "/logos/watsonstt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.watsonstt/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.watsonstt/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.watsonstt/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding acts as a UPnP control point to control UPnP AV media servers and media renderers as defined by the [UPnP Forum](https://openconnectivity.org/developer/specifications/upnp-resources/upnp/).
 logo: "/logos/upnpcontrol.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.upnpcontrol/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.upnpcontrol/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.upnpcontrol/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: YAML Tags
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/tags.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/yaml/tags.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/tags.md
 head:
   - - meta
     - property: og:title

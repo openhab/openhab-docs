@@ -1,6 +1,7 @@
 ---
 title: openHAB on Linux
-source: https://github.com/openhab/openhab-docs/edit/main/src/installation/linux.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/installation/linux.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/installation/linux.md
 head:
   - - meta
     - property: og:title

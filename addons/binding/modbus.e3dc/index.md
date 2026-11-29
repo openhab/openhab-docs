@@ -6,7 +6,8 @@ type: binding
 description: Integrates the Home Power Plants from E3/DC GmbH into openHAB.
 logo: "/logos/modbus.e3dc.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.e3dc/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.e3dc/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.e3dc/README.md
 prev: ../modbus/
 head:
   - - meta

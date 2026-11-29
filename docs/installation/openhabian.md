@@ -1,6 +1,7 @@
 ---
 title: openHABian
-source: https://github.com/openhab/openhabian/edit/main/docs/openhabian.md
+source: https://github.com/openhab/openhabian/blob/main/docs/openhabian.md
+edit: https://github.com/openhab/openhabian/edit/main/docs/openhabian.md
 head:
   - - meta
     - property: og:title

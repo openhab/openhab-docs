@@ -1,6 +1,7 @@
 ---
 title:  Rules - Advanced
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_advanced.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/rules_advanced.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_advanced.md
 head:
   - - meta
     - property: og:title

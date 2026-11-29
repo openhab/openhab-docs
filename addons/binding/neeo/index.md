@@ -6,7 +6,8 @@ type: binding
 description: This binding will discover and control a NEEO Brain/Remote combination.
 logo: "/logos/neeo.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.neeo/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.neeo/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.neeo/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding supports sending infrared (IR) and radio frequency (RF) commands using a range of devices for made by (and occasionally OEM licensed from) [Broadlink](https://www.ibroadlink.com/).
 logo: "/logos/broadlink.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.broadlink/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.broadlink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.broadlink/README.md
 head:
   - - meta
     - property: og:title

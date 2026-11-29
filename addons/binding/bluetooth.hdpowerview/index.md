@@ -6,7 +6,8 @@ type: binding
 description: This is an openHAB binding for Bluetooth for [Hunter Douglas PowerView](https://www.hunterdouglas.com/operating-systems/motorized/powerview-motorization/overview) motorized shades via Bluetooth Low Energy (BLE).
 logo: "/logos/bluetooth.hdpowerview.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.hdpowerview/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.hdpowerview/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.hdpowerview/README.md
 prev: ../bluetooth/
 head:
   - - meta

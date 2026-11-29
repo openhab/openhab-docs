@@ -6,7 +6,8 @@ type: binding
 description: _This binding can receive measurements from a Wolf heating system._
 logo: "/logos/ism8.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ism8/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ism8/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ism8/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding implements the support of the IT4Wifi module through the NHK protocol and enables management of Nice gates actuators.
 logo: "/logos/mynice.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mynice/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mynice/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mynice/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: The Nibe Heatpump binding is used to get live data from Nibe heat pumps without using an expensive MODBUS40 adapter.
 logo: "/logos/nibeheatpump.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nibeheatpump/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nibeheatpump/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nibeheatpump/README.md
 head:
   - - meta
     - property: og:title

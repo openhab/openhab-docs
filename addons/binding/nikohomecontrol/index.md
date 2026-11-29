@@ -6,7 +6,8 @@ type: binding
 description: "**Upgrade notice for Niko Home Control II and openHAB 2.5.3 or later**:"
 logo: "/logos/nikohomecontrol.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nikohomecontrol/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nikohomecontrol/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nikohomecontrol/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [OpenWeatherMap weather API](https://openweathermap.org/api).
 logo: "/logos/openweathermap.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openweathermap/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.openweathermap/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openweathermap/README.md
 head:
   - - meta
     - property: og:title

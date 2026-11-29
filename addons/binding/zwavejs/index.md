@@ -6,7 +6,8 @@ type: binding
 description: The `zwavejs` binding integrates Z-Wave JS with openHAB, allowing you to control and monitor Z-Wave devices using the Z-Wave JS web service (part of Z-Wave JS UI).
 logo: "/logos/zwavejs.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.zwavejs/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.zwavejs/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.zwavejs/README.md
 head:
   - - meta
     - property: og:title

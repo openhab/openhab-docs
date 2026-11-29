@@ -6,7 +6,8 @@ type: binding
 description: This is the binding for the [Nuki Smart Lock](https://nuki.io).
 logo: "/logos/nuki.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nuki/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nuki/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nuki/README.md
 head:
   - - meta
     - property: og:title

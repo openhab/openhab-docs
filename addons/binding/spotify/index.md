@@ -6,7 +6,8 @@ type: binding
 description: This binding implements a bridge to the Spotify Web API and makes it possible to discover Spotify Connect devices available on your Spotify Premium account.
 logo: "/logos/spotify.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.spotify/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.spotify/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.spotify/README.md
 head:
   - - meta
     - property: og:title

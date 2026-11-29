@@ -6,7 +6,8 @@ type: binding
 description: "![govee](./doc/govee-lights.png)"
 logo: "/logos/govee.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.govee/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.govee/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.govee/README.md
 head:
   - - meta
     - property: og:title

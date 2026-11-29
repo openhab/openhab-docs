@@ -5,7 +5,8 @@ title: Adorne - Bindings
 type: binding
 description: The Adorne Binding integrates [Adorne Wi-Fi ready devices](https://www.legrand.us/adorne/products/wireless-whole-house-lighting-controls.aspx) (switches, dimmers, outlets) from [Legrand](https://legrand.com/).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.adorne/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.adorne/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.adorne/README.md
 head:
   - - meta
     - property: og:title

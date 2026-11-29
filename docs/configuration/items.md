@@ -1,6 +1,7 @@
 ---
 title: Items
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/items.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/items.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/items.md
 head:
   - - meta
     - property: og:title

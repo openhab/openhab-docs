@@ -5,7 +5,8 @@ title: Powermax - Bindings
 type: binding
 description: Visonic produces the Powermax alarm panel series (PowerMax, PowerMax+, PowerMaxExpress, PowerMaxPro and PowerMaxComplete) and the Powermaster alarm series (PowerMaster 10 and PowerMaster 30).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.powermax/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.powermax/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.powermax/README.md
 head:
   - - meta
     - property: og:title

@@ -5,7 +5,8 @@ title: SNMP - Bindings
 type: binding
 description: This binding integrates the Simple Network Management Protocol (SNMP).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.snmp/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.snmp/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.snmp/README.md
 head:
   - - meta
     - property: og:title

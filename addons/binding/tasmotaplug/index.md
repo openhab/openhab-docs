@@ -6,7 +6,8 @@ type: binding
 description: This binding connects Tasmota flashed smart plugs with 1, 2, 3 or 4 relay channels to openHAB.
 logo: "/logos/tasmotaplug.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tasmotaplug/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tasmotaplug/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tasmotaplug/README.md
 head:
   - - meta
     - property: og:title

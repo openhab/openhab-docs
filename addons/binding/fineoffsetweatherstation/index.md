@@ -6,7 +6,8 @@ type: binding
 description: This binding is for weather stations manufactured by [Fine Offset](http://www.foshk.com/).
 logo: "/logos/fineoffsetweatherstation.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fineoffsetweatherstation/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.fineoffsetweatherstation/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fineoffsetweatherstation/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Script Editor
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/script-editor.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/script-editor.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/script-editor.md
 head:
   - - meta
     - property: og:title

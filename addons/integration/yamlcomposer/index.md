@@ -28,7 +28,8 @@ children:
   - Merge Keys
 - - doc/deep-merge
   - Deep Merge
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.yamlcomposer/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.yamlcomposer/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.yamlcomposer/README.md
 head:
   - - meta
     - property: og:title

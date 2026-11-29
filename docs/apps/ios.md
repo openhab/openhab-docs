@@ -1,6 +1,7 @@
 ---
 title: iOS App
-source: https://github.com/openhab/openhab-docs/edit/main/src/apps/ios.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/apps/ios.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/apps/ios.md
 head:
   - - meta
     - property: og:title

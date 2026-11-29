@@ -5,7 +5,8 @@ title: Serial Button - Bindings
 type: binding
 description: 'This is a binding for probably one of the simplest devices possible: a simple push button which shorts two pins on a serial port.'
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.serialbutton/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.serialbutton/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.serialbutton/README.md
 head:
   - - meta
     - property: og:title

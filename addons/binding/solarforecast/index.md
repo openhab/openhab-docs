@@ -6,7 +6,8 @@ type: binding
 description: This binding provides data from solar forecast services.
 logo: "/logos/solarforecast.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarforecast/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.solarforecast/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarforecast/README.md
 head:
   - - meta
     - property: og:title

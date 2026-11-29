@@ -6,7 +6,8 @@ type: binding
 description: This binding is for the Liquid-Check device from SI-Elektronik GmbH which can be used to measure level and content of tanks.
 logo: "/logos/liquidcheck.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.liquidcheck/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.liquidcheck/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.liquidcheck/README.md
 head:
   - - meta
     - property: og:title

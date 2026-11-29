@@ -5,7 +5,8 @@ title: Sure Petcare - Bindings
 type: binding
 description: This binding integrates with the Sure Petcare API, supporting cloud‑connected pet/cat flaps, feeders, and waterstations.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.surepetcare/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.surepetcare/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.surepetcare/README.md
 head:
   - - meta
     - property: og:title

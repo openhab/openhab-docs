@@ -6,7 +6,8 @@ type: binding
 description: Insteon is a proprietary home automation system that enables light switches, lights, thermostats, leak sensors, remote controls, motion sensors, and other electrically powered devices to interoperate through power lines, radio frequency (RF) communications, or both (dual-band)
 logo: "/logos/insteon.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.insteon/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.insteon/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.insteon/README.md
 head:
   - - meta
     - property: og:title

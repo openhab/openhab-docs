@@ -6,7 +6,8 @@ type: binding
 description: The Guntamatic Binding can be used to monitor and control [Guntamatic Heating Systems](https://www.guntamatic.com/en/).
 logo: "/logos/guntamatic.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.guntamatic/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.guntamatic/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.guntamatic/README.md
 head:
   - - meta
     - property: og:title

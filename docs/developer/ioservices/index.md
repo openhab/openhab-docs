@@ -1,6 +1,7 @@
 ---
 title: IO Services
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/ioservices/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/ioservices/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/ioservices/index.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: The GME binding integrates the electricity market data services provided by the Italian Gestore dei Mercati Energetici (GME) into openHAB.
 logo: "/logos/gme.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gme/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.gme/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gme/README.md
 head:
   - - meta
     - property: og:title

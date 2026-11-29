@@ -5,7 +5,8 @@ title: EnOcean BLE - Bindings
 type: binding
 description: This binding adds support for the
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.enoceanble/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.enoceanble/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.enoceanble/README.md
 prev: ../bluetooth/
 head:
   - - meta

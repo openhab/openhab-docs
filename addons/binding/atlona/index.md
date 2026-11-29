@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates [Atlona](https://www.atlona.com) AT-UHD-PRO3 or AT-PRO3HD HDBaseT matrix switches into your openHAB installation.
 logo: "/logos/atlona.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.atlona/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.atlona/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.atlona/README.md
 head:
   - - meta
     - property: og:title

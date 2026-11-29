@@ -1,6 +1,7 @@
 ---
 title: OSGi
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/osgi.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/osgi/osgi.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/osgi.md
 head:
   - - meta
     - property: og:title

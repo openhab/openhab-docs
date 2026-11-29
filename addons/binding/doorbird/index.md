@@ -6,7 +6,8 @@ type: binding
 description: Binding for Doorbird D101 and D210x video doorbells.
 logo: "/logos/doorbird.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.doorbird/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.doorbird/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.doorbird/README.md
 head:
   - - meta
     - property: og:title

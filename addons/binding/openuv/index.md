@@ -6,7 +6,8 @@ type: binding
 description: This binding uses the [OpenUV Index API service](https://www.openuv.io/) for providing UV Index information for any location worldwide.
 logo: "/logos/openuv.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openuv/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.openuv/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openuv/README.md
 head:
   - - meta
     - property: og:title

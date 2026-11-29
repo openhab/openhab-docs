@@ -1,6 +1,7 @@
 ---
 title: openHAB API tokens
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/apitokens.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/apitokens.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/apitokens.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Event Admin
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/eventadmin.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/osgi/eventadmin.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/eventadmin.md
 head:
   - - meta
     - property: og:title

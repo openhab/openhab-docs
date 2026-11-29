@@ -1,6 +1,7 @@
 ---
 title: Fixed Layout Pages
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/layout-pages-fixed.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/layout-pages-fixed.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/layout-pages-fixed.md
 head:
   - - meta
     - property: og:title

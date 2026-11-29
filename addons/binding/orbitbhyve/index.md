@@ -6,7 +6,8 @@ type: binding
 description: This is the binding for the [Orbit B-hyve](https://bhyve.orbitonline.com/) Wi‑Fi sprinklers.
 logo: "/logos/orbitbhyve.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.orbitbhyve/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.orbitbhyve/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.orbitbhyve/README.md
 head:
   - - meta
     - property: og:title

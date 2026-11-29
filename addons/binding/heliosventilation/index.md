@@ -6,7 +6,8 @@ type: binding
 description: This is the binding for Helios Ventilation Systems KWL EC 200/300/500 Pro.
 logo: "/logos/heliosventilation.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.heliosventilation/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.heliosventilation/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.heliosventilation/README.md
 head:
   - - meta
     - property: og:title

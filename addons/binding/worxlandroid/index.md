@@ -6,7 +6,8 @@ type: binding
 description: This is the binding for Worx Landroid robotic lawn mowers.
 logo: "/logos/worxlandroid.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.worxlandroid/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.worxlandroid/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.worxlandroid/README.md
 head:
   - - meta
     - property: og:title

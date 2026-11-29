@@ -1,6 +1,7 @@
 ---
 title: Editors
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/editors.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/editors.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/editors.md
 head:
   - - meta
     - property: og:title

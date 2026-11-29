@@ -11,7 +11,8 @@ children:
   - Bianca Protocol Contract
 - - doc/DEV_README
   - simply-Fi Reverse-Engineering Report
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.candy/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.candy/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.candy/README.md
 head:
   - - meta
     - property: og:title

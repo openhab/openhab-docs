@@ -5,7 +5,8 @@ title: MfFan - Bindings
 type: binding
 description: This binding is used to enable communications between openHAB and 'Modern Forms' or 'WAC Lighting' WIFI connected, smart, ceiling fans.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mffan/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mffan/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mffan/README.md
 head:
   - - meta
     - property: og:title

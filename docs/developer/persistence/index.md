@@ -1,6 +1,7 @@
 ---
 title: Persistence Service
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/persistence/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/persistence/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/persistence/index.md
 head:
   - - meta
     - property: og:title

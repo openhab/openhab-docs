@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Nanoleaf Light Panels](https://nanoleaf.me/en/consumer-led-lighting/products/smarter-series/nanoleaf-light-panels-smarter-kit/).
 logo: "/logos/nanoleaf.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nanoleaf/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nanoleaf/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nanoleaf/README.md
 head:
   - - meta
     - property: og:title

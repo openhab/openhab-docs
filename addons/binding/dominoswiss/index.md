@@ -6,7 +6,8 @@ type: binding
 description: This binding allows the control of rollershutters, using an eGate as gateway and Dominoswiss radio receivers.
 logo: "/logos/dominoswiss.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dominoswiss/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dominoswiss/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dominoswiss/README.md
 head:
   - - meta
     - property: og:title

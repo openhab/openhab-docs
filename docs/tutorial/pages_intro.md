@@ -1,6 +1,7 @@
 ---
 title: Pages - Introduction
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/pages_intro.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/pages_intro.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/pages_intro.md
 head:
   - - meta
     - property: og:title

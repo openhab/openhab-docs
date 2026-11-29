@@ -6,7 +6,8 @@ type: binding
 description: This is an openHAB binding for [Hunter Douglas PowerView](https://www.hunterdouglas.com/operating-systems/motorized/powerview-motorization/overview) motorized shades via their PowerView hub.
 logo: "/logos/hdpowerview.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hdpowerview/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hdpowerview/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hdpowerview/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: transform
 description: Transformation to convert
 logo: "/logos/geocoding.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.geocoding/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.geocoding/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.geocoding/README.md
 head:
   - - meta
     - property: og:title

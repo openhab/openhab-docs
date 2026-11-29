@@ -6,7 +6,8 @@ type: binding
 description: The Daikin binding allows you to control your Daikin air conditioning units with openHAB.
 logo: "/logos/daikin.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.daikin/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.daikin/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.daikin/README.md
 head:
   - - meta
     - property: og:title

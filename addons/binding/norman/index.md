@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Norman ShadeAuto motorized shades (manufactured by Nien Made) with openHAB.
 logo: "/logos/norman.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.norman/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.norman/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.norman/README.md
 head:
   - - meta
     - property: og:title

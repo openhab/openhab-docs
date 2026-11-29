@@ -1,7 +1,8 @@
 ---
 title: Google Assistant
-source: https://github.com/openhab/openhab-google-assistant/edit/main/docs/USAGE.md
+source: https://github.com/openhab/openhab-google-assistant/blob/main/docs/USAGE.md
 description: "Google Assistant is Google's virtual personal assistant and uses Actions on Google as the platform for \"Actions\" (software applications) to extend the functionality of the Google Assistant."
+edit: https://github.com/openhab/openhab-google-assistant/edit/main/docs/USAGE.md
 head:
   - - meta
     - property: og:title

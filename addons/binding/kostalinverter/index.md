@@ -6,7 +6,8 @@ type: binding
 description: Scrapes the web interface of the inverter for the metrics of the supported channels below.
 logo: "/logos/kostalinverter.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kostalinverter/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.kostalinverter/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kostalinverter/README.md
 head:
   - - meta
     - property: og:title

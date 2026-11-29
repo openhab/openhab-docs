@@ -1,6 +1,7 @@
 ---
 title: Chat
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/chat.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/chat.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/chat.md
 head:
   - - meta
     - property: og:title

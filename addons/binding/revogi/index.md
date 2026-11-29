@@ -5,7 +5,8 @@ title: Revogi - Bindings
 type: binding
 description: This binding is written to control Revogi devices.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.revogi/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.revogi/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.revogi/README.md
 head:
   - - meta
     - property: og:title

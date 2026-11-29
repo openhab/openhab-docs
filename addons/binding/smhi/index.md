@@ -5,7 +5,8 @@ title: Smhi - Bindings
 type: binding
 description: This binding gets hourly and daily forecast from SMHI - the Swedish Meteorological and Hydrological Institute.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.smhi/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.smhi/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.smhi/README.md
 head:
   - - meta
     - property: og:title

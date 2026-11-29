@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Units of Measurements
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-uom.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-uom.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-uom.md
 head:
   - - meta
     - property: og:title

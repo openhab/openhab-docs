@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Notifications
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-notifications.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-notifications.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-notifications.md
 head:
   - - meta
     - property: og:title

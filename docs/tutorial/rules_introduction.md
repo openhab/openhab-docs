@@ -1,6 +1,7 @@
 ---
 title:  Rules - Introduction
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_introduction.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/rules_introduction.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_introduction.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: The Hayward OmniLogic binding integrates the OmniLogic pool controller using the Hayward API.
 logo: "/logos/haywardomnilogic.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.haywardomnilogic/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.haywardomnilogic/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.haywardomnilogic/README.md
 head:
   - - meta
     - property: og:title

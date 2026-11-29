@@ -6,7 +6,8 @@ type: binding
 description: This binding allows you to notify supported devices using the [Pushbullet API](https://docs.pushbullet.com).
 logo: "/logos/pushbullet.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pushbullet/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pushbullet/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pushbullet/README.md
 head:
   - - meta
     - property: og:title

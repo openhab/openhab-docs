@@ -6,7 +6,8 @@ type: binding
 description: "[Souliss](https://souliss.github.io/) is a networking framework for Arduino and compatible boards, designed to let you easily build a smart home distributed over multiple boards via Ethernet, Wi‑Fi, wireless point‑to‑point, and RS‑485 bus."
 logo: "/logos/souliss.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.souliss/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.souliss/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.souliss/README.md
 head:
   - - meta
     - property: og:title

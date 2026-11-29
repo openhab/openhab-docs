@@ -13,9 +13,16 @@ def verbose(message)
   puts message if $verbose
 end
 
-# Converts a GitHub "blob" URL into the URL of GitHub's web editor for that file
+# Converts a GitHub "blob" URL into the URL of GitHub's web editor for that file, returns nil for other URLs
 def github_edit_url(url)
-  url.sub(%r{(https://github\.com/[^/\s]+/[^/\s]+)/blob/}, '\\1/edit/')
+  match = url.match(%r{\A(https://github\.com/[^/\s]+/[^/\s]+)/blob/(.+)\z})
+  match && "#{match[1]}/edit/#{match[2]}"
+end
+
+# Writes the "edit" frontmatter entry used for the "Edit this page" link, if the source can be edited on GitHub
+def put_edit_url(out, source)
+  edit_url = github_edit_url(source.strip)
+  out.puts "edit: #{edit_url}" if edit_url
 end
 
 # Reads the value of a single-line YAML frontmatter entry, falling back to the raw text if it is not valid YAML
@@ -26,11 +33,29 @@ rescue Psych::Exception
   line.sub(/\A#{key}:\s*/, "").chomp
 end
 
+# Returns the text of the first level 1 heading outside of code blocks, or nil
+def first_heading(lines)
+  fence = nil
+  lines.each do |line|
+    if (match = line.match(/\A\s*(`{3,}|~{3,})/))
+      if fence.nil?
+        fence = match[1]
+      elsif match[1].start_with?(fence)
+        fence = nil
+      end
+    elsif fence.nil? && line.start_with?("# ")
+      return line.delete_prefix("# ").strip
+    end
+  end
+  nil
+end
+
 # This function converts a "source" file to something looking good in VitePress
 def process_markdown(indir, file, outdir, source, outfile = nil)
   in_frontmatter = false
   frontmatter_processed = false
   has_source = false
+  existing_source = nil
   og_title = "openHAB"
   og_description = "a vendor and technology agnostic open source automation software for your home"
 
@@ -43,13 +68,21 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
     return
   end
 
+  lines = input_path.readlines.map { |line| line.sub(/\r\n\z/, "\n") }
+  # Add an empty frontmatter if there is none, so that it is completed below
+  line_offset = 0
+  unless lines.first&.chomp == "---"
+    lines.unshift(+"---\n", +"---\n")
+    line_offset = 2
+  end
+  # Used as OpenGraph title if the frontmatter has no title
+  og_title = first_heading(lines) || og_title
+
   output_path.dirname.mkpath
   output_path.open("w") do |out|
-    input_path.each_line.with_index(1) do |line, line_number|
-      next if line =~ /^layout: documentation/
-      next if line =~ /^layout: tutorial/
-      next if line =~ /^layout: developers/
-      next if line =~ /^layout: intro/
+    lines.each.with_index(1 - line_offset) do |line, line_number|
+      # Jekyll layouts, still used by external content (e.g. openHABian), would select a non-existing VitePress layout
+      next if line =~ /^layout: (documentation|tutorial|developers|intro)/
       next if line =~ /^{% include base.html %}/
       next if line =~ /\{: #/
       next if line =~ /\{::options/
@@ -58,8 +91,7 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
 
       if in_frontmatter && line =~ /^source:/
         has_source = true
-        # The source is used for the "Edit this page" link
-        line = github_edit_url(line)
+        existing_source = frontmatter_value(line, "source")
       end
 
       og_title = frontmatter_value(line, "title") if in_frontmatter && line =~ /^title:/
@@ -73,10 +105,13 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
         if !in_frontmatter
           in_frontmatter = true
         elsif !frontmatter_processed
-          if !has_source && source
+          if has_source
+            put_edit_url(out, existing_source)
+          elsif source
             # Prefer already present source
-            out.puts "source: #{github_edit_url(source)}"
-          elsif !has_source
+            out.puts "source: #{source}"
+            put_edit_url(out, source)
+          else
             # Try to determine the source
             outdir_parts = outdir.split("/")
             addons_idx = outdir_parts.index("addons")
@@ -106,7 +141,10 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
                 source = "https://github.com/openhab/openhab-addons/blob/#{ADDONS_REPO_BRANCH}/bundles/org.openhab.#{addon_type}.#{addon}/README.md"
               end
 
-              out.puts "source: #{github_edit_url(source)}" if source != ""
+              if source != ""
+                out.puts "source: #{source}"
+                put_edit_url(out, source)
+              end
 
               # For sub-bundles, set the "prev" link to the main add-on
               out.puts "prev: ../#{addon.split(".")[0]}/" if addon.include?(".")

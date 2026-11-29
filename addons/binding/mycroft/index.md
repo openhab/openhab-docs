@@ -6,7 +6,8 @@ type: binding
 description: This binding connects to Mycroft A.I. in order to control it or react to events by listening on the message bus.
 logo: "/logos/mycroft.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mycroft/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mycroft/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mycroft/README.md
 head:
   - - meta
     - property: og:title

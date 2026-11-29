@@ -1,6 +1,7 @@
 ---
 title: Bundle Management
-source: https://github.com/openhab/openhab-docs/edit/main/src/administration/bundles.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/administration/bundles.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/administration/bundles.md
 head:
   - - meta
     - property: og:title

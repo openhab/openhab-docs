@@ -1,6 +1,7 @@
 ---
 title: openHABian Mail Configuration
-source: https://github.com/openhab/openhabian/edit/main/docs/openhabian-exim.md
+source: https://github.com/openhab/openhabian/blob/main/docs/openhabian-exim.md
+edit: https://github.com/openhab/openhabian/edit/main/docs/openhabian-exim.md
 head:
   - - meta
     - property: og:title

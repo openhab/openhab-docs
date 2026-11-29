@@ -1,6 +1,7 @@
 ---
 title: Standard Conditions
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/standard-conditions.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/standard-conditions.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/standard-conditions.md
 head:
   - - meta
     - property: og:title

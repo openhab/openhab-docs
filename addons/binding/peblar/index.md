@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Peblar EV Charger](https://www.peblar.com) via its local REST API.
 logo: "/logos/peblar.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.peblar/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.peblar/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.peblar/README.md
 head:
   - - meta
     - property: og:title

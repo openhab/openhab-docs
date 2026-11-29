@@ -6,7 +6,8 @@ type: binding
 description: This binding provides integration with Digiplex/EVO alarm systems from [Paradox](https://paradox.com).
 logo: "/logos/digiplex.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.digiplex/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.digiplex/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.digiplex/README.md
 head:
   - - meta
     - property: og:title

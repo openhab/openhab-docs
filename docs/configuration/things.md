@@ -1,6 +1,7 @@
 ---
 title: Things
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/things.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/things.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/things.md
 head:
   - - meta
     - property: og:title

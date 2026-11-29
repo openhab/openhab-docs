@@ -6,7 +6,8 @@ type: binding
 description: The Webex Teams binding lets you send messages to [Webex Teams](https://web.webex.com/) users and rooms via rule actions.
 logo: "/logos/webexteams.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.webexteams/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.webexteams/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.webexteams/README.md
 head:
   - - meta
     - property: og:title

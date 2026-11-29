@@ -6,7 +6,8 @@ type: binding
 description: This binding monitors and manages DD-WRT, OpenWrt, Tomato, and other Linux-based routers and access points via SSH.
 logo: "/logos/ddwrt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ddwrt/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ddwrt/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ddwrt/README.md
 head:
   - - meta
     - property: og:title

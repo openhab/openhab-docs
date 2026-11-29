@@ -5,7 +5,8 @@ title: OJElectronics - Bindings
 type: binding
 description: With this binding it is possible to connect [OWD5/MWD5 Thermostat](https://ojelectronics.com/floorheating/products/wifi-thermostat-owd5/) of OJ Electronics.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ojelectronics/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ojelectronics/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ojelectronics/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: Binding to retrieve the Weather Warnings of the 'Deutscher Wetterdienstes' from the [DWD Geoserver](https://maps.dwd.de/geoserver/web/).
 logo: "/logos/dwdunwetter.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dwdunwetter/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dwdunwetter/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dwdunwetter/README.md
 head:
   - - meta
     - property: og:title

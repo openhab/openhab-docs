@@ -5,7 +5,8 @@ title: WiFi LED - Bindings
 type: binding
 description: This binding is used to control LED strips connected via Wi‑Fi.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wifiled/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.wifiled/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wifiled/README.md
 head:
   - - meta
     - property: og:title

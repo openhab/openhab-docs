@@ -1,6 +1,7 @@
 ---
 title: Creating Personal Widgets
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/personal-widgets.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/personal-widgets.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/personal-widgets.md
 head:
   - - meta
     - property: og:title

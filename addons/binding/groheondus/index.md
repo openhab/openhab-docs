@@ -6,7 +6,8 @@ type: binding
 description: The GROHE ONDUS Binding provides access to data collected by a GROHE ONDUS appliance, such as a [GROHE Sense Guard](https://www.grohe.de/de_de/smarthome/grohe-sense-guard/).
 logo: "/logos/groheondus.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.groheondus/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.groheondus/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.groheondus/README.md
 head:
   - - meta
     - property: og:title

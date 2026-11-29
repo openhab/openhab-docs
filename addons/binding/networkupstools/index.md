@@ -6,7 +6,8 @@ type: binding
 description: The primary goal of the [Network UPS Tools](https://networkupstools.org/) (NUT) project is to provide support for power devices, such as uninterruptible power supplies (UPS), Power Distribution Units and Solar Controllers.
 logo: "/logos/networkupstools.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.networkupstools/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.networkupstools/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.networkupstools/README.md
 head:
   - - meta
     - property: og:title

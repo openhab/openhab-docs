@@ -6,7 +6,8 @@ type: binding
 description: This extension adds support for [Ruuvi Tag](https://ruuvi.com/) and [Ruuvi Air](https://ruuvi.com/) sensor beacons.
 logo: "/logos/bluetooth.ruuvitag.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.ruuvitag/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.ruuvitag/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.ruuvitag/README.md
 prev: ../bluetooth/
 head:
   - - meta

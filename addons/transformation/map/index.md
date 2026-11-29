@@ -6,7 +6,8 @@ type: transform
 description: Transforms the input by mapping it to another string.
 logo: "/logos/map.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.map/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.map/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.map/README.md
 head:
   - - meta
     - property: og:title

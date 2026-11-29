@@ -6,7 +6,8 @@ type: binding
 description: This binding allows you to integrate feeds in the openHAB environment.
 logo: "/logos/feed.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.feed/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.feed/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.feed/README.md
 head:
   - - meta
     - property: og:title

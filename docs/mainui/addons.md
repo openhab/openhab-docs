@@ -1,6 +1,7 @@
 ---
 title: Add-on Store
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/addons.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/addons.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/addons.md
 head:
   - - meta
     - property: og:title

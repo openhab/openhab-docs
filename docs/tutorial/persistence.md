@@ -1,6 +1,7 @@
 ---
 title:  Persistence
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/persistence.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/persistence.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/persistence.md
 head:
   - - meta
     - property: og:title

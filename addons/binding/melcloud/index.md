@@ -6,7 +6,8 @@ type: binding
 description: This is an openHAB binding for Mitsubishi [MELCloud](https://www.melcloud.com/) and [MELCloud Home](https://melcloudhome.com/).
 logo: "/logos/melcloud.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.melcloud/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.melcloud/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.melcloud/README.md
 head:
   - - meta
     - property: og:title

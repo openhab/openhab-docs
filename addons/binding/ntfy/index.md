@@ -6,7 +6,8 @@ type: binding
 description: The Ntfy binding enables openHAB to publish notifications to Ntfy-compatible servers (for example [ntfy.sh](https://ntfy.sh) or a self-hosted ntfy-compatible endpoint).
 logo: "/logos/ntfy.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ntfy/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ntfy/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ntfy/README.md
 head:
   - - meta
     - property: og:title

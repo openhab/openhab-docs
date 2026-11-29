@@ -6,7 +6,8 @@ type: binding
 description: Supports the ZoneMinder video surveillance system.
 logo: "/logos/zoneminder.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.zoneminder/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.zoneminder/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.zoneminder/README.md
 head:
   - - meta
     - property: og:title

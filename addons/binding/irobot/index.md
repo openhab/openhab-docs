@@ -6,7 +6,8 @@ type: binding
 description: This binding provides integration of products by iRobot company (<https://www.irobot.com/>). It is currently developed
 logo: "/logos/irobot.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.irobot/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.irobot/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.irobot/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: voice
 description: Google Cloud STT Service uses the non-free Google Cloud Speech-to-Text API to transcript audio data to text.
 logo: "/logos/googlestt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.googlestt/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.googlestt/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.googlestt/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding now makes it possible to easily integrate almost all of the capabilities of the Kaleidescape control protocol into openHAB.
 logo: "/logos/kaleidescape.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kaleidescape/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.kaleidescape/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kaleidescape/README.md
 head:
   - - meta
     - property: og:title

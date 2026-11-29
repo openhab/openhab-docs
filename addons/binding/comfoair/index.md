@@ -6,7 +6,8 @@ type: binding
 description: This binding allows to monitor and control Zehnder ComfoAir serial controlled ventilation systems via RS232 serial connection.
 logo: "/logos/comfoair.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.comfoair/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.comfoair/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.comfoair/README.md
 head:
   - - meta
     - property: og:title

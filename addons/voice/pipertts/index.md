@@ -6,7 +6,8 @@ type: voice
 description: This voice service allows you to use [Piper](https://github.com/OHF-Voice/piper1-gpl) as your TTS service in openHAB.
 logo: "/logos/pipertts.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.pipertts/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.pipertts/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.pipertts/README.md
 head:
   - - meta
     - property: og:title

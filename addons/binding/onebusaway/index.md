@@ -6,7 +6,8 @@ type: binding
 description: "[OneBusAway](https://onebusaway.org/) is an open source, real-time, transit-information service."
 logo: "/logos/onebusaway.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.onebusaway/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.onebusaway/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.onebusaway/README.md
 head:
   - - meta
     - property: og:title

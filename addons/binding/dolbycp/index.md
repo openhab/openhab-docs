@@ -6,7 +6,8 @@ type: binding
 description: This binding is intended to connect to a _Dolby Digital Cinema Processor CP750_.
 logo: "/logos/dolbycp.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dolbycp/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dolbycp/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dolbycp/README.md
 head:
   - - meta
     - property: og:title

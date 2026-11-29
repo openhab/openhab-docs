@@ -15,7 +15,8 @@ children:
   - Smartify Roller Shutters with openHAB and Shelly
 - - doc/UseCaseWS90WeatherStation
   - 'WS90 Weather Station: Setup and Rain Automation with openHAB'
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.shelly/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.shelly/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.shelly/README.md
 head:
   - - meta
     - property: og:title

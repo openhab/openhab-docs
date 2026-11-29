@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates infrared receivers and blasters manufactured by IRtrans <www.irtrans.de>
 logo: "/logos/irtrans.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.irtrans/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.irtrans/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.irtrans/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Air Conditioners that use the GREE protocol (GREE, Sinclair and others).
 logo: "/logos/gree.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gree/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.gree/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gree/README.md
 head:
   - - meta
     - property: og:title

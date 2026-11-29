@@ -6,7 +6,8 @@ type: binding
 description: This binding can be used to receive image files from FTP clients.
 logo: "/logos/ftpupload.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ftpupload/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ftpupload/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ftpupload/README.md
 head:
   - - meta
     - property: og:title

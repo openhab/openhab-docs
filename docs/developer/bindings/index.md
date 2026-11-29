@@ -1,6 +1,7 @@
 ---
 title: Bindings
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/bindings/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/bindings/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/bindings/index.md
 head:
   - - meta
     - property: og:title

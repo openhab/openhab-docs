@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Date Handling
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-date-handling.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-date-handling.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-date-handling.md
 head:
   - - meta
     - property: og:title

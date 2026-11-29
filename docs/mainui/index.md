@@ -1,6 +1,7 @@
 ---
 title: Main UI
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/index.md
 head:
   - - meta
     - property: og:title

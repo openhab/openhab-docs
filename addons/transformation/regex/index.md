@@ -6,7 +6,8 @@ type: transform
 description: Transforms a source string based on a regular expression (regex) search pattern into a defined result string.
 logo: "/logos/regex.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.regex/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.regex/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.regex/README.md
 head:
   - - meta
     - property: og:title

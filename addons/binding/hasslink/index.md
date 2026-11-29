@@ -11,7 +11,8 @@ children:
   - Device & Entity Filtering
 - - doc/entities
   - Supported Entity Mappings
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hasslink/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hasslink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hasslink/README.md
 head:
   - - meta
     - property: og:title

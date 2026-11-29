@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates JeeLink USB RF receivers and LaCrosseGateways.
 logo: "/logos/jeelink.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.jeelink/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.jeelink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.jeelink/README.md
 head:
   - - meta
     - property: og:title

@@ -5,7 +5,8 @@ title: Pixometer - Bindings
 type: binding
 description: This binding connects to the pixometer API, which can manage your meter readings through a native smartphone app.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pixometer/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pixometer/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pixometer/README.md
 head:
   - - meta
     - property: og:title

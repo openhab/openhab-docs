@@ -5,7 +5,8 @@ title: Radio Browser - Bindings
 type: binding
 description: Radio Browser is a community driven database of internet radio and TV stations, that has an open API that is free for all to use and has multiple servers to ensure up time is high.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.radiobrowser/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.radiobrowser/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.radiobrowser/README.md
 head:
   - - meta
     - property: og:title

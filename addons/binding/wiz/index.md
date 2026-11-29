@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates [WiZ Connected](https://www.wizconnected.com/en-US/) smart devices.
 logo: "/logos/wiz.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wiz/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.wiz/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wiz/README.md
 head:
   - - meta
     - property: og:title

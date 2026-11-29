@@ -6,7 +6,8 @@ type: binding
 description: This binding connects openHAB with Yamaha receivers of product lines CX-A5000, RX-A860, RX-A30xx, RX-A20xx, RX-A10xx, RX-Vxxx, RX-Z7, DSP-Z7, RX-S600, RX-S601D, HTR-xxxx.
 logo: "/logos/yamahareceiver.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.yamahareceiver/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.yamahareceiver/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.yamahareceiver/README.md
 head:
   - - meta
     - property: og:title

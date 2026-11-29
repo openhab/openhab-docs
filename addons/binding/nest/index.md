@@ -6,7 +6,8 @@ type: binding
 description: The Nest binding integrates devices by [Nest](https://store.google.com/category/connected_home) using the [Smart Device Management](https://developers.google.com/nest/device-access/api) (SDM) API.
 logo: "/logos/nest.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nest/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nest/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nest/README.md
 head:
   - - meta
     - property: og:title

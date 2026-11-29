@@ -5,7 +5,8 @@ title: PHC - Bindings
 type: binding
 description: This binding allows you to integrate modules (at the moment AM, EM, JRM and DIM) of PHC without the PHC control (STM) in openHAB.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.phc/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.phc/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.phc/README.md
 head:
   - - meta
     - property: og:title

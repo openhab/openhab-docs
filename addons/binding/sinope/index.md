@@ -5,7 +5,8 @@ title: Sinopé - Bindings
 type: binding
 description: The integration happens through the Sinopé (GT150) bridge, which acts as an IP gateway to the Sinopé devices on the 916 Mhz ISM band.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sinope/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sinope/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sinope/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: The Speedtest Binding can be used to perform a network speed test for your openHAB instance.
 logo: "/logos/speedtest.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.speedtest/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.speedtest/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.speedtest/README.md
 head:
   - - meta
     - property: og:title

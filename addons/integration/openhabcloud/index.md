@@ -6,7 +6,8 @@ type: io
 description: The openHAB Cloud Connector allows connecting the local openHAB runtime to a remote [openHAB Cloud](https://github.com/openhab/openhab-cloud/blob/master/README.md) instance, such as [myopenHAB.org](https://www.myopenHAB.org), which is an instance of the
 logo: "/logos/openhabcloud.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.openhabcloud/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.openhabcloud/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.openhabcloud/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding monitors and controls Philips air purifiers and combined air purifier/humidifiers over the local network.
 logo: "/logos/philipsair.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.philipsair/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.philipsair/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.philipsair/README.md
 head:
   - - meta
     - property: og:title

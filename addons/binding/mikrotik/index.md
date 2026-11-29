@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates [Mikrotik](https://mikrotik.com/) [RouterOS](https://help.mikrotik.com/docs/display/ROS/RouterOS)
 logo: "/logos/mikrotik.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mikrotik/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mikrotik/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mikrotik/README.md
 head:
   - - meta
     - property: og:title

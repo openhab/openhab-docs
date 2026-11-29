@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Rachio irrigation controllers and Smart Hose Timer resources through the Rachio Cloud APIs.
 logo: "/logos/rachio.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.rachio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.rachio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.rachio/README.md
 head:
   - - meta
     - property: og:title

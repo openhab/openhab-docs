@@ -6,7 +6,8 @@ type: binding
 description: This binding connects the [Bond Home](https://bondhome.io/) Bridge to openHAB using the [BOND V2 Local HTTP API](http://docs-local.appbond.com).
 logo: "/logos/bondhome.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bondhome/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bondhome/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bondhome/README.md
 head:
   - - meta
     - property: og:title

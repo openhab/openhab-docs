@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Mill Wi-Fi enabled panel heaters through the Mill cloud service.
 logo: "/logos/millheat.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.millheat/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.millheat/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.millheat/README.md
 head:
   - - meta
     - property: og:title

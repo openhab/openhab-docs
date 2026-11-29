@@ -5,7 +5,8 @@ title: Mi Flora - Bindings
 type: binding
 description: This extension reads the Xiaomi Mi Flora plant sensor (model HHCCJCY01), also sold as Flower Care and under other labels.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.miflora/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.miflora/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.miflora/README.md
 prev: ../bluetooth/
 head:
   - - meta

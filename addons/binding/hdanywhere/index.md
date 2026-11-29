@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates with [HDanywhere](https://www.hdanywhere.co.uk) HDMI matrices.
 logo: "/logos/hdanywhere.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hdanywhere/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hdanywhere/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hdanywhere/README.md
 head:
   - - meta
     - property: og:title

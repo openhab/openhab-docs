@@ -6,7 +6,8 @@ type: binding
 description: This binding controls blind, curtain and gate motors that are directly connected to Wi-Fi and are operated with the _Connector_ app (Dooya) or the _Motion Blinds_ app.
 logo: "/logos/motionblinds.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.motionblinds/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.motionblinds/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.motionblinds/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: The binding provides support for [ArgoClima](https://argoclima.com/en/) Wi-Fi-enabled air conditioning devices which use _Argo Web APP_ for control.
 logo: "/logos/argoclima.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.argoclima/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.argoclima/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.argoclima/README.md
 head:
   - - meta
     - property: og:title

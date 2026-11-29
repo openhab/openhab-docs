@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates printers, which implement the Internet Printing protocol (IPP). This is the successor of the CUPS binding.
 logo: "/logos/ipp.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ipp/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ipp/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ipp/README.md
 head:
   - - meta
     - property: og:title

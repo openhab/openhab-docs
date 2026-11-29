@@ -1,6 +1,7 @@
 ---
 title:  Help & About Page
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/about.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/about.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/about.md
 head:
   - - meta
     - property: og:title

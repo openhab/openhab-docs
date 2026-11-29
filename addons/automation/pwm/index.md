@@ -6,7 +6,8 @@ type: automation
 description: This automation module implements [Pulse Width Modulation (PWM)](https://en.wikipedia.org/wiki/Pulse-width_modulation).
 logo: "/logos/pwm.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.pwm/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.pwm/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.pwm/README.md
 head:
   - - meta
     - property: og:title

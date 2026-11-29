@@ -5,7 +5,8 @@ title: Video Disk Recorder (VDR) - Bindings
 type: binding
 description: The Video Disk Recorder (VDR) binding allows openHAB to control your own [Video Disk Recorder](https://www.tvdr.de).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.vdr/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.vdr/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.vdr/README.md
 head:
   - - meta
     - property: og:title

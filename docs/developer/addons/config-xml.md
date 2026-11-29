@@ -1,6 +1,7 @@
 ---
 title: Configuration Descriptions
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/config-xml.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/addons/config-xml.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/config-xml.md
 head:
   - - meta
     - property: og:title

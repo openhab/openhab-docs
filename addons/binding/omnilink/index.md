@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Omni and Lumina](https://www.leviton.com/en/products/security-automation/automation-av-controllers/omni-security-systems) line of home automation systems.
 logo: "/logos/omnilink.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.omnilink/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.omnilink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.omnilink/README.md
 head:
   - - meta
     - property: og:title

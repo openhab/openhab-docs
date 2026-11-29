@@ -5,7 +5,8 @@ title: Remote openHAB - Bindings
 type: binding
 description: The Remote openHAB binding allows to communicate with remote openHAB servers.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.remoteopenhab/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.remoteopenhab/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.remoteopenhab/README.md
 head:
   - - meta
     - property: og:title

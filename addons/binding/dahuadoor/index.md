@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates Dahua VTO Villastation door controllers with openHAB, enabling doorbell notifications, camera snapshots, and remote door control.
 logo: "/logos/dahuadoor.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dahuadoor/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dahuadoor/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dahuadoor/README.md
 head:
   - - meta
     - property: og:title

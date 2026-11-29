@@ -1,6 +1,7 @@
 ---
 title: OSGi Declarative Services
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/osgids.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/osgi/osgids.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/osgids.md
 head:
   - - meta
     - property: og:title

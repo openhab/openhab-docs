@@ -1,6 +1,7 @@
 ---
 title: JsonDB Storage
-source: https://github.com/openhab/openhab-docs/edit/main/src/administration/jsondb.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/administration/jsondb.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/administration/jsondb.md
 head:
   - - meta
     - property: og:title

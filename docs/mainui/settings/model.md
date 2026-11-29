@@ -1,6 +1,7 @@
 ---
 title: Settings - Model
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/model.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/model.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/model.md
 head:
   - - meta
     - property: og:title

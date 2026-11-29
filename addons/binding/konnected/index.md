@@ -6,7 +6,8 @@ type: binding
 description: This binding is for interacting with a [Konnected Alarm Panel](https://konnected.io/).
 logo: "/logos/konnected.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.konnected/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.konnected/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.konnected/README.md
 head:
   - - meta
     - property: og:title

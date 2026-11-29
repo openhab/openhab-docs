@@ -6,7 +6,8 @@ type: binding
 description: "<!-- markdownlint-disable MD033 -->"
 logo: "/logos/huesync.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.huesync/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.huesync/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.huesync/README.md
 head:
   - - meta
     - property: og:title

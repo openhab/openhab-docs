@@ -6,7 +6,8 @@ type: binding
 description: "[Kodi](https://kodi.tv) (formerly known as XBMC) is a free and open source (GPL) software media center for playing videos, music, pictures, games, and more."
 logo: "/logos/kodi.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kodi/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.kodi/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kodi/README.md
 head:
   - - meta
     - property: og:title

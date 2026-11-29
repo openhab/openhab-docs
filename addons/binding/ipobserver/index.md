@@ -6,7 +6,8 @@ type: binding
 description: This binding is for any weather station that sends data to an IP Observer module.
 logo: "/logos/ipobserver.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ipobserver/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ipobserver/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ipobserver/README.md
 head:
   - - meta
     - property: og:title

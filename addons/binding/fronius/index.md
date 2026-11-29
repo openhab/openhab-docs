@@ -6,7 +6,8 @@ type: binding
 description: This binding uses the [Fronius Solar API V1](https://www.fronius.com/en/solar-energy/installers-partners/technical-data/all-products/system-monitoring/open-interfaces/fronius-solar-api-json-) to obtain data from Fronius devices.
 logo: "/logos/fronius.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fronius/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.fronius/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fronius/README.md
 head:
   - - meta
     - property: og:title

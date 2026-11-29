@@ -6,7 +6,8 @@ type: binding
 description: This binding adds support to control Tapo (Copyright © TP-Link Corporation Limited) Smart Home devices and for IP cameras from your local openHAB system.
 logo: "/logos/tapocontrol.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tapocontrol/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tapocontrol/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tapocontrol/README.md
 head:
   - - meta
     - property: og:title

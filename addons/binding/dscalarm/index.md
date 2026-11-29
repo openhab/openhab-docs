@@ -6,7 +6,8 @@ type: binding
 description: The DSC PowerSeries Alarm System is a popular do-it-yourself home security system, which can be monitored and controlled remotely through a standard web-browser or mobile device.
 logo: "/logos/dscalarm.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dscalarm/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dscalarm/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dscalarm/README.md
 head:
   - - meta
     - property: og:title

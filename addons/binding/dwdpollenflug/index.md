@@ -6,7 +6,8 @@ type: binding
 description: The 'Deutsche Wetterdienst' (DWD) reports the current pollen count index for Germany on a daily base and a forecast for tomorrow and the day after tomorrow.
 logo: "/logos/dwdpollenflug.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dwdpollenflug/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dwdpollenflug/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dwdpollenflug/README.md
 head:
   - - meta
     - property: og:title

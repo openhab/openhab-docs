@@ -1,3 +1,14 @@
+---
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/CONTRIBUTING.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/CONTRIBUTING.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHAB Main UI Documentation"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
+---
 # openHAB Main UI Documentation
 
 The documentation located in this directory (`mainui`) is picked up by Main UI's sidebar help (<kbd>Shift</kbd><kbd>Alt</kbd><kbd>D</kbd>).

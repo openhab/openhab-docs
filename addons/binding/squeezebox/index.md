@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Logitech Media Server](https://www.mysqueezebox.com) and compatible Squeeze players.
 logo: "/logos/squeezebox.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.squeezebox/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.squeezebox/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.squeezebox/README.md
 head:
   - - meta
     - property: og:title

@@ -5,7 +5,8 @@ title: Ruuvi Gateway MQTT - Bindings
 type: binding
 description: This binding allows integration of Ruuvi sensors via MQTT data, as collected by [Ruuvi Gateway](https://ruuvi.com/gateway/).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mqtt.ruuvigateway/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mqtt.ruuvigateway/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mqtt.ruuvigateway/README.md
 prev: ../mqtt/
 head:
   - - meta

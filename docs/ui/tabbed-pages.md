@@ -1,6 +1,7 @@
 ---
 title: Tabbed Pages
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/tabbed-pages.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/tabbed-pages.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/tabbed-pages.md
 head:
   - - meta
     - property: og:title

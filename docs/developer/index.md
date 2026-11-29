@@ -1,6 +1,7 @@
 ---
 title: Developer Guide
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/index.md
 head:
   - - meta
     - property: og:title

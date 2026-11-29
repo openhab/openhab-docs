@@ -6,7 +6,8 @@ type: binding
 description: This addon supports connecting with BambuLab 3D printers in local mode.
 logo: "/logos/bambulab.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bambulab/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bambulab/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bambulab/README.md
 head:
   - - meta
     - property: og:title

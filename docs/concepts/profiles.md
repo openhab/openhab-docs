@@ -1,6 +1,7 @@
 ---
 title: Profiles
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/profiles.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/profiles.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/profiles.md
 head:
   - - meta
     - property: og:title

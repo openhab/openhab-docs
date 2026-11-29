@@ -1,6 +1,7 @@
 ---
 title: Developer Tools - Widgets
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/widgets.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/developer/widgets.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/widgets.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding adds Anker SOLIX device support as a Modbus sub-binding.
 logo: "/logos/modbus.ankersolix.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.ankersolix/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.ankersolix/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.ankersolix/README.md
 prev: ../modbus/
 head:
   - - meta

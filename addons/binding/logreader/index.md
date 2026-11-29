@@ -6,7 +6,8 @@ type: binding
 description: This binding reads and analyzes log files. Search patterns are fully configurable, therefore different kind of log files should be possible to monitor by this binding.
 logo: "/logos/logreader.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.logreader/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.logreader/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.logreader/README.md
 head:
   - - meta
     - property: og:title

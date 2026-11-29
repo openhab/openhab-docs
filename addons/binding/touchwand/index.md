@@ -5,7 +5,8 @@ title: TouchWand - Bindings
 type: binding
 description: TouchWand Wanderfull™ Hub basic is a plug & play Z-Wave based controller that uses Wi-Fi and Bluetooth to easily connect all smart home components.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.touchwand/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.touchwand/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.touchwand/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Settings - Pages
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/pages.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/pages.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/pages.md
 head:
   - - meta
     - property: og:title

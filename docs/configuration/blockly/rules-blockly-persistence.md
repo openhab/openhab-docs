@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Persistence
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-persistence.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-persistence.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-persistence.md
 head:
   - - meta
     - property: og:title

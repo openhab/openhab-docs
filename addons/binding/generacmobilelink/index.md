@@ -6,7 +6,8 @@ type: binding
 description: This binding communicates with the Generac MobileLink API and reports on the status of Generac manufactured generators, including versions resold under the brands Eaton, Honeywell and Siemens.
 logo: "/logos/generacmobilelink.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.generacmobilelink/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.generacmobilelink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.generacmobilelink/README.md
 head:
   - - meta
     - property: og:title

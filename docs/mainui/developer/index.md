@@ -1,6 +1,7 @@
 ---
 title: Developer Tools - Overview
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/developer/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/index.md
 head:
   - - meta
     - property: og:title

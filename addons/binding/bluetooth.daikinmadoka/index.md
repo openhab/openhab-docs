@@ -5,7 +5,8 @@ title: DaikinMadoka - Bindings
 type: binding
 description: This extension implements communication with Daikin Madoka BRC1H thermostat over Bluetooth Low Energy (BLE) communication protocol.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.daikinmadoka/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.daikinmadoka/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.daikinmadoka/README.md
 prev: ../bluetooth/
 head:
   - - meta

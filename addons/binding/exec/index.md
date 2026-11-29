@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the possibility to execute arbitrary shell commands.
 logo: "/logos/exec.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.exec/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.exec/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.exec/README.md
 head:
   - - meta
     - property: og:title

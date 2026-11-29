@@ -6,7 +6,8 @@ type: binding
 description: This is the binding for [Gardena smart system](https://www.gardena.com/smart).
 logo: "/logos/gardena.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gardena/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.gardena/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gardena/README.md
 head:
   - - meta
     - property: og:title

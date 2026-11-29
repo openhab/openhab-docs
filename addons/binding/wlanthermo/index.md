@@ -5,7 +5,8 @@ title: WlanThermo - Bindings
 type: binding
 description: This binding add support for the WlanThermo BBQ Thermometer.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wlanthermo/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.wlanthermo/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wlanthermo/README.md
 head:
   - - meta
     - property: og:title

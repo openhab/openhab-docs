@@ -5,7 +5,8 @@ title: OneWire GPIO - Bindings
 type: binding
 description: This binding reads temperature values from OneWire bus sensors connected to the GPIO bus on a Raspberry Pi.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.onewiregpio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.onewiregpio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.onewiregpio/README.md
 head:
   - - meta
     - property: og:title

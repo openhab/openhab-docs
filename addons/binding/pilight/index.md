@@ -5,7 +5,8 @@ title: pilight - Bindings
 type: binding
 description: The pilight binding allows openHAB to communicate with a [pilight](https://www.pilight.org/) instance running pilight version 6.0 or greater.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pilight/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pilight/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pilight/README.md
 head:
   - - meta
     - property: og:title

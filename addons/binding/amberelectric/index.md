@@ -6,7 +6,8 @@ type: binding
 description: A binding that supports the Australian energy retailer Amber's API (<https://www.amber.com.au/>) and provides data on the current pricing for buying and selling power, as well as the current level of renewables in the Australian National Electricity Market (NEM).
 logo: "/logos/amberelectric.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.amberelectric/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.amberelectric/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.amberelectric/README.md
 head:
   - - meta
     - property: og:title

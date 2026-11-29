@@ -6,7 +6,8 @@ type: binding
 description: A binding that supports the Australian brand Emerald's range of Heat Pump Hot Water Services (HWS), providing information and control into openHAB.
 logo: "/logos/emerald.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.emerald/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.emerald/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.emerald/README.md
 head:
   - - meta
     - property: og:title

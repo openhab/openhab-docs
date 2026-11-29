@@ -6,7 +6,8 @@ type: binding
 description: The senseBox binding integrates environment data from the [senseBox](https://sensebox.de/)
 logo: "/logos/sensebox.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sensebox/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sensebox/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sensebox/README.md
 head:
   - - meta
     - property: og:title

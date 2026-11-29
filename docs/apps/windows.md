@@ -1,6 +1,7 @@
 ---
 title: Windows 10 App
-source: https://github.com/openhab/openhab-docs/edit/main/src/apps/windows.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/apps/windows.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/apps/windows.md
 head:
   - - meta
     - property: og:title

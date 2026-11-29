@@ -6,7 +6,8 @@ type: binding
 description: This is the binding for the [eQ-3 MAX! Home Solution](https://www.eq-3.de/).
 logo: "/logos/max.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.max/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.max/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.max/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: FAQ
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/faq.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/addons/faq.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/faq.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: The Plugwise Home Automation binding adds support to openHAB for the [Plugwise Home Automation ecosystem](https://www.plugwise.com/en_US/adam_zone_control).
 logo: "/logos/plugwiseha.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.plugwiseha/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.plugwiseha/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.plugwiseha/README.md
 head:
   - - meta
     - property: og:title

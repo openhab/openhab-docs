@@ -5,7 +5,8 @@ title: openHAB Hue Emulation - System Integrations
 type: io
 description: Hue Emulation exposes openHAB items as Philips Hue lights to Hue API-compatible applications like Amazon Echos, Google Homes, or any other Hue-compatible application.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.hueemulation/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.hueemulation/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.hueemulation/README.md
 head:
   - - meta
     - property: og:title

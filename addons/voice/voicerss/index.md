@@ -6,7 +6,8 @@ type: voice
 description: VoiceRSS is an Internet based TTS service hosted at <https://api.voicerss.org>.
 logo: "/logos/voicerss.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.voicerss/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.voicerss/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.voicerss/README.md
 head:
   - - meta
     - property: og:title

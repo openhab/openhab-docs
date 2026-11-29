@@ -6,7 +6,8 @@ type: binding
 description: This binding can be used to control an OPPO UDP-203/205 & BDP-83/93/95/103/105 Blu-ray player or DV-983H DVD player.
 logo: "/logos/oppo.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.oppo/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.oppo/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.oppo/README.md
 head:
   - - meta
     - property: og:title

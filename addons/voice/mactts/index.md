@@ -6,7 +6,8 @@ type: voice
 description: The macOS Text-to-Speech (TTS) service uses the macOS 'say' command for producing spoken text.
 logo: "/logos/mactts.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.mactts/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.mactts/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.mactts/README.md
 head:
   - - meta
     - property: og:title

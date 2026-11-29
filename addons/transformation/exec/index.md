@@ -6,7 +6,8 @@ type: transform
 description: Transforms an input string using an external program.
 logo: "/logos/exec.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.exec/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.exec/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.exec/README.md
 head:
   - - meta
     - property: og:title

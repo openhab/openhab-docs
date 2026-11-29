@@ -6,7 +6,8 @@ type: binding
 description: This binding directly controls a [Qolsys IQ](https://qolsys.com/security/) security panel.
 logo: "/logos/qolsysiq.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.qolsysiq/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.qolsysiq/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.qolsysiq/README.md
 head:
   - - meta
     - property: og:title

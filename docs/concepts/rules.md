@@ -1,3 +1,14 @@
+---
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/rules.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/rules.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
+---
 # Rules
 
 openHAB is about home automation, but to create home automation we need to define rules.

@@ -5,7 +5,8 @@ title: YIOremote - Bindings
 type: binding
 description: This binding controls a YIO Remote/Dock setup. YIO Remote/Dock is a smart-home solution that includes an IP‑based remote. More information is available at [yio-remote.com](https://www.yio-remote.com/) or in the [community forum](https://community.yio-remote.com/).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.yioremote/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.yioremote/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.yioremote/README.md
 head:
   - - meta
     - property: og:title

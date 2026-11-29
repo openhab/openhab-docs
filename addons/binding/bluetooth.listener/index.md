@@ -5,7 +5,8 @@ title: Listener - Bindings
 type: binding
 description: Bluetooth extension that supports receiving broadcasted data.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.listener/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.listener/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.listener/README.md
 prev: ../bluetooth/
 head:
   - - meta

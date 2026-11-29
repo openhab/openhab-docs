@@ -6,7 +6,8 @@ type: binding
 description: This is an openHAB binding for Tellstick devices produced by Telldus, a Swedish company based in Lund.
 logo: "/logos/tellstick.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tellstick/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tellstick/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tellstick/README.md
 head:
   - - meta
     - property: og:title

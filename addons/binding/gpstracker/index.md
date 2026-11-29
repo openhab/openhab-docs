@@ -6,7 +6,8 @@ type: binding
 description: This binding allows you to connect mobile GPS tracker applications to openHAB and process GPS location reports.
 logo: "/logos/gpstracker.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gpstracker/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.gpstracker/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gpstracker/README.md
 head:
   - - meta
     - property: og:title

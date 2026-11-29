@@ -6,7 +6,8 @@ type: binding
 description: This binding is for the UK Based Met Office Data Hub, weather service.
 logo: "/logos/metofficedatahub.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.metofficedatahub/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.metofficedatahub/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.metofficedatahub/README.md
 head:
   - - meta
     - property: og:title

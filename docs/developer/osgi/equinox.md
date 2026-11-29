@@ -1,6 +1,7 @@
 ---
 title: Equinox
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/equinox.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/osgi/equinox.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/osgi/equinox.md
 head:
   - - meta
     - property: og:title

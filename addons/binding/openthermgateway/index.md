@@ -6,7 +6,8 @@ type: binding
 description: This binding is used to integrate the OpenTherm Gateway into openHAB.
 logo: "/logos/openthermgateway.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openthermgateway/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.openthermgateway/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openthermgateway/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates with a <https://luxom.io/> based system through a Luxom IP interface module.
 logo: "/logos/luxom.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.luxom/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.luxom/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.luxom/README.md
 head:
   - - meta
     - property: og:title

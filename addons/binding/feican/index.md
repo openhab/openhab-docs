@@ -6,7 +6,8 @@ type: binding
 description: This binding adds support for the Feican Wi-Fi version of the smart light LED Bulb, the WiFi RGBW Bulb.
 logo: "/logos/feican.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.feican/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.feican/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.feican/README.md
 head:
   - - meta
     - property: og:title

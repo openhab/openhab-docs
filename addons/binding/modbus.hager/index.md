@@ -6,7 +6,8 @@ type: binding
 description: Integrates the Hager Flow energy management system into openHAB over Modbus.
 logo: "/logos/modbus.hager.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.hager/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.hager/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.hager/README.md
 prev: ../modbus/
 head:
   - - meta

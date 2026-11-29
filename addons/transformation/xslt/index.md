@@ -5,7 +5,8 @@ title: XSLT - Transformation Services
 type: transform
 description: Transforms input using the XML Stylesheet Language for Transformations (XSLT).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.xslt/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.xslt/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.xslt/README.md
 head:
   - - meta
     - property: og:title

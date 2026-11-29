@@ -6,7 +6,8 @@ type: binding
 description: The myUplink binding is used to get 'live data' from from Nibe heat pumps without plugging any custom devices into your heat pump.
 logo: "/logos/myuplink.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.myuplink/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.myuplink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.myuplink/README.md
 head:
   - - meta
     - property: og:title

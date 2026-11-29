@@ -1,6 +1,7 @@
 ---
 title: Multimedia
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/multimedia.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/multimedia.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/multimedia.md
 head:
   - - meta
     - property: og:title

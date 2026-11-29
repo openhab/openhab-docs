@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [ATAG ONE](https://www.atag.nl/producten/thermostaten/atag-one) smart thermostat with openHAB.
 logo: "/logos/atagone.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.atagone/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.atagone/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.atagone/README.md
 head:
   - - meta
     - property: og:title

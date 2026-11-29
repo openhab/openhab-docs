@@ -5,7 +5,8 @@ title: Robonect - Bindings
 type: binding
 description: Robonect is a piece of hardware which has to be put into your Husqvarna, Gardena and other branded automower and makes it accessible in your internal network.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.robonect/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.robonect/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.robonect/README.md
 head:
   - - meta
     - property: og:title

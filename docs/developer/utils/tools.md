@@ -1,6 +1,7 @@
 ---
 title: Framework Tools
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/utils/tools.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/utils/tools.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/utils/tools.md
 head:
   - - meta
     - property: og:title

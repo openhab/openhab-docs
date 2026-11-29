@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Fronius Wattpilot EV charging stations](https://www.fronius.com/en-gb/uk/solar-energy/installers-partners/products-solutions/residential-energy-solutions/e-mobility-and-photovoltaic-residential/wattpilot-ev-charging-solution-for-homes)
 logo: "/logos/froniuswattpilot.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.froniuswattpilot/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.froniuswattpilot/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.froniuswattpilot/README.md
 head:
   - - meta
     - property: og:title

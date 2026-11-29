@@ -6,7 +6,8 @@ type: binding
 description: This binding communicates with the <www.wolf-smartset.de> API and provides values readonly.
 logo: "/logos/wolfsmartset.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wolfsmartset/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.wolfsmartset/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.wolfsmartset/README.md
 head:
   - - meta
     - property: og:title

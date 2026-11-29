@@ -5,7 +5,8 @@ title: XPath - Transformation Services
 type: transform
 description: Transforms an [XML](https://www.w3.org/XML/) input using an [XPath](https://www.w3.org/TR/xpath/#section-Expressions) expression.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.xpath/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.xpath/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.xpath/README.md
 head:
   - - meta
     - property: og:title

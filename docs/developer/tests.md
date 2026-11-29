@@ -1,6 +1,7 @@
 ---
 title: Writing tests
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/tests.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/tests.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/tests.md
 head:
   - - meta
     - property: og:title

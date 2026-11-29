@@ -1,6 +1,7 @@
 ---
 title: Thing Discovery
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/discovery.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/discovery.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/discovery.md
 head:
   - - meta
     - property: og:title

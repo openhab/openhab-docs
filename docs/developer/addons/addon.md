@@ -1,6 +1,7 @@
 ---
 title: Add-on Descriptions
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/addon.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/addons/addon.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/addon.md
 head:
   - - meta
     - property: og:title

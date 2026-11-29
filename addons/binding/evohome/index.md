@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the Honeywell evohome system.
 logo: "/logos/evohome.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.evohome/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.evohome/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.evohome/README.md
 head:
   - - meta
     - property: og:title

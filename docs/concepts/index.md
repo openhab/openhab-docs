@@ -1,6 +1,7 @@
 ---
 title: Concepts
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/index.md
 head:
   - - meta
     - property: og:title

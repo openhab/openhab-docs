@@ -6,7 +6,8 @@ type: voice
 description: Mimic (version 3 and above) is an offline open source Text-To-speech engine designed by Mycroft A.I. for the eponym Vocal Assistant, that provides multiple voices, available in different languages and variants.
 logo: "/logos/mimictts.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.mimictts/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.mimictts/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.mimictts/README.md
 head:
   - - meta
     - property: og:title

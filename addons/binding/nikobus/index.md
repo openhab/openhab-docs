@@ -6,7 +6,8 @@ type: binding
 description: This binding allows openHAB to interact with the Nikobus home automation system.
 logo: "/logos/nikobus.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nikobus/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nikobus/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nikobus/README.md
 head:
   - - meta
     - property: og:title

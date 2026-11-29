@@ -5,7 +5,8 @@ title: VeSync - Bindings
 type: binding
 description: Its current support is for the Air Purifiers & Humidifiers branded as Levoit which utilise the VeSync app based on the V2 protocol.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.vesync/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.vesync/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.vesync/README.md
 head:
   - - meta
     - property: og:title

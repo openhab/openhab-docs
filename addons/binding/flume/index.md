@@ -6,7 +6,8 @@ type: binding
 description: This binding will interface with the cloud API to retrieve water usage from your [Flume](https://flumewater.com/) water monitor.
 logo: "/logos/flume.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.flume/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.flume/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.flume/README.md
 head:
   - - meta
     - property: og:title

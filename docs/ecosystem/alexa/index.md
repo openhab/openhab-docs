@@ -1,7 +1,8 @@
 ---
 title: openHAB Skill For Amazon Alexa
-source: https://github.com/openhab/openhab-alexa/edit/main/docs/USAGE.md
+source: https://github.com/openhab/openhab-alexa/blob/main/docs/USAGE.md
 description: "Alexa is an intelligent personal assistant developed by Amazon and designed to run on smart speakers and devices such as the Amazon Echo and Echo Dot."
+edit: https://github.com/openhab/openhab-alexa/edit/main/docs/USAGE.md
 head:
   - - meta
     - property: og:title

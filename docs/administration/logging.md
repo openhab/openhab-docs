@@ -1,6 +1,7 @@
 ---
 title: Logging
-source: https://github.com/openhab/openhab-docs/edit/main/src/administration/logging.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/administration/logging.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/administration/logging.md
 head:
   - - meta
     - property: og:title

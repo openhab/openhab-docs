@@ -6,7 +6,8 @@ type: binding
 description: The Ambient Weather binding integrates weather station data that's stored on the Ambient Weather online service.
 logo: "/logos/ambientweather.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ambientweather/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ambientweather/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ambientweather/README.md
 head:
   - - meta
     - property: og:title

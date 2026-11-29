@@ -1,6 +1,7 @@
 ---
 title: Settings - Scenes
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/scenes.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/scenes.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/scenes.md
 head:
   - - meta
     - property: og:title

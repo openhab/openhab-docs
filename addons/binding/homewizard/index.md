@@ -6,7 +6,8 @@ type: binding
 description: The HomeWizard binding provides access to several HomeWizard devices by using the local API of those devices.
 logo: "/logos/homewizard.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homewizard/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homewizard/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homewizard/README.md
 head:
   - - meta
     - property: og:title

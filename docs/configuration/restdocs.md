@@ -1,6 +1,7 @@
 ---
 title: openHAB REST API
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/restdocs.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/restdocs.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/restdocs.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: The openHAB KNX binding allows to connect to [KNX Home Automation](https://www.knx.org/) installations.
 logo: "/logos/knx.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.knx/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.knx/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.knx/README.md
 head:
   - - meta
     - property: og:title

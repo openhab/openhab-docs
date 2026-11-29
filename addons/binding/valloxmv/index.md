@@ -5,7 +5,8 @@ title: ValloxMV - Bindings
 type: binding
 description: This binding connects to the web interface of the Vallox MV series of ventilation units.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.valloxmv/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.valloxmv/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.valloxmv/README.md
 head:
   - - meta
     - property: og:title

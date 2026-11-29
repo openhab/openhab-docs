@@ -1,6 +1,7 @@
 ---
 title: YAML Things
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/things.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/yaml/things.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/things.md
 head:
   - - meta
     - property: og:title

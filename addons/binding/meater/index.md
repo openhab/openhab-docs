@@ -6,7 +6,8 @@ type: binding
 description: This is an openHAB binding for the MEATER probe, MEATER® is a trademark of Apption Labs™ Limited. A Traeger Company.
 logo: "/logos/meater.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.meater/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.meater/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.meater/README.md
 head:
   - - meta
     - property: og:title

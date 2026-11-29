@@ -5,7 +5,8 @@ title: SunSpec - Bindings
 type: binding
 description: This extension adds support for the SunSpec protocol.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.sunspec/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.sunspec/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.sunspec/README.md
 prev: ../modbus/
 head:
   - - meta

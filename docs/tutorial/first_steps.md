@@ -1,6 +1,7 @@
 ---
 title: Getting Started - First Steps
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/first_steps.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/first_steps.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/first_steps.md
 head:
   - - meta
     - property: og:title

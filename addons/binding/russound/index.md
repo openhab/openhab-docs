@@ -6,7 +6,8 @@ type: binding
 description: This binding provides integration with any Russound system that support the RIO protocol (all MCA systems, all X systems).
 logo: "/logos/russound.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.russound/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.russound/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.russound/README.md
 head:
   - - meta
     - property: og:title

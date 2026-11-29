@@ -6,7 +6,8 @@ type: binding
 description: This binding is intended to use a web-based iCal calendar as an event trigger or presence switch.
 logo: "/logos/icalendar.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.icalendar/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.icalendar/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.icalendar/README.md
 head:
   - - meta
     - property: og:title

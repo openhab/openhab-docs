@@ -6,7 +6,8 @@ type: binding
 description: The OpenGarage binding allows you to control an OpenGarage controller (<https://opensprinkler.com/product/opengarage/>) using openHAB.
 logo: "/logos/opengarage.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.opengarage/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.opengarage/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.opengarage/README.md
 head:
   - - meta
     - property: og:title

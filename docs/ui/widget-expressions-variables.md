@@ -1,6 +1,7 @@
 ---
 title: Widget Expressions & Variables
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/widget-expressions-variables.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/widget-expressions-variables.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/widget-expressions-variables.md
 head:
   - - meta
     - property: og:title

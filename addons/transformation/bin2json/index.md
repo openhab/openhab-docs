@@ -5,7 +5,8 @@ title: Binary to JSON - Transformation Services
 type: transform
 description: Transforms input using the Java Binary Block Parser (JBBP) syntax.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.bin2json/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.bin2json/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.bin2json/README.md
 head:
   - - meta
     - property: og:title

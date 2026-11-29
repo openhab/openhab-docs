@@ -5,7 +5,8 @@ title: TA C.M.I. - Bindings
 type: binding
 description: This binding makes use of the CAN over Ethernet feature of the C.M.I. from Technische Alternative.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tacmi/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tacmi/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tacmi/README.md
 head:
   - - meta
     - property: og:title

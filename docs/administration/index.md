@@ -1,6 +1,7 @@
 ---
 title: Advanced Functionality and Administrative Tasks
-source: https://github.com/openhab/openhab-docs/edit/main/src/administration/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/administration/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/administration/index.md
 head:
   - - meta
     - property: og:title

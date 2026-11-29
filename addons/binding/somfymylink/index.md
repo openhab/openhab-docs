@@ -5,7 +5,8 @@ title: Somfy myLink - Bindings
 type: binding
 description: This binding supports the [Somfy myLink](https://www.somfysystems.com/en-us/products/1811403/mylink-) device for control of Somfy RTS blinds/shades.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.somfymylink/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.somfymylink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.somfymylink/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding connects Panasonic Blu-ray players from 2011/2012 and UHD Blu-ray players from 2018 to openHAB.
 logo: "/logos/panasonicbdp.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.panasonicbdp/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.panasonicbdp/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.panasonicbdp/README.md
 head:
   - - meta
     - property: og:title

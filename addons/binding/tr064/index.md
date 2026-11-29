@@ -5,7 +5,8 @@ title: TR-064 - Bindings
 type: binding
 description: This binding brings support for internet gateway devices that support the TR-064 protocol (e.g. the AVM FritzBox family of routers).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tr064/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tr064/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tr064/README.md
 head:
   - - meta
     - property: og:title

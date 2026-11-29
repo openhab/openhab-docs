@@ -9,7 +9,8 @@ install: manual
 children:
 - - doc/calendar-agenda-widget
   - Calendar Agenda Widget
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.caldav/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.caldav/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.caldav/README.md
 head:
   - - meta
     - property: og:title

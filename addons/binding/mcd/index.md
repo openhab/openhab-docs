@@ -6,7 +6,8 @@ type: binding
 description: This binding allows you to send sensor events from your openHAB environment to the cloud application Managing Care Digital (MCD) by [C&S Computer und Software GmbH](https://www.managingcare.de/).
 logo: "/logos/mcd.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mcd/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mcd/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mcd/README.md
 head:
   - - meta
     - property: og:title

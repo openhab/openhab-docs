@@ -6,7 +6,8 @@ type: binding
 description: This extension adds support for [AM43 Blind Drive Motors](https://www.a-okmotors.com/am-43/).
 logo: "/logos/bluetooth.am43.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.am43/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.am43/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.am43/README.md
 prev: ../bluetooth/
 head:
   - - meta

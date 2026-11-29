@@ -6,7 +6,8 @@ type: binding
 description: 'The Tedee binding integrates Tedee Smart Locks with openHAB through either:'
 logo: "/logos/tedee.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tedee/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tedee/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tedee/README.md
 head:
   - - meta
     - property: og:title

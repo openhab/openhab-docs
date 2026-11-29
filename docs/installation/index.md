@@ -1,6 +1,7 @@
 ---
 title: Installation Overview
-source: https://github.com/openhab/openhab-docs/edit/main/src/installation/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/installation/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/installation/index.md
 head:
   - - meta
     - property: og:title

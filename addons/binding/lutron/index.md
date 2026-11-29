@@ -9,7 +9,8 @@ install: manual
 children:
 - - doc/leapnotes
   - Configuring LEAP Authentication
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lutron/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lutron/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lutron/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: voice
 description: This voice service allows you to use the open source library Rustpotter as your keyword spotter in openHAB.
 logo: "/logos/rustpotterks.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.rustpotterks/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.rustpotterks/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.rustpotterks/README.md
 head:
   - - meta
     - property: og:title

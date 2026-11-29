@@ -6,7 +6,8 @@ type: binding
 description: The Pi-hole Binding is a bridge between openHAB and Pi-hole, enabling users to integrate Pi-hole statistics and controls into their home automation setup. Pi-hole is a DNS-based ad blocker that can run on a variety of platforms, including Raspberry Pi.
 logo: "/logos/pihole.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pihole/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pihole/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pihole/README.md
 head:
   - - meta
     - property: og:title

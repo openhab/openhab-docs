@@ -1,6 +1,7 @@
 ---
 title: Settings - Transformations
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/transformations.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/transformations.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/transformations.md
 head:
   - - meta
     - property: og:title

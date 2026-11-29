@@ -6,7 +6,8 @@ type: binding
 description: This binding controls LG TVs, monitors and projectors that have an RS-232C control port.
 logo: "/logos/lgtvserial.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lgtvserial/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lgtvserial/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lgtvserial/README.md
 head:
   - - meta
     - property: og:title

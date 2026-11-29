@@ -5,7 +5,8 @@ title: UnifiedRemote - Bindings
 type: binding
 description: This binding integrates the [Unified Remote Server](https://www.unifiedremote.com/).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.unifiedremote/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.unifiedremote/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.unifiedremote/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title:  Tips and Tricks
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/tips-and-tricks.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/tips-and-tricks.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/tips-and-tricks.md
 head:
   - - meta
     - property: og:title

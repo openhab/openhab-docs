@@ -6,7 +6,8 @@ type: automation
 description: This add-on provides Ruby scripting language for automation rules.
 logo: "/logos/jrubyscripting.png"
 install: manual
-source: https://github.com/openhab/openhab-jruby/edit/main/USAGE.md
+source: https://github.com/openhab/openhab-jruby/blob/main/USAGE.md
+edit: https://github.com/openhab/openhab-jruby/edit/main/USAGE.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: 'This binding can be used to control the following types of whole house multi-zone amplifier systems:'
 logo: "/logos/monopriceaudio.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.monopriceaudio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.monopriceaudio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.monopriceaudio/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Android App
-source: https://github.com/openhab/openhab-android/edit/main/docs/USAGE.md
+source: https://github.com/openhab/openhab-android/blob/main/docs/USAGE.md
+edit: https://github.com/openhab/openhab-android/edit/main/docs/USAGE.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Developer Guidelines on Semantic Tags
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/bindings/semantic-tags.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/bindings/semantic-tags.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/bindings/semantic-tags.md
 head:
   - - meta
     - property: og:title

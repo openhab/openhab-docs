@@ -6,7 +6,8 @@ type: binding
 description: "[Local Control Network (LCN)](https://www.lcn.eu) is a building automation system."
 logo: "/logos/lcn.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lcn/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lcn/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lcn/README.md
 head:
   - - meta
     - property: og:title

@@ -11,7 +11,8 @@ children:
   - LGTM Stack Example
 - - doc/otel-collector
   - OpenTelemetry Collector Example
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.opentelemetry/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.opentelemetry/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.opentelemetry/README.md
 head:
   - - meta
     - property: og:title

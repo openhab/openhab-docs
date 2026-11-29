@@ -1,6 +1,7 @@
 ---
 title: Map Pages
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/map-pages.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/map-pages.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/map-pages.md
 head:
   - - meta
     - property: og:title

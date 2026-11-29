@@ -6,7 +6,8 @@ type: automation
 description: Run devices during the cheapest, cleanest or sunniest period.
 logo: "/logos/optimalwindow.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.optimalwindow/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.optimalwindow/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.optimalwindow/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates electricity prices from the Danish Energi Data Service ('Open energy data from Energinet to society').
 logo: "/logos/energidataservice.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.energidataservice/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.energidataservice/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.energidataservice/README.md
 head:
   - - meta
     - property: og:title

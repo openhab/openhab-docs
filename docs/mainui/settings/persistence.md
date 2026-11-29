@@ -1,6 +1,7 @@
 ---
 title: Settings - Persistence
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/persistence.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/persistence.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/persistence.md
 head:
   - - meta
     - property: og:title

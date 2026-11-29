@@ -6,7 +6,8 @@ type: binding
 description: This binding allows using HTTP to bring external data into openHAB or execute HTTP requests on commands.
 logo: "/logos/http.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.http/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.http/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.http/README.md
 head:
   - - meta
     - property: og:title

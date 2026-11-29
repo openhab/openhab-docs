@@ -5,7 +5,8 @@ title: tplinkrouter - Bindings
 type: binding
 description: The tplinkrouter Binding allows monitoring and controlling TP-Link routers.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tplinkrouter/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tplinkrouter/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tplinkrouter/README.md
 head:
   - - meta
     - property: og:title

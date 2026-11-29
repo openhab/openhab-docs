@@ -6,7 +6,8 @@ type: binding
 description: This extension adds support for the Stiebel Eltron Modbus protocol.
 logo: "/logos/modbus.stiebeleltron.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.stiebeleltron/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.stiebeleltron/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.stiebeleltron/README.md
 prev: ../modbus/
 head:
   - - meta

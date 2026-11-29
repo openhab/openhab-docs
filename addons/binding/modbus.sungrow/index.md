@@ -5,7 +5,8 @@ title: Modbus Sungrow - Bindings
 type: binding
 description: This binding integrates the Sungrow inverters and iHomeManager into openHAB.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.sungrow/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.sungrow/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.sungrow/README.md
 prev: ../modbus/
 head:
   - - meta

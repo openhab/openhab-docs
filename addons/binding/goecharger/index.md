@@ -6,7 +6,8 @@ type: binding
 description: This Binding controls and reads data from the [go-e Charger](https://go-e.co/), which is a mobile wallbox for charging EVs and has an open REST API for reading data and configuration.
 logo: "/logos/goecharger.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.goecharger/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.goecharger/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.goecharger/README.md
 head:
   - - meta
     - property: og:title

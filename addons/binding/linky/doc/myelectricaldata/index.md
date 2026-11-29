@@ -1,3 +1,14 @@
+---
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.linky/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.linky/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "MyElectricalData Setup Steps"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
+---
 # MyElectricalData Setup Steps
 
 1. Step 1

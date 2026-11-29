@@ -6,7 +6,8 @@ type: binding
 description: This binding uses the [Atmo France service](https://www.atmo-france.org/) for providing air quality and pollens information in France.
 logo: "/logos/atmofrance.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.atmofrance/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.atmofrance/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.atmofrance/README.md
 head:
   - - meta
     - property: og:title

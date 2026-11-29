@@ -6,7 +6,8 @@ type: binding
 description: The binding integrates Enigma2 devices.
 logo: "/logos/enigma2.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.enigma2/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.enigma2/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.enigma2/README.md
 head:
   - - meta
     - property: og:title

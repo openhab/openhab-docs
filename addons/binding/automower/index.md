@@ -6,7 +6,8 @@ type: binding
 description: This is the binding for [Husqvarna Automower® robotic lawn mowers](https://www.husqvarna.com/uk/products/robotic-lawn-mowers/).
 logo: "/logos/automower.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.automower/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.automower/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.automower/README.md
 head:
   - - meta
     - property: og:title

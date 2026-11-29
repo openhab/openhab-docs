@@ -1,6 +1,7 @@
 ---
 title: YAML Rule Templates
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/ruletemplates.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/yaml/ruletemplates.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/ruletemplates.md
 head:
   - - meta
     - property: og:title

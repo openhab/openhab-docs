@@ -1,6 +1,7 @@
 ---
 title: Coding Guidelines
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/guidelines.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/guidelines.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/guidelines.md
 head:
   - - meta
     - property: og:title

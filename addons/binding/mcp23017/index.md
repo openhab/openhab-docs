@@ -6,7 +6,8 @@ type: binding
 description: This binding allows you to have native access for MCP23017 I/O expander on I2C bus.
 logo: "/logos/mcp23017.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mcp23017/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mcp23017/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mcp23017/README.md
 head:
   - - meta
     - property: og:title

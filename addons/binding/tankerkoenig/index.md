@@ -6,7 +6,8 @@ type: binding
 description: The binding uses the Tankerkönig API <https://www.tankerkoenig.de> for collecting gas price data of German gas stations.
 logo: "/logos/tankerkoenig.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tankerkoenig/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tankerkoenig/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tankerkoenig/README.md
 head:
   - - meta
     - property: og:title

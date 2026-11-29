@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates internet radios based on the [Frontier Silicon chipset](https://www.frontiersmart.com/).
 logo: "/logos/fsinternetradio.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fsinternetradio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.fsinternetradio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fsinternetradio/README.md
 head:
   - - meta
     - property: og:title

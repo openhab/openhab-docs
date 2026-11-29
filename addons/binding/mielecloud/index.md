@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates [Miele@home](https://www.miele.de/brand/smarthome-42801.htm) appliances via a cloud connection.
 logo: "/logos/mielecloud.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mielecloud/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mielecloud/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mielecloud/README.md
 head:
   - - meta
     - property: og:title

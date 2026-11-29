@@ -6,7 +6,8 @@ type: binding
 description: Free is a French telecom operator providing advanced equipments to manage your broadband access.
 logo: "/logos/freeboxos.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.freeboxos/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.freeboxos/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.freeboxos/README.md
 head:
   - - meta
     - property: og:title

@@ -5,7 +5,8 @@ title: SmartMeter - Bindings
 type: binding
 description: This binding retrieves and reads SML messages (PUSH) and supports IEC 62056-21 modes A,B,C (PULL) and D (PUSH).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.smartmeter/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.smartmeter/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.smartmeter/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Styling Pages & Widgets
-source: https://github.com/openhab/openhab-docs/edit/main/src/ui/css-pages-widgets.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/ui/css-pages-widgets.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/ui/css-pages-widgets.md
 head:
   - - meta
     - property: og:title

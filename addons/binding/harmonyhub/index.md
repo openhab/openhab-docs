@@ -6,7 +6,8 @@ type: binding
 description: The Harmony Hub binding is used to enable communication between openHAB and multiple Logitech Harmony Hub devices.
 logo: "/logos/harmonyhub.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.harmonyhub/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.harmonyhub/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.harmonyhub/README.md
 head:
   - - meta
     - property: og:title

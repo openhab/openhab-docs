@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates large number of sensors and actuators from several different manufactures through [RFXCOM transceivers](http://www.rfxcom.com).
 logo: "/logos/rfxcom.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.rfxcom/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.rfxcom/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.rfxcom/README.md
 head:
   - - meta
     - property: og:title

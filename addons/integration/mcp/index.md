@@ -6,7 +6,8 @@ type: io
 description: The openHAB MCP add-on lets AI assistants — Claude Desktop, Claude Code, ChatGPT, and other [Model Context Protocol](https://modelcontextprotocol.io) (MCP) clients read and control your openHAB smart home.
 logo: "/logos/mcp.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.mcp/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.mcp/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.mcp/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding allows good and flexible control over your OpenSprinkler devices.
 logo: "/logos/opensprinkler.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.opensprinkler/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.opensprinkler/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.opensprinkler/README.md
 head:
   - - meta
     - property: og:title

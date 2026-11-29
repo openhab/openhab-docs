@@ -1,6 +1,7 @@
 ---
 title: Units Of Measurement
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/units-of-measurement.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/units-of-measurement.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/units-of-measurement.md
 head:
   - - meta
     - property: og:title

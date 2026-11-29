@@ -1,3 +1,14 @@
+---
+source: https://github.com/openhab/openhabian/blob/main/docs/CHANGELOG.md
+edit: https://github.com/openhab/openhabian/edit/main/docs/CHANGELOG.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHAB"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
+---
 ## Recommended Java providers ## March 9, 2025
 As we approach the release of openHAB 5 in the summer, we have added
 support for Java 21, which will be a prerequisite for openHAB 5. With that

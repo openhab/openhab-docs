@@ -5,7 +5,8 @@ title: SolarMax - Bindings
 type: binding
 description: This binding supports SolarMax PV inverters.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarmax/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.solarmax/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarmax/README.md
 head:
   - - meta
     - property: og:title

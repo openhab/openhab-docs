@@ -6,7 +6,8 @@ type: binding
 description: This binding communicates with a Haas+Sohn pellet stove through the optional Wi‑Fi module.
 logo: "/logos/haassohnpelletstove.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.haassohnpelletstove/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.haassohnpelletstove/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.haassohnpelletstove/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: openHAB on macOS
-source: https://github.com/openhab/openhab-docs/edit/main/src/installation/macos.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/installation/macos.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/installation/macos.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding supports the multi-room audio system [AmpliPi](http://www.amplipi.com/) from [MicroNova](http://www.micro-nova.com/).
 logo: "/logos/amplipi.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.amplipi/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.amplipi/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.amplipi/README.md
 head:
   - - meta
     - property: og:title

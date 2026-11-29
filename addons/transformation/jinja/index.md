@@ -6,7 +6,8 @@ type: transform
 description: Transforms a value using a Jinja template.
 logo: "/logos/jinja.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.jinja/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.jinja/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.jinja/README.md
 head:
   - - meta
     - property: og:title

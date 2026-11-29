@@ -5,7 +5,8 @@ title: Synop Analyzer - Bindings
 type: binding
 description: This binding downloads and interprets SYNOP weather observation messages.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.synopanalyzer/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.synopanalyzer/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.synopanalyzer/README.md
 head:
   - - meta
     - property: og:title

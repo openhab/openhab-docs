@@ -6,7 +6,8 @@ type: binding
 description: The openHAB EcoTouch binding allows interaction with a [Waterkotte](https://www.waterkotte.de/) heat pump.
 logo: "/logos/ecotouch.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecotouch/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ecotouch/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecotouch/README.md
 head:
   - - meta
     - property: og:title

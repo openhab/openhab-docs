@@ -1,6 +1,7 @@
 ---
 title: Introduction
-source: https://github.com/openhab/openhab-docs/edit/main/src/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/index.md
 head:
   - - meta
     - property: og:title

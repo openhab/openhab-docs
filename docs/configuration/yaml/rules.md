@@ -1,6 +1,7 @@
 ---
 title: YAML Rules
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/rules.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/yaml/rules.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/rules.md
 head:
   - - meta
     - property: og:title

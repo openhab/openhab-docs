@@ -6,7 +6,8 @@ type: automation
 description: This add-on provides support for Python 3 that can be used as a scripting language within automation rules.
 logo: "/logos/pythonscripting.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.pythonscripting/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.pythonscripting/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.pythonscripting/README.md
 head:
   - - meta
     - property: og:title

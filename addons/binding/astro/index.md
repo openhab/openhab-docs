@@ -6,7 +6,8 @@ type: binding
 description: The Astro binding is used for calculating
 logo: "/logos/astro.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.astro/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.astro/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.astro/README.md
 head:
   - - meta
     - property: og:title

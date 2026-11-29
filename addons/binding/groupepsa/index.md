@@ -6,7 +6,8 @@ type: binding
 description: Binding to retrieve information via the Groupe PSA Web API for cars from Opel, Peugeot, Citroen, DS and Vauxhall.
 logo: "/logos/groupepsa.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.groupepsa/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.groupepsa/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.groupepsa/README.md
 head:
   - - meta
     - property: og:title

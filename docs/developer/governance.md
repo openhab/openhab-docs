@@ -1,7 +1,8 @@
 ---
 title: Governance
 license: Parts of this page have been derived from the EPLv2 licensed https://www.eclipse.org/projects/handbook
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/governance.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/governance.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/governance.md
 head:
   - - meta
     - property: og:title

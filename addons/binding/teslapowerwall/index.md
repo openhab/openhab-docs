@@ -5,7 +5,8 @@ title: TeslaPowerwall - Bindings
 type: binding
 description: This binding enables the capture of key data from a Tesla Powerwall 2 into openHAB.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.teslapowerwall/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.teslapowerwall/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.teslapowerwall/README.md
 head:
   - - meta
     - property: og:title

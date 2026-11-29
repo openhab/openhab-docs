@@ -6,7 +6,8 @@ type: binding
 description: A Hamilton City Council (NZ) _'Fight the Landfill'_ binding.
 logo: "/logos/hccrubbishcollection.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hccrubbishcollection/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hccrubbishcollection/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hccrubbishcollection/README.md
 head:
   - - meta
     - property: og:title

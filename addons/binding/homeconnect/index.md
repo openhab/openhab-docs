@@ -6,7 +6,8 @@ type: binding
 description: The binding integrates the [Home Connect](https://www.home-connect.com/) system into openHAB.
 logo: "/logos/homeconnect.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homeconnect/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homeconnect/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homeconnect/README.md
 head:
   - - meta
     - property: og:title

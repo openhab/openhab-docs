@@ -6,7 +6,8 @@ type: binding
 description: This binding controls the Glen Dimplex Nobø Hub using the <a href='https://www.glendimplex.se/media/15650/nobo-hub-api-v-1-1-integration-for-advanced-users.pdf'>Nobø Hub API v1.1</a>.
 logo: "/logos/nobohub.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nobohub/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nobohub/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nobohub/README.md
 head:
   - - meta
     - property: og:title

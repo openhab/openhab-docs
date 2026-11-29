@@ -6,7 +6,8 @@ type: binding
 description: This binding supports generic Bluetooth devices.
 logo: "/logos/bluetooth.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth/README.md
 head:
   - - meta
     - property: og:title

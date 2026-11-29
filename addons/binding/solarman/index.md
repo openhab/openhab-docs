@@ -5,7 +5,8 @@ title: Solarman Logger - Bindings
 type: binding
 description: Binding used to communicate with Solarman (IGEN-Tech) v5 based solar inverter data loggers in direct-mode over the local network.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarman/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.solarman/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarman/README.md
 head:
   - - meta
     - property: og:title

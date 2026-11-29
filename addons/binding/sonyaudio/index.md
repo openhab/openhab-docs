@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Sony Audio Control API](https://developer.sony.com/develop/audio-control-api/).
 logo: "/logos/sonyaudio.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sonyaudio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sonyaudio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sonyaudio/README.md
 head:
   - - meta
     - property: og:title

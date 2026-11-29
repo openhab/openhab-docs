@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Drayton Wiser Smart Heating System](https://wiser.draytoncontrols.co.uk/).
 logo: "/logos/draytonwiser.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.draytonwiser/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.draytonwiser/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.draytonwiser/README.md
 head:
   - - meta
     - property: og:title

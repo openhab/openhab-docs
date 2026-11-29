@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - openHAB Extensions to the Standard
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-standard-ext.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-standard-ext.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-standard-ext.md
 head:
   - - meta
     - property: og:title

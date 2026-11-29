@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Sonos Multi-Room Audio system](https://www.sonos.com).
 logo: "/logos/sonos.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sonos/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sonos/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sonos/README.md
 head:
   - - meta
     - property: og:title

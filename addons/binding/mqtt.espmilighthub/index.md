@@ -5,7 +5,8 @@ title: EspMilightHub - Bindings
 type: binding
 description: This binding allows an open source ESP8266-based bridge to automatically find and add Milight globes.
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mqtt.espmilighthub/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mqtt.espmilighthub/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mqtt.espmilighthub/README.md
 prev: ../mqtt/
 head:
   - - meta

@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates infrared transceivers through [LIRC](https://www.lirc.org) or [WinLIRC](http://winlirc.sourceforge.net).
 logo: "/logos/lirc.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lirc/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lirc/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lirc/README.md
 head:
   - - meta
     - property: og:title

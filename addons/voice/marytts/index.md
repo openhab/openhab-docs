@@ -6,7 +6,8 @@ type: voice
 description: The Mary Text-to-Speech (TTS) service is a pure Java implementation of a TTS service, which uses the [MaryTTS](https://mary.opendfki.de/) project of DFKI.
 logo: "/logos/marytts.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.marytts/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.marytts/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.marytts/README.md
 head:
   - - meta
     - property: og:title

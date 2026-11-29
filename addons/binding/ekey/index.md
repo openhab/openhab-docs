@@ -6,7 +6,8 @@ type: binding
 description: This binding connects to [ekey](https://ekey.net/) converter UDP (CV-LAN) using the RARE/MULTI/HOME protocols.
 logo: "/logos/ekey.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ekey/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ekey/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ekey/README.md
 head:
   - - meta
     - property: og:title

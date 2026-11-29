@@ -6,7 +6,8 @@ type: binding
 description: This binding adds support to primarily read information from ASUS-Routers (Copyright © ASUS).
 logo: "/logos/asuswrt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.asuswrt/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.asuswrt/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.asuswrt/README.md
 head:
   - - meta
     - property: og:title

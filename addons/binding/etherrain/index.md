@@ -6,7 +6,8 @@ type: binding
 description: 'The Etherrain binding is used to control a sprinkler controller from Quicksmart:'
 logo: "/logos/etherrain.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.etherrain/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.etherrain/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.etherrain/README.md
 head:
   - - meta
     - property: og:title

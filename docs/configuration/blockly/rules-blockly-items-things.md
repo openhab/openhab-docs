@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Items & Things
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-items-things.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-items-things.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-items-things.md
 head:
   - - meta
     - property: og:title

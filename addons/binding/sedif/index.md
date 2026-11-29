@@ -6,7 +6,8 @@ type: binding
 description: This binding enables you to retrieve water consumption data for consumers in the Île-de-France region of France.
 logo: "/logos/sedif.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sedif/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sedif/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sedif/README.md
 head:
   - - meta
     - property: og:title

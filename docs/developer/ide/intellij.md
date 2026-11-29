@@ -1,6 +1,7 @@
 ---
 title: IntelliJ
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/ide/intellij.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/ide/intellij.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/ide/intellij.md
 head:
   - - meta
     - property: og:title

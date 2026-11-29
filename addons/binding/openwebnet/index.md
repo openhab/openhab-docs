@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates **BTicino / Legrand** **MyHOME &reg; - BUS/SCS** and **MyHOME &reg; Radio - Zigbee** wireless devices using the [OpenWebNet](https://en.wikipedia.org/wiki/OpenWebNet) protocol.
 logo: "/logos/openwebnet.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openwebnet/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.openwebnet/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openwebnet/README.md
 head:
   - - meta
     - property: og:title

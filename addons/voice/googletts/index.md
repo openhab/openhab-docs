@@ -6,7 +6,8 @@ type: voice
 description: Google Cloud TTS Service uses the non-free Google Cloud Text-to-Speech API to convert text or Speech Synthesis Markup Language (SSML) input into audio data of natural human speech.
 logo: "/logos/googletts.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.googletts/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.googletts/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.googletts/README.md
 head:
   - - meta
     - property: og:title

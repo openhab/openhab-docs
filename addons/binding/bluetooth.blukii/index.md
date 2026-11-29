@@ -6,7 +6,8 @@ type: binding
 description: This extension adds support for [Blukii](https://www.blukii.com/) Sensor Beacons.
 logo: "/logos/bluetooth.blukii.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.blukii/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.blukii/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.blukii/README.md
 prev: ../bluetooth/
 head:
   - - meta

@@ -6,7 +6,8 @@ type: binding
 description: This binding is compatible with Epson projectors that support the ESC/VP21 protocol over the built-in network (Ethernet or Wi-Fi) port, serial port or USB to serial adapter.
 logo: "/logos/epsonprojector.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.epsonprojector/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.epsonprojector/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.epsonprojector/README.md
 head:
   - - meta
     - property: og:title

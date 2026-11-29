@@ -1,6 +1,7 @@
 ---
 title: Rules Blockly - Timers & Delays
-source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-timers-and-delays.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-timers-and-delays.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-timers-and-delays.md
 head:
   - - meta
     - property: og:title

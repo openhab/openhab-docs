@@ -5,7 +5,8 @@ title: 3D Printer - Bindings
 type: binding
 description: This binding integrates FDM 3D printers into openHAB, allowing you to monitor print status, temperatures, and job progress, and to control prints (pause, resume, cancel). Klipper and OctoPrint also allow adjusting temperatures, print speed, and fan speed; PrusaLink exposes these as read-only, since Buddy firmware does not expose an API to change them (see [Channels](#channels)).
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.threedprinter/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.threedprinter/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.threedprinter/README.md
 head:
   - - meta
     - property: og:title

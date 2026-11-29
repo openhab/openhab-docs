@@ -1,6 +1,7 @@
 ---
 title: Audio & Voice
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/audio/index.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/audio/index.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/audio/index.md
 head:
   - - meta
     - property: og:title

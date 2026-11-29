@@ -6,7 +6,8 @@ type: binding
 description: 'This binding gives the possibility to integrate any Heatpump that is based on the Luxtronik 2 contol unit of Alpha Innotec. This includes heatpumps of:'
 logo: "/logos/luxtronikheatpump.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.luxtronikheatpump/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.luxtronikheatpump/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.luxtronikheatpump/README.md
 head:
   - - meta
     - property: og:title

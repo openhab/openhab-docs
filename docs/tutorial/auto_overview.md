@@ -1,6 +1,7 @@
 ---
 title: Pages - Overview Page
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/auto_overview.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/auto_overview.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/auto_overview.md
 head:
   - - meta
     - property: og:title

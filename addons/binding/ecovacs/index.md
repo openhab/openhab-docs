@@ -6,7 +6,8 @@ type: binding
 description: This binding provides integration for vacuum cleaning / mopping robots made by Ecovacs (<https://www.ecovacs.com/>).
 logo: "/logos/ecovacs.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecovacs/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ecovacs/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecovacs/README.md
 head:
   - - meta
     - property: og:title

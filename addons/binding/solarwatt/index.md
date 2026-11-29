@@ -6,7 +6,8 @@ type: binding
 description: Binding to query a [solarwatt](https://www.solarwatt.de/) [energy manager](https://www.solarwatt.de/energie-management/energymanager) and read the values of all attached devices.
 logo: "/logos/solarwatt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarwatt/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.solarwatt/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.solarwatt/README.md
 head:
   - - meta
     - property: og:title

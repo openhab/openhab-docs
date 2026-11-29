@@ -6,7 +6,8 @@ type: binding
 description: This binding adds GPIO support via the pigpiod daemon to openHAB.
 logo: "/logos/gpio.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gpio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.gpio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.gpio/README.md
 head:
   - - meta
     - property: og:title

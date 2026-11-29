@@ -6,7 +6,8 @@ type: binding
 description: The [Alarm Decoder](https://www.alarmdecoder.com) from Nu Tech Software Solutions is a hardware adapter that interfaces with Ademco/Honeywell and DSC alarm panels.
 logo: "/logos/alarmdecoder.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.alarmdecoder/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.alarmdecoder/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.alarmdecoder/README.md
 head:
   - - meta
     - property: og:title

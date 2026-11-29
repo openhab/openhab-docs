@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the open-source Music Player [Volumio](https://www.volumio.com).
 logo: "/logos/volumio.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.volumio/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.volumio/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.volumio/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates [Tesla Electrical Vehicles](https://www.tesla.com).
 logo: "/logos/tesla.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tesla/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tesla/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tesla/README.md
 head:
   - - meta
     - property: og:title

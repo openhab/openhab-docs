@@ -1,6 +1,7 @@
 ---
 title: Visual Studio Code
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/ide/vscode.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/ide/vscode.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/ide/vscode.md
 head:
   - - meta
     - property: og:title

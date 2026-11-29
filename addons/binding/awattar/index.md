@@ -6,7 +6,8 @@ type: binding
 description: This binding provides access to the hourly prices for electricity for the German and Austrian provider aWATTar.
 logo: "/logos/awattar.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.awattar/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.awattar/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.awattar/README.md
 head:
   - - meta
     - property: og:title

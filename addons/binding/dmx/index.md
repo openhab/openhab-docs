@@ -6,7 +6,8 @@ type: binding
 description: The DMX binding integrates DMX devices. There are different output devices supported as well as Dimmers and Chasers.
 logo: "/logos/dmx.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dmx/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dmx/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dmx/README.md
 head:
   - - meta
     - property: og:title

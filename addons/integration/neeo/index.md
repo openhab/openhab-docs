@@ -6,7 +6,8 @@ type: io
 description: This integration will allow openHAB things/items to be exposed to the NEEO Brain and allow the NEEO smart remote to control them.
 logo: "/logos/neeo.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.neeo/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.neeo/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.neeo/README.md
 head:
   - - meta
     - property: og:title

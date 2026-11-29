@@ -6,7 +6,8 @@ type: binding
 description: openHAB ABB/Busch-free@home binding based on the offical free@home local API.
 logo: "/logos/freeathome.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.freeathome/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.freeathome/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.freeathome/README.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title: Event Bus
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/utils/events.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/utils/events.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/utils/events.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This extension adds support for the myStrom devices.
 logo: "/logos/mystrom.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mystrom/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mystrom/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mystrom/README.md
 head:
   - - meta
     - property: og:title

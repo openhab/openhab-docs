@@ -6,7 +6,8 @@ type: binding
 description: The FENECON Binding integrates the [FENECON energy storage system](https://fenecon.de/) device into the openHAB system via [REST-API](https://docs.fenecon.de/de/fems/fems-app/App_REST-JSON_Lesezugriff.html).
 logo: "/logos/fenecon.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fenecon/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.fenecon/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fenecon/README.md
 head:
   - - meta
     - property: og:title

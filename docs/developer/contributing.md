@@ -1,6 +1,7 @@
 ---
 title: Contribution
-source: https://github.com/openhab/openhab-docs/edit/main/src/developer/contributing.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/developer/contributing.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/developer/contributing.md
 head:
   - - meta
     - property: og:title

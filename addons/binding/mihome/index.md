@@ -6,7 +6,8 @@ type: binding
 description: This binding allows your openHAB to communicate with the Xiaomi Smart Home Suite.
 logo: "/logos/mihome.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mihome/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mihome/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mihome/README.md
 head:
   - - meta
     - property: og:title

@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the IKEA TRÅDFRI gateway and devices connected to it (such as dimmable LED bulbs).
 logo: "/logos/tradfri.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tradfri/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tradfri/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tradfri/README.md
 head:
   - - meta
     - property: og:title

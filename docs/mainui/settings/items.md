@@ -1,6 +1,7 @@
 ---
 title: Settings - Items
-source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/items.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/items.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/items.md
 head:
   - - meta
     - property: og:title

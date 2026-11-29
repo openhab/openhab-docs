@@ -6,7 +6,8 @@ type: binding
 description: This extension supports Bluetooth access via BlueZ and DBus on Linux.
 logo: "/logos/bluetooth.bluez.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.bluez/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.bluez/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.bluez/README.md
 prev: ../bluetooth/
 head:
   - - meta

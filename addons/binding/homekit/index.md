@@ -6,7 +6,8 @@ type: binding
 description: This binding allows pairing with HomeKit accessories and **imports** their services as channel groups and their respective service- characteristics as channels.
 logo: "/logos/homekit.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homekit/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homekit/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homekit/README.md
 head:
   - - meta
     - property: og:title

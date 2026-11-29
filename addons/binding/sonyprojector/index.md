@@ -6,7 +6,8 @@ type: binding
 description: 'This binding can be used to control Sony projectors through:'
 logo: "/logos/sonyprojector.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sonyprojector/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sonyprojector/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sonyprojector/README.md
 head:
   - - meta
     - property: og:title

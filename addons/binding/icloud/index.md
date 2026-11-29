@@ -6,7 +6,8 @@ type: binding
 description: The Apple [iCloud](https://www.apple.com/icloud/) is used to retrieve data such as the battery level or current location of one or multiple Apple devices connected to an iCloud account.
 logo: "/logos/icloud.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.icloud/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.icloud/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.icloud/README.md
 head:
   - - meta
     - property: og:title

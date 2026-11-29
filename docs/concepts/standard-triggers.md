@@ -1,6 +1,7 @@
 ---
 title: Standard Triggers
-source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/standard-triggers.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/standard-triggers.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/concepts/standard-triggers.md
 head:
   - - meta
     - property: og:title

@@ -1,6 +1,7 @@
 ---
 title:  Rules - Other Technologies
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_overview.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/rules_overview.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_overview.md
 head:
   - - meta
     - property: og:title

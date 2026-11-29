@@ -6,7 +6,8 @@ type: binding
 description: The KM200 Binding is communicating with a [Buderus Logamatic web KM200 / KM100 / KM50](https://www.buderus.de/de/produkte/catalogue/alle-produkte/7719_gateway-logamatic-web-km200-km100-km50).
 logo: "/logos/km200.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.km200/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.km200/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.km200/README.md
 head:
   - - meta
     - property: og:title

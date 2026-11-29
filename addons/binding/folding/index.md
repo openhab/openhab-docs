@@ -6,7 +6,8 @@ type: binding
 description: Binding for the [Folding@home](https://folding.stanford.edu/) distributed computing software.
 logo: "/logos/folding.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.folding/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.folding/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.folding/README.md
 head:
   - - meta
     - property: og:title

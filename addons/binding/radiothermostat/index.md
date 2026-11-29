@@ -6,7 +6,8 @@ type: binding
 description: This binding connects Radio Thermostat/3M Filtrete models CT30, CT50/3M50, CT80, etc. with built-in Wi-Fi module to openHAB.
 logo: "/logos/radiothermostat.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.radiothermostat/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.radiothermostat/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.radiothermostat/README.md
 head:
   - - meta
     - property: og:title

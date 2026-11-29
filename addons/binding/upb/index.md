@@ -6,7 +6,8 @@ type: binding
 description: Universal Powerline Bus (UPB) is a protocol for communication over household electrical wiring.
 logo: "/logos/upb.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.upb/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.upb/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.upb/README.md
 head:
   - - meta
     - property: og:title

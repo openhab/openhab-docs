@@ -1,6 +1,7 @@
 ---
 title:  Adding Things - Simple
-source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/things_simple.md
+source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/things_simple.md
+edit: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/things_simple.md
 head:
   - - meta
     - property: og:title

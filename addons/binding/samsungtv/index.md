@@ -6,7 +6,8 @@ type: binding
 description: This binding integrates the [Samsung TV's](https://www.samsung.com).
 logo: "/logos/samsungtv.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.samsungtv/README.md
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.samsungtv/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.samsungtv/README.md
 head:
   - - meta
     - property: og:title
