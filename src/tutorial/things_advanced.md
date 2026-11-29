@@ -115,12 +115,12 @@ It should now be added to the Channels tab.
 
 Repeat the procedure for the other channels:
 
-Value | Label | Type | Incoming value transformation
--|-|-|-
-light | Light Intensity | Number value | `JSONPATH:$.light`
-moisture | Soil Moisture | Number value | `JSONPATH:$.moisture`
-conductivity | Soil Conductivity | Number value | `JSONPATH:$.conductivity`
-battery | Battery Level | Number value | `JSONPATH:$.battery`
+| Value        | Label             | Type         | Incoming value transformation |
+|--------------|-------------------|--------------|-------------------------------|
+| light        | Light Intensity   | Number value | `JSONPATH:$.light`            |
+| moisture     | Soil Moisture     | Number value | `JSONPATH:$.moisture`         |
+| conductivity | Soil Conductivity | Number value | `JSONPATH:$.conductivity`     |
+| battery      | Battery Level     | Number value | `JSONPATH:$.battery`          |
 
 All channels should specify the MQTT topic where the JSON message is published.
 

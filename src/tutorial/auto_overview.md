@@ -97,11 +97,11 @@ This will open the customization page.
 
 There are a few global settings for the overview page itself, and then each of the three auto generated tabs have their own settings.
 
-Field | Purpose
--|-
-Display model cards to | Controls what type of user can see the cards. If Administrators is checked, only an administrator user can see the card's tabs.
-Allow chat input box to | If HABot is installed, this controls what sort of user can access the HABot chat box.
-Hidden Model Tabs | Allows the Locations, Equipment, and/or Properties tabs to be hidden from all users in case they are not used.
+| Field                   | Purpose                                                                                                                         |
+|-------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| Display model cards to  | Controls what type of user can see the cards. If Administrators is checked, only an administrator user can see the card's tabs. |
+| Allow chat input box to | If HABot is installed, this controls what sort of user can access the HABot chat box.                                           |
+| Hidden Model Tabs       | Allows the Locations, Equipment, and/or Properties tabs to be hidden from all users in case they are not used.                  |
 
 Below these settings one can select one of the three tabs to customize.
 This will list all the possible cards that can be shown on that tab based on your model.

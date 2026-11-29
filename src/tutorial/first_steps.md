@@ -79,16 +79,16 @@ You can also set your preferred measurement system (openHAB defaults to the Metr
 
 The following settings are available but not covered by this tutorial.
 
-Setting | Purpose
--|-
-Network Settings | Configure the default networks OH listens on and broadcasts on, IPV6, etc.
-Audio | Configure the default microphone and audio destination
-Ephemeris | Configure day types (e.g. which days of the week are weekends) and import your locale's holidays. Can be used in rules.
-API Security | Allows Basic Auth to be used for accessing protected parts of the openHAB API. By default an authorization token or OAuth2 is required.
-Addon Management | Choose whether to download add-ons when they are installed or use a locally stored collection of all the add-ons.
-Persistence | Set the system-wide default persistence engine.
-Json Storage | Settings for the automatic backup of UI generated configs.
-Inbox | Settings that affect how Items are shown and approved in the Inbox where discovered Things appear.
-Charts | Default settings for generated charts.
-Voice | Settings for voice-to-text, text-to-voice and human language processing.
-Other Services | The items that appear here will change based on the set of add-ons installed. These are places to configure those bindings and capabilities (e.g. set up the connection for InfluxDB Persistence).
+| Setting          | Purpose                                                                                                                                                                                            |
+|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Network Settings | Configure the default networks OH listens on and broadcasts on, IPV6, etc.                                                                                                                         |
+| Audio            | Configure the default microphone and audio destination                                                                                                                                             |
+| Ephemeris        | Configure day types (e.g. which days of the week are weekends) and import your locale's holidays. Can be used in rules.                                                                            |
+| API Security     | Allows Basic Auth to be used for accessing protected parts of the openHAB API. By default an authorization token or OAuth2 is required.                                                            |
+| Addon Management | Choose whether to download add-ons when they are installed or use a locally stored collection of all the add-ons.                                                                                  |
+| Persistence      | Set the system-wide default persistence engine.                                                                                                                                                    |
+| Json Storage     | Settings for the automatic backup of UI generated configs.                                                                                                                                         |
+| Inbox            | Settings that affect how Items are shown and approved in the Inbox where discovered Things appear.                                                                                                 |
+| Charts           | Default settings for generated charts.                                                                                                                                                             |
+| Voice            | Settings for voice-to-text, text-to-voice and human language processing.                                                                                                                           |
+| Other Services   | The items that appear here will change based on the set of add-ons installed. These are places to configure those bindings and capabilities (e.g. set up the connection for InfluxDB Persistence). |
