@@ -103,6 +103,8 @@ The following environment variables are supported:
 
 Use `--no-update` to skip updating the `.website` clone, e.g. `npm run preview -- --no-update`.
 
+The deploy previews of pull requests are built the same way (see [netlify.toml](netlify.toml)).
+
 ## So what are the other branches for?
 
 We use them to bring together all relevant articles or to archive versioned content.
