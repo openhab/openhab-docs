@@ -1,11 +1,13 @@
 ---
 title: Chart Pages
-source: https://github.com/openhab/openhab-docs/blob/main/src/ui/chart-pages.md
-meta:
-  - property: og:title
-    content: "Chart Pages"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/ui/chart-pages.md
+head:
+  - - meta
+    - property: og:title
+      content: "Chart Pages"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Chart Pages

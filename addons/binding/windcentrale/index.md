@@ -4,14 +4,16 @@ label: Windcentrale
 title: Windcentrale - Bindings
 type: binding
 description: This binding is used to display the details of Windcentrale windmills.
-logo: images/addons/windcentrale.png
+logo: "/logos/windcentrale.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.windcentrale/README.md
-meta:
-  - property: og:title
-    content: "Windcentrale - Bindings"
-  - property: og:description
-    content: This binding is used to display the details of Windcentrale windmills.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.windcentrale/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Windcentrale - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding is used to display the details of Windcentrale windmills."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

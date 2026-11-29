@@ -5,11 +5,13 @@ label: Layout Grid Block
 description: A block in a grid layout
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-block.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-block - Layout Grid Block"
-  - property: og:description
-    content: A block in a grid layout
+head:
+  - - meta
+    - property: og:title
+      content: "oh-block - Layout Grid Block"
+  - - meta
+    - property: og:description
+      content: "A block in a grid layout"
 ---
 
 # oh-block - Layout Grid Block

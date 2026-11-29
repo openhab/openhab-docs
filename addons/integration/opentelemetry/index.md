@@ -4,19 +4,21 @@ label: OpenTelemetry
 title: OpenTelemetry - System Integrations
 type: io
 description: The OpenTelemetry service integrates openHAB with the [OpenTelemetry](https://opentelemetry.io/) observability framework.
-logo: images/addons/opentelemetry.svg
+logo: "/logos/opentelemetry.svg"
 install: manual
 children:
 - - doc/lgtm-stack
   - LGTM Stack Example
 - - doc/otel-collector
   - OpenTelemetry Collector Example
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.integration.opentelemetry/README.md
-meta:
-  - property: og:title
-    content: "OpenTelemetry - System Integrations"
-  - property: og:description
-    content: The OpenTelemetry service integrates openHAB with the OpenTelemetry observability framework.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.integration.opentelemetry/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "OpenTelemetry - System Integrations"
+  - - meta
+    - property: og:description
+      content: "The OpenTelemetry service integrates openHAB with the OpenTelemetry observability framework."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

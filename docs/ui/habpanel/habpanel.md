@@ -1,11 +1,13 @@
 ---
 title: HABPanel
-source: https://github.com/openhab/openhab-webui/blob/main/bundles/org.openhab.ui.habpanel/doc/habpanel.md
-meta:
-  - property: og:title
-    content: "HABPanel"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui.habpanel/doc/habpanel.md
+head:
+  - - meta
+    - property: og:title
+      content: "HABPanel"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 

@@ -4,14 +4,16 @@ label: SleepIQ
 title: SleepIQ - Bindings
 type: binding
 description: This binding integrates with the SleepIQ system from Select Comfort for Sleep Number beds.
-logo: images/addons/sleepiq.png
+logo: "/logos/sleepiq.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sleepiq/README.md
-meta:
-  - property: og:title
-    content: "SleepIQ - Bindings"
-  - property: og:description
-    content: This binding integrates with the SleepIQ system from Select Comfort for Sleep Number beds.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sleepiq/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "SleepIQ - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates with the SleepIQ system from Select Comfort for Sleep Number beds."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

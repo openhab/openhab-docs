@@ -5,11 +5,13 @@ label: Data Series
 description: Reference documentation for the oh-data-series component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-data-series.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-data-series - Data Series"
-  - property: og:description
-    content: Reference documentation for the oh-data-series component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-data-series - Data Series"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-data-series component"
 ---
 
 # oh-data-series - Data Series

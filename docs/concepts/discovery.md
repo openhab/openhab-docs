@@ -1,11 +1,13 @@
 ---
 title: Thing Discovery
-source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/discovery.md
-meta:
-  - property: og:title
-    content: "Thing Discovery"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/discovery.md
+head:
+  - - meta
+    - property: og:title
+      content: "Thing Discovery"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Thing Discovery

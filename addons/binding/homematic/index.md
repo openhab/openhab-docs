@@ -4,14 +4,16 @@ label: Homematic
 title: Homematic - Bindings
 type: binding
 description: This is the binding for the [eQ-3 Homematic Solution](https://eq-3.de/).
-logo: images/addons/homematic.png
+logo: "/logos/homematic.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homematic/README.md
-meta:
-  - property: og:title
-    content: "Homematic - Bindings"
-  - property: og:description
-    content: This is the binding for the eQ-3 Homematic Solution.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homematic/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Homematic - Bindings"
+  - - meta
+    - property: og:description
+      content: "This is the binding for the eQ-3 Homematic Solution."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

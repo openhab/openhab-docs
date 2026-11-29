@@ -5,11 +5,13 @@ label: Link
 description: Link performing an action
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-link.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-link - Link"
-  - property: og:description
-    content: Link performing an action
+head:
+  - - meta
+    - property: og:title
+      content: "oh-link - Link"
+  - - meta
+    - property: og:description
+      content: "Link performing an action"
 ---
 
 # oh-link - Link

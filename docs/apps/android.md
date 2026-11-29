@@ -1,11 +1,13 @@
 ---
 title: Android App
-source: https://github.com/openhab/openhab-android/blob/main/docs/USAGE.md
-meta:
-  - property: og:title
-    content: "Android App"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-android/edit/main/docs/USAGE.md
+head:
+  - - meta
+    - property: og:title
+      content: "Android App"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 

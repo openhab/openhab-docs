@@ -4,7 +4,7 @@ label: UniFi
 title: UniFi - Bindings
 type: binding
 description: The UniFi Binding integrates Ubiquiti UniFi devices into openHAB, covering the UniFi Network, UniFi Protect, and UniFi Access product families.
-logo: images/addons/unifi.svg
+logo: "/logos/unifi.svg"
 install: manual
 children:
 - - doc/network
@@ -13,12 +13,14 @@ children:
   - UniFi Protect
 - - doc/access
   - UniFi Access
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.unifi/README.md
-meta:
-  - property: og:title
-    content: "UniFi - Bindings"
-  - property: og:description
-    content: The UniFi Binding integrates Ubiquiti UniFi devices into openHAB, covering the UniFi Network, UniFi Protect, and UniFi Access product families.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.unifi/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "UniFi - Bindings"
+  - - meta
+    - property: og:description
+      content: "The UniFi Binding integrates Ubiquiti UniFi devices into openHAB, covering the UniFi Network, UniFi Protect, and UniFi Access product families."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

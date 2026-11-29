@@ -4,15 +4,17 @@ label: MQTT Awtrix 3
 title: MQTT Awtrix 3 - Bindings
 type: binding
 description: This binding allows you to control Awtrix 3 (formerly Awtrix Light) LED matrix displays via MQTT.
-logo: images/addons/mqtt.awtrixlight.png
+logo: "/logos/mqtt.awtrixlight.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mqtt.awtrixlight/README.md
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mqtt.awtrixlight/README.md
 prev: ../mqtt/
-meta:
-  - property: og:title
-    content: "MQTT Awtrix 3 - Bindings"
-  - property: og:description
-    content: This binding allows you to control Awtrix 3 (formerly Awtrix Light) LED matrix displays via MQTT.
+head:
+  - - meta
+    - property: og:title
+      content: "MQTT Awtrix 3 - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows you to control Awtrix 3 (formerly Awtrix Light) LED matrix displays via MQTT."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

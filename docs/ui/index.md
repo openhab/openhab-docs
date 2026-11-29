@@ -1,11 +1,13 @@
 ---
 title: User Interface Design Overview
-source: https://github.com/openhab/openhab-docs/blob/main/src/ui/index.md
-meta:
-  - property: og:title
-    content: "User Interface Design Overview"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/ui/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "User Interface Design Overview"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # User Interface Design Overview

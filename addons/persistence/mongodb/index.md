@@ -4,14 +4,16 @@ label: MongoDB Persistence
 title: MongoDB Persistence - Persistence Services
 type: persistence
 description: This service allows you to persist state updates using the MongoDB database.
-logo: images/addons/mongodb.svg
+logo: "/logos/mongodb.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.mongodb/README.md
-meta:
-  - property: og:title
-    content: "MongoDB Persistence - Persistence Services"
-  - property: og:description
-    content: This service allows you to persist state updates using the MongoDB database.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.mongodb/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "MongoDB Persistence - Persistence Services"
+  - - meta
+    - property: og:description
+      content: "This service allows you to persist state updates using the MongoDB database."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

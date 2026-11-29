@@ -4,15 +4,17 @@ label: Helios easyControls
 title: Helios easyControls - Bindings
 type: binding
 description: Helios Heat-Recovery Ventilation devices use a Modbus protocol to communicate with different sensors, switches, etc. Some devices come with an integrated web interface (easyControls) as well as a Modbus TCP/IP Gateway.
-logo: images/addons/modbus.helioseasycontrols.png
+logo: "/logos/modbus.helioseasycontrols.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.helioseasycontrols/README.md
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.helioseasycontrols/README.md
 prev: ../modbus/
-meta:
-  - property: og:title
-    content: "Helios easyControls - Bindings"
-  - property: og:description
-    content: Helios Heat-Recovery Ventilation devices use a Modbus protocol to communicate with different sensors, switches, etc. Some devices come with an integrated web interface (easyControls) as well as a Modbus TCP/IP Gateway.
+head:
+  - - meta
+    - property: og:title
+      content: "Helios easyControls - Bindings"
+  - - meta
+    - property: og:description
+      content: "Helios Heat-Recovery Ventilation devices use a Modbus protocol to communicate with different sensors, switches, etc. Some devices come with an integrated web interface (easyControls) as well as a Modbus TCP/IP Gateway."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

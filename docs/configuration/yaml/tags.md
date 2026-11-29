@@ -1,11 +1,13 @@
 ---
 title: YAML Tags
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/yaml/tags.md
-meta:
-  - property: og:title
-    content: "YAML Tags"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/yaml/tags.md
+head:
+  - - meta
+    - property: og:title
+      content: "YAML Tags"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # YAML Tags

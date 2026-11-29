@@ -4,14 +4,16 @@ label: Verisure
 title: Verisure - Bindings
 type: binding
 description: This is an openHAB binding for Verisure Smart Alarms by Verisure Securitas.
-logo: images/addons/verisure.png
+logo: "/logos/verisure.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.verisure/README.md
-meta:
-  - property: og:title
-    content: "Verisure - Bindings"
-  - property: og:description
-    content: This is an openHAB binding for Verisure Smart Alarms by Verisure Securitas.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.verisure/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Verisure - Bindings"
+  - - meta
+    - property: og:description
+      content: "This is an openHAB binding for Verisure Smart Alarms by Verisure Securitas."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

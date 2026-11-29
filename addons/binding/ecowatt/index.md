@@ -4,14 +4,16 @@ label: Ecowatt
 title: Ecowatt - Bindings
 type: binding
 description: This binding uses the Ecowatt API to expose clear signals to adopt the right gestures and to ensure a good supply of electricity for all in France.
-logo: images/addons/ecowatt.png
+logo: "/logos/ecowatt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ecowatt/README.md
-meta:
-  - property: og:title
-    content: "Ecowatt - Bindings"
-  - property: og:description
-    content: This binding uses the Ecowatt API to expose clear signals to adopt the right gestures and to ensure a good supply of electricity for all in France.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecowatt/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Ecowatt - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding uses the Ecowatt API to expose clear signals to adopt the right gestures and to ensure a good supply of electricity for all in France."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

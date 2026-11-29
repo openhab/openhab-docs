@@ -4,14 +4,16 @@ label: SMA Energy Meter
 title: SMA Energy Meter - Bindings
 type: binding
 description: This Binding is used to display the measured values of a SMA Energy Meter device.
-logo: images/addons/smaenergymeter.png
+logo: "/logos/smaenergymeter.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.smaenergymeter/README.md
-meta:
-  - property: og:title
-    content: "SMA Energy Meter - Bindings"
-  - property: og:description
-    content: This Binding is used to display the measured values of a SMA Energy Meter device.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.smaenergymeter/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "SMA Energy Meter - Bindings"
+  - - meta
+    - property: og:description
+      content: "This Binding is used to display the measured values of a SMA Energy Meter device."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

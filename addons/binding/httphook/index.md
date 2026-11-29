@@ -5,12 +5,14 @@ title: HTTP Hook - Bindings
 type: binding
 description: The HTTP Hook binding exposes configurable HTTP endpoints from openHAB.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.httphook/README.md
-meta:
-  - property: og:title
-    content: "HTTP Hook - Bindings"
-  - property: og:description
-    content: The HTTP Hook binding exposes configurable HTTP endpoints from openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.httphook/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "HTTP Hook - Bindings"
+  - - meta
+    - property: og:description
+      content: "The HTTP Hook binding exposes configurable HTTP endpoints from openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

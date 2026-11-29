@@ -1,11 +1,13 @@
 ---
 title: Add-ons
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/addons/index.md
-meta:
-  - property: og:title
-    content: "Add-ons"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Add-ons"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Developing an Add-on

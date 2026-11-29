@@ -4,7 +4,7 @@ label: Velux
 title: Velux - Bindings
 type: binding
 description: This binding integrates the <B>Velux</B> devices with help of a gateway, the <B>Velux Bridge KLF200</B>, which is able to control 200 actuators.
-logo: images/addons/velux.png
+logo: "/logos/velux.png"
 install: manual
 children:
 - - doc/things
@@ -15,12 +15,14 @@ children:
   - Examples for Sitemaps
 - - rules
   - Examples for Rules
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.velux/README.md
-meta:
-  - property: og:title
-    content: "Velux - Bindings"
-  - property: og:description
-    content: This binding integrates the <B>Velux</B> devices with help of a gateway, the <B>Velux Bridge KLF200</B>, which is able to control 200 actuators.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.velux/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Velux - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the <B>Velux</B> devices with help of a gateway, the <B>Velux Bridge KLF200</B>, which is able to control 200 actuators."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

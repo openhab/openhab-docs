@@ -4,14 +4,16 @@ label: Emby
 title: Emby - Bindings
 type: binding
 description: The **Emby Binding** integrates [Emby](https://emby.media/), a personal media server, with openHAB.
-logo: images/addons/emby.png
+logo: "/logos/emby.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.emby/README.md
-meta:
-  - property: og:title
-    content: "Emby - Bindings"
-  - property: og:description
-    content: The **Emby Binding** integrates Emby, a personal media server, with openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.emby/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Emby - Bindings"
+  - - meta
+    - property: og:description
+      content: "The **Emby Binding** integrates Emby, a personal media server, with openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

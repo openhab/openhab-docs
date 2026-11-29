@@ -5,11 +5,13 @@ label: Toggle Card
 description: Display a toggle swtich in a card to send ON/OFF commands
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-toggle-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-toggle-card - Toggle Card"
-  - property: og:description
-    content: Display a toggle swtich in a card to send ON/OFF commands
+head:
+  - - meta
+    - property: og:title
+      content: "oh-toggle-card - Toggle Card"
+  - - meta
+    - property: og:description
+      content: "Display a toggle swtich in a card to send ON/OFF commands"
 ---
 
 # oh-toggle-card - Toggle Card

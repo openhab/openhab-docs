@@ -1,11 +1,13 @@
 ---
 title: Writing tests
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/tests.md
-meta:
-  - property: og:title
-    content: "Writing tests"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/tests.md
+head:
+  - - meta
+    - property: og:title
+      content: "Writing tests"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Tests

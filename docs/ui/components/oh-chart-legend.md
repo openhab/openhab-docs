@@ -5,11 +5,13 @@ label: Legend
 description: Reference documentation for the oh-chart-legend component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-chart-legend.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-chart-legend - Legend"
-  - property: og:description
-    content: Reference documentation for the oh-chart-legend component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-chart-legend - Legend"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-chart-legend component"
 ---
 
 # oh-chart-legend - Legend

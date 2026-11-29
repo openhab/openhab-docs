@@ -4,14 +4,16 @@ label: Autelis Pool Control
 title: Autelis Pool Control - Bindings
 type: binding
 description: Autelis manufactures a network enabled pool interface for many popular pool systems.
-logo: images/addons/autelis.png
+logo: "/logos/autelis.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.autelis/README.md
-meta:
-  - property: og:title
-    content: "Autelis Pool Control - Bindings"
-  - property: og:description
-    content: Autelis manufactures a network enabled pool interface for many popular pool systems.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.autelis/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Autelis Pool Control - Bindings"
+  - - meta
+    - property: og:description
+      content: "Autelis manufactures a network enabled pool interface for many popular pool systems."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

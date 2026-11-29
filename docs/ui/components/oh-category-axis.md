@@ -5,11 +5,13 @@ label: Category Axis
 description: Reference documentation for the oh-category-axis component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-category-axis.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-category-axis - Category Axis"
-  - property: og:description
-    content: Reference documentation for the oh-category-axis component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-category-axis - Category Axis"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-category-axis component"
 ---
 
 # oh-category-axis - Category Axis

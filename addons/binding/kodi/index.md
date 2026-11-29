@@ -4,14 +4,16 @@ label: Kodi
 title: Kodi - Bindings
 type: binding
 description: "[Kodi](https://kodi.tv) (formerly known as XBMC) is a free and open source (GPL) software media center for playing videos, music, pictures, games, and more."
-logo: images/addons/kodi.svg
+logo: "/logos/kodi.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.kodi/README.md
-meta:
-  - property: og:title
-    content: "Kodi - Bindings"
-  - property: og:description
-    content: "Kodi (formerly known as XBMC) is a free and open source (GPL) software media center for playing videos, music, pictures, games, and more."
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kodi/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Kodi - Bindings"
+  - - meta
+    - property: og:description
+      content: "Kodi (formerly known as XBMC) is a free and open source (GPL) software media center for playing videos, music, pictures, games, and more."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

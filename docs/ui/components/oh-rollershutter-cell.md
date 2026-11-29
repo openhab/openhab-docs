@@ -5,11 +5,13 @@ label: Rollershutter Cell
 description: A cell expanding to rollershutter controls
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-rollershutter-cell.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-rollershutter-cell - Rollershutter Cell"
-  - property: og:description
-    content: A cell expanding to rollershutter controls
+head:
+  - - meta
+    - property: og:title
+      content: "oh-rollershutter-cell - Rollershutter Cell"
+  - - meta
+    - property: og:description
+      content: "A cell expanding to rollershutter controls"
 ---
 
 # oh-rollershutter-cell - Rollershutter Cell

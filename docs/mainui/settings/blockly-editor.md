@@ -1,11 +1,13 @@
 ---
 title: Blockly Editor
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/blockly-editor.md
-meta:
-  - property: og:title
-    content: "Blockly Editor"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/blockly-editor.md
+head:
+  - - meta
+    - property: og:title
+      content: "Blockly Editor"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Blockly Editor

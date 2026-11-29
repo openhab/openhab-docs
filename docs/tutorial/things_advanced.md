@@ -1,11 +1,13 @@
 ---
 title:  Adding Things - Advanced
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/things_advanced.md
-meta:
-  - property: og:title
-    content: " Adding Things - Advanced"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/things_advanced.md
+head:
+  - - meta
+    - property: og:title
+      content: "Adding Things - Advanced"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Adding Things - Advanced

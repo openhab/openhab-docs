@@ -4,14 +4,16 @@ label: digitalSTROM
 title: digitalSTROM - Bindings
 type: binding
 description: This binding integrates the [digitalSTROM-System](https://www.digitalstrom.de/).
-logo: images/addons/digitalstrom.png
+logo: "/logos/digitalstrom.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.digitalstrom/README.md
-meta:
-  - property: og:title
-    content: "digitalSTROM - Bindings"
-  - property: og:description
-    content: This binding integrates the digitalSTROM-System.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.digitalstrom/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "digitalSTROM - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the digitalSTROM-System."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

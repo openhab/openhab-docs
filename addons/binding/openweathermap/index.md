@@ -4,14 +4,16 @@ label: OpenWeatherMap
 title: OpenWeatherMap - Bindings
 type: binding
 description: This binding integrates the [OpenWeatherMap weather API](https://openweathermap.org/api).
-logo: images/addons/openweathermap.png
+logo: "/logos/openweathermap.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.openweathermap/README.md
-meta:
-  - property: og:title
-    content: "OpenWeatherMap - Bindings"
-  - property: og:description
-    content: This binding integrates the OpenWeatherMap weather API.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openweathermap/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "OpenWeatherMap - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the OpenWeatherMap weather API."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

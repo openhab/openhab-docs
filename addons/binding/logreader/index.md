@@ -4,14 +4,16 @@ label: Log Reader
 title: Log Reader - Bindings
 type: binding
 description: This binding reads and analyzes log files. Search patterns are fully configurable, therefore different kind of log files should be possible to monitor by this binding.
-logo: images/addons/logreader.png
+logo: "/logos/logreader.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.logreader/README.md
-meta:
-  - property: og:title
-    content: "Log Reader - Bindings"
-  - property: og:description
-    content: This binding reads and analyzes log files. Search patterns are fully configurable, therefore different kind of log files should be possible to monitor by this binding.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.logreader/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Log Reader - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding reads and analyzes log files. Search patterns are fully configurable, therefore different kind of log files should be possible to monitor by this binding."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

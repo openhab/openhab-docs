@@ -5,12 +5,14 @@ title: The Weather Company - Bindings
 type: binding
 description: Provides 5-day weather forecast and _Personal Weather Station_ (PWS) current
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.weathercompany/README.md
-meta:
-  - property: og:title
-    content: "The Weather Company - Bindings"
-  - property: og:description
-    content: Provides 5-day weather forecast and _Personal Weather Station_ (PWS) current
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.weathercompany/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "The Weather Company - Bindings"
+  - - meta
+    - property: og:description
+      content: "Provides 5-day weather forecast and _Personal Weather Station_ (PWS) current"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

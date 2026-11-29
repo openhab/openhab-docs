@@ -1,11 +1,13 @@
 ---
 title: Rules Blockly
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/index.md
-meta:
-  - property: og:title
-    content: "Rules Blockly"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules Blockly"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 <!-- markdownlint-disable MD036 -->
 <!-- markdownlint-disable MD039 -->

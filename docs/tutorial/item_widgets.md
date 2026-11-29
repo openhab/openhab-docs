@@ -1,11 +1,13 @@
 ---
 title: Pages - Item Widgets
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/item_widgets.md
-meta:
-  - property: og:title
-    content: "Pages - Item Widgets"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/item_widgets.md
+head:
+  - - meta
+    - property: og:title
+      content: "Pages - Item Widgets"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Custom Default Item Widgets

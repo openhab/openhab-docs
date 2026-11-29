@@ -4,14 +4,16 @@ label: OpenTherm Gateway
 title: OpenTherm Gateway - Bindings
 type: binding
 description: This binding is used to integrate the OpenTherm Gateway into openHAB.
-logo: images/addons/openthermgateway.png
+logo: "/logos/openthermgateway.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.openthermgateway/README.md
-meta:
-  - property: og:title
-    content: "OpenTherm Gateway - Bindings"
-  - property: og:description
-    content: This binding is used to integrate the OpenTherm Gateway into openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.openthermgateway/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "OpenTherm Gateway - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding is used to integrate the OpenTherm Gateway into openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

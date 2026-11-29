@@ -4,19 +4,21 @@ label: Candy
 title: Candy - Bindings
 type: binding
 description: This binding monitors Candy Bianca washing machines and provides optional washing controls over the local simply-Fi Wi-Fi protocol.
-logo: images/addons/candy.png
+logo: "/logos/candy.png"
 install: manual
 children:
 - - doc/protocol
   - Bianca Protocol Contract
 - - doc/DEV_README
   - simply-Fi Reverse-Engineering Report
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.candy/README.md
-meta:
-  - property: og:title
-    content: "Candy - Bindings"
-  - property: og:description
-    content: This binding monitors Candy Bianca washing machines and provides optional washing controls over the local simply-Fi Wi-Fi protocol.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.candy/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Candy - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding monitors Candy Bianca washing machines and provides optional washing controls over the local simply-Fi Wi-Fi protocol."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

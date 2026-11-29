@@ -1,11 +1,13 @@
 ---
 title: Standard Conditions
-source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/standard-conditions.md
-meta:
-  - property: og:title
-    content: "Standard Conditions"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/standard-conditions.md
+head:
+  - - meta
+    - property: og:title
+      content: "Standard Conditions"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Standard Conditions

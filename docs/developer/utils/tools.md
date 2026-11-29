@@ -1,11 +1,13 @@
 ---
 title: Framework Tools
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/utils/tools.md
-meta:
-  - property: og:title
-    content: "Framework Tools"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/utils/tools.md
+head:
+  - - meta
+    - property: og:title
+      content: "Framework Tools"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Framework Tools

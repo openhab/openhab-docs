@@ -4,14 +4,16 @@ label: Miele@home
 title: Miele@home - Bindings
 type: binding
 description: This binding integrates Miele@home appliances.
-logo: images/addons/miele.svg
+logo: "/logos/miele.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.miele/README.md
-meta:
-  - property: og:title
-    content: "Miele@home - Bindings"
-  - property: og:description
-    content: This binding integrates Miele@home appliances.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.miele/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Miele@home - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Miele@home appliances."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

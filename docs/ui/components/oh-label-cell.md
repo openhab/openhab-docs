@@ -5,11 +5,13 @@ label: Label Cell
 description: A cell with a big label to show a short item state value
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-label-cell.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-label-cell - Label Cell"
-  - property: og:description
-    content: A cell with a big label to show a short item state value
+head:
+  - - meta
+    - property: og:title
+      content: "oh-label-cell - Label Cell"
+  - - meta
+    - property: og:description
+      content: "A cell with a big label to show a short item state value"
 ---
 
 # oh-label-cell - Label Cell

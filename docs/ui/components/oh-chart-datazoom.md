@@ -5,11 +5,13 @@ label: Data Zoom
 description: Reference documentation for the oh-chart-datazoom component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-chart-datazoom.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-chart-datazoom - Data Zoom"
-  - property: og:description
-    content: Reference documentation for the oh-chart-datazoom component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-chart-datazoom - Data Zoom"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-chart-datazoom component"
 ---
 
 # oh-chart-datazoom - Data Zoom

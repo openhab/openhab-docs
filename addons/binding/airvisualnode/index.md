@@ -4,14 +4,16 @@ label: AirVisual Node
 title: AirVisual Node - Bindings
 type: binding
 description: This is an openHAB binding for the [AirVisual Node Air Quality Monitor](https://airvisual.com/node) (also known as IQAir AirVisual Pro).
-logo: images/addons/airvisualnode.png
+logo: "/logos/airvisualnode.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.airvisualnode/README.md
-meta:
-  - property: og:title
-    content: "AirVisual Node - Bindings"
-  - property: og:description
-    content: This is an openHAB binding for the AirVisual Node Air Quality Monitor (also known as IQAir AirVisual Pro).
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.airvisualnode/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "AirVisual Node - Bindings"
+  - - meta
+    - property: og:description
+      content: "This is an openHAB binding for the AirVisual Node Air Quality Monitor (also known as IQAir AirVisual Pro)."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

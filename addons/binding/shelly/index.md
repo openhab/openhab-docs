@@ -4,7 +4,7 @@ label: Shelly
 title: Shelly - Bindings
 type: binding
 description: This Binding integrates [Shelly devices](https://shelly.cloud) developed by Allterco.
-logo: images/addons/shelly.svg
+logo: "/logos/shelly.svg"
 install: manual
 children:
 - - doc/ShellyManager
@@ -15,12 +15,14 @@ children:
   - Smartify Roller Shutters with openHAB and Shelly
 - - doc/UseCaseWS90WeatherStation
   - 'WS90 Weather Station: Setup and Rain Automation with openHAB'
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.shelly/README.md
-meta:
-  - property: og:title
-    content: "Shelly - Bindings"
-  - property: og:description
-    content: This Binding integrates Shelly devices developed by Allterco.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.shelly/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Shelly - Bindings"
+  - - meta
+    - property: og:description
+      content: "This Binding integrates Shelly devices developed by Allterco."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

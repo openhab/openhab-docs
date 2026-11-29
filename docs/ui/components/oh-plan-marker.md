@@ -5,11 +5,13 @@ label: Floor Plan Marker
 description: A marker on a floor plan
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-plan-marker.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-plan-marker - Floor Plan Marker"
-  - property: og:description
-    content: A marker on a floor plan
+head:
+  - - meta
+    - property: og:title
+      content: "oh-plan-marker - Floor Plan Marker"
+  - - meta
+    - property: og:description
+      content: "A marker on a floor plan"
 ---
 
 # oh-plan-marker - Floor Plan Marker

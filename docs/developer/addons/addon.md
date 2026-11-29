@@ -1,11 +1,13 @@
 ---
 title: Add-on Descriptions
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/addons/addon.md
-meta:
-  - property: og:title
-    content: "Add-on Descriptions"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/addons/addon.md
+head:
+  - - meta
+    - property: og:title
+      content: "Add-on Descriptions"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Add-on Definitions

@@ -1,11 +1,13 @@
 ---
 title: Settings - Scripts
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/scripts.md
-meta:
-  - property: og:title
-    content: "Settings - Scripts"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/scripts.md
+head:
+  - - meta
+    - property: og:title
+      content: "Settings - Scripts"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Settings - Scripts

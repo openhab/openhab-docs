@@ -5,11 +5,13 @@ label: Stepper List Item
 description: Display a stepper control in a list
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-stepper-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-stepper-item - Stepper List Item"
-  - property: og:description
-    content: Display a stepper control in a list
+head:
+  - - meta
+    - property: og:title
+      content: "oh-stepper-item - Stepper List Item"
+  - - meta
+    - property: og:description
+      content: "Display a stepper control in a list"
 ---
 
 # oh-stepper-item - Stepper List Item

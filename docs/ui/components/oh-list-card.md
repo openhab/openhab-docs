@@ -5,11 +5,13 @@ label: List Card
 description: Display a list in a card
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-list-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-list-card - List Card"
-  - property: og:description
-    content: Display a list in a card
+head:
+  - - meta
+    - property: og:title
+      content: "oh-list-card - List Card"
+  - - meta
+    - property: og:description
+      content: "Display a list in a card"
 ---
 
 # oh-list-card - List Card

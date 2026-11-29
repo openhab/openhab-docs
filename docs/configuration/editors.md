@@ -1,11 +1,13 @@
 ---
 title: Editors
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/editors.md
-meta:
-  - property: og:title
-    content: "Editors"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/editors.md
+head:
+  - - meta
+    - property: og:title
+      content: "Editors"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Editors - Different Ways to Simplify Your Textual Configuration

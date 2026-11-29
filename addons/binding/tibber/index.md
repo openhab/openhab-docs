@@ -4,14 +4,16 @@ label: Tibber
 title: Tibber - Bindings
 type: binding
 description: The Tibber Binding supports two independent ways to get data from Tibber.
-logo: images/addons/tibber.png
+logo: "/logos/tibber.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tibber/README.md
-meta:
-  - property: og:title
-    content: "Tibber - Bindings"
-  - property: og:description
-    content: The Tibber Binding supports two independent ways to get data from Tibber.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tibber/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Tibber - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Tibber Binding supports two independent ways to get data from Tibber."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

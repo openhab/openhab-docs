@@ -4,14 +4,16 @@ label: IBM Watson Speech-to-Text
 title: IBM Watson Speech-to-Text - Voices
 type: voice
 description: Watson STT Service uses the non-free IBM Watson Speech-to-Text API to transcript audio data to text.
-logo: images/addons/watsonstt.png
+logo: "/logos/watsonstt.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.watsonstt/README.md
-meta:
-  - property: og:title
-    content: "IBM Watson Speech-to-Text - Voices"
-  - property: og:description
-    content: Watson STT Service uses the non-free IBM Watson Speech-to-Text API to transcript audio data to text.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.watsonstt/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "IBM Watson Speech-to-Text - Voices"
+  - - meta
+    - property: og:description
+      content: "Watson STT Service uses the non-free IBM Watson Speech-to-Text API to transcript audio data to text."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

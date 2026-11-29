@@ -1,11 +1,13 @@
 ---
 title: Rules Blockly - Units of Measurements
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-uom.md
-meta:
-  - property: og:title
-    content: "Rules Blockly - Units of Measurements"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-uom.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules Blockly - Units of Measurements"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 <!-- markdownlint-disable MD036 -->
 

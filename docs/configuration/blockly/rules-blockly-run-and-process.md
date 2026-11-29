@@ -1,11 +1,13 @@
 ---
 title: Rules Blockly - Run & Process and Transformations
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-run-and-process.md
-meta:
-  - property: og:title
-    content: "Rules Blockly - Run & Process and Transformations"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-run-and-process.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules Blockly - Run & Process and Transformations"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 <!-- markdownlint-disable MD036 -->
 

@@ -4,14 +4,16 @@ label: MotionBlinds
 title: MotionBlinds - Bindings
 type: binding
 description: This binding controls blind, curtain and gate motors that are directly connected to Wi-Fi and are operated with the _Connector_ app (Dooya) or the _Motion Blinds_ app.
-logo: images/addons/motionblinds.png
+logo: "/logos/motionblinds.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.motionblinds/README.md
-meta:
-  - property: og:title
-    content: "MotionBlinds - Bindings"
-  - property: og:description
-    content: This binding controls blind, curtain and gate motors that are directly connected to Wi-Fi and are operated with the _Connector_ app (Dooya) or the _Motion Blinds_ app.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.motionblinds/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "MotionBlinds - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding controls blind, curtain and gate motors that are directly connected to Wi-Fi and are operated with the _Connector_ app (Dooya) or the _Motion Blinds_ app."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

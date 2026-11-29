@@ -5,11 +5,13 @@ label: Canvas Item
 description: Specific attributes to display widgets on a canvas.
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-canvas-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-canvas-item - Canvas Item"
-  - property: og:description
-    content: Specific attributes to display widgets on a canvas.
+head:
+  - - meta
+    - property: og:title
+      content: "oh-canvas-item - Canvas Item"
+  - - meta
+    - property: og:description
+      content: "Specific attributes to display widgets on a canvas."
 ---
 
 # oh-canvas-item - Canvas Item

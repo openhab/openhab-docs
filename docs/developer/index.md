@@ -1,11 +1,13 @@
 ---
 title: Developer Guide
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/index.md
-meta:
-  - property: og:title
-    content: "Developer Guide"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Developer Guide"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Overview

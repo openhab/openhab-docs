@@ -1,11 +1,13 @@
 ---
 title: openHABian
-source: https://github.com/openhab/openhabian/blob/main/docs/openhabian.md
-meta:
-  - property: og:title
-    content: "openHABian"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhabian/edit/main/docs/openhabian.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHABian"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # openHABian - Hassle-free openHAB Setup

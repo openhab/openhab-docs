@@ -4,14 +4,16 @@ label: Tesla
 title: Tesla - Bindings
 type: binding
 description: This binding integrates [Tesla Electrical Vehicles](https://www.tesla.com).
-logo: images/addons/tesla.png
+logo: "/logos/tesla.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tesla/README.md
-meta:
-  - property: og:title
-    content: "Tesla - Bindings"
-  - property: og:description
-    content: This binding integrates Tesla Electrical Vehicles.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tesla/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Tesla - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Tesla Electrical Vehicles."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

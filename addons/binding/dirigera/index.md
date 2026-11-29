@@ -4,14 +4,16 @@ label: DIRIGERA
 title: DIRIGERA - Bindings
 type: binding
 description: Binding supporting the DIRIGERA Gateway from IKEA.
-logo: images/addons/dirigera.png
+logo: "/logos/dirigera.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dirigera/README.md
-meta:
-  - property: og:title
-    content: "DIRIGERA - Bindings"
-  - property: og:description
-    content: Binding supporting the DIRIGERA Gateway from IKEA.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dirigera/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "DIRIGERA - Bindings"
+  - - meta
+    - property: og:description
+      content: "Binding supporting the DIRIGERA Gateway from IKEA."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

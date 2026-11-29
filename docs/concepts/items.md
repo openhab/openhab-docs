@@ -1,11 +1,13 @@
 ---
 title: Items
-source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/items.md
-meta:
-  - property: og:title
-    content: "Items"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/items.md
+head:
+  - - meta
+    - property: og:title
+      content: "Items"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Items

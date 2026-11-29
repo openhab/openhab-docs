@@ -1,11 +1,13 @@
 ---
 title:  Help & About Page
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/about.md
-meta:
-  - property: og:title
-    content: " Help & About Page"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/about.md
+head:
+  - - meta
+    - property: og:title
+      content: "Help & About Page"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Help & About Page

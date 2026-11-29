@@ -5,11 +5,13 @@ label: Canvas Layer
 description: Layer for grouping widgets in canvas
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-canvas-layer.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-canvas-layer - Canvas Layer"
-  - property: og:description
-    content: Layer for grouping widgets in canvas
+head:
+  - - meta
+    - property: og:title
+      content: "oh-canvas-layer - Canvas Layer"
+  - - meta
+    - property: og:description
+      content: "Layer for grouping widgets in canvas"
 ---
 
 # oh-canvas-layer - Canvas Layer

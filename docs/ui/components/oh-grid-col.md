@@ -5,11 +5,13 @@ label: Layout Grid Column
 description: A column in a grid layout
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-grid-col.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-grid-col - Layout Grid Column"
-  - property: og:description
-    content: A column in a grid layout
+head:
+  - - meta
+    - property: og:title
+      content: "oh-grid-col - Layout Grid Column"
+  - - meta
+    - property: og:description
+      content: "A column in a grid layout"
 ---
 
 # oh-grid-col - Layout Grid Column

@@ -4,14 +4,16 @@ label: Freecurrency
 title: Freecurrency - Bindings
 type: binding
 description: The Freecurrency binding connects [Freecurrency API](https://freecurrencyapi.com) to openHAB.
-logo: images/addons/freecurrency.png
+logo: "/logos/freecurrency.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.freecurrency/README.md
-meta:
-  - property: og:title
-    content: "Freecurrency - Bindings"
-  - property: og:description
-    content: The Freecurrency binding connects Freecurrency API to openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.freecurrency/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Freecurrency - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Freecurrency binding connects Freecurrency API to openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

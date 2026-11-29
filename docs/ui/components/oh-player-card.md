@@ -5,11 +5,13 @@ label: Player Card
 description: Display player controls in a card
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-player-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-player-card - Player Card"
-  - property: og:description
-    content: Display player controls in a card
+head:
+  - - meta
+    - property: og:title
+      content: "oh-player-card - Player Card"
+  - - meta
+    - property: og:description
+      content: "Display player controls in a card"
 ---
 
 # oh-player-card - Player Card

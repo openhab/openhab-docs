@@ -5,11 +5,13 @@ label: Toggle
 description: Toggle control, allows to switch on or off
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-toggle.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-toggle - Toggle"
-  - property: og:description
-    content: Toggle control, allows to switch on or off
+head:
+  - - meta
+    - property: og:title
+      content: "oh-toggle - Toggle"
+  - - meta
+    - property: og:description
+      content: "Toggle control, allows to switch on or off"
 ---
 
 # oh-toggle - Toggle

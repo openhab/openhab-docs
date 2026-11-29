@@ -1,12 +1,14 @@
 ---
 title: Garmin App
 description: connects your Garmin wearable to openHAB - the vendor and technology agnostic open source automation software
-source: https://github.com/openhab/openhab-garmin/blob/main/docs/USAGE.md
-meta:
-  - property: og:title
-    content: "Garmin App"
-  - property: og:description
-    content: connects your Garmin wearable to openHAB - the vendor and technology agnostic open source automation software
+source: https://github.com/openhab/openhab-garmin/edit/main/docs/USAGE.md
+head:
+  - - meta
+    - property: og:title
+      content: "Garmin App"
+  - - meta
+    - property: og:description
+      content: "connects your Garmin wearable to openHAB - the vendor and technology agnostic open source automation software"
 ---
 
 <style>

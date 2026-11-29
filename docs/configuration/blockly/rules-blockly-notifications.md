@@ -1,11 +1,13 @@
 ---
 title: Rules Blockly - Notifications
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-notifications.md
-meta:
-  - property: og:title
-    content: "Rules Blockly - Notifications"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-notifications.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules Blockly - Notifications"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 <!-- markdownlint-disable MD036 -->
 

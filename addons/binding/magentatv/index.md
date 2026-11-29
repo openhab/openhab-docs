@@ -4,14 +4,16 @@ label: MagentaTV
 title: MagentaTV - Bindings
 type: binding
 description: This binding allows controlling the Deutsche Telekom Magenta TV Media Receiver series MR4xx and MR2xx (Telekom NGTV / Huawei Envision platform).
-logo: images/addons/magentatv.png
+logo: "/logos/magentatv.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.magentatv/README.md
-meta:
-  - property: og:title
-    content: "MagentaTV - Bindings"
-  - property: og:description
-    content: This binding allows controlling the Deutsche Telekom Magenta TV Media Receiver series MR4xx and MR2xx (Telekom NGTV / Huawei Envision platform).
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.magentatv/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "MagentaTV - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows controlling the Deutsche Telekom Magenta TV Media Receiver series MR4xx and MR2xx (Telekom NGTV / Huawei Envision platform)."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

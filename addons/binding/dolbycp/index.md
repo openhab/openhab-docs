@@ -4,14 +4,16 @@ label: DolbyCP
 title: DolbyCP - Bindings
 type: binding
 description: This binding is intended to connect to a _Dolby Digital Cinema Processor CP750_.
-logo: images/addons/dolbycp.svg
+logo: "/logos/dolbycp.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dolbycp/README.md
-meta:
-  - property: og:title
-    content: "DolbyCP - Bindings"
-  - property: og:description
-    content: This binding is intended to connect to a _Dolby Digital Cinema Processor CP750_.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dolbycp/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "DolbyCP - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding is intended to connect to a _Dolby Digital Cinema Processor CP750_."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

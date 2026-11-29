@@ -1,11 +1,13 @@
 ---
 title: Synology DiskStation
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/synology.md
-meta:
-  - property: og:title
-    content: "Synology DiskStation"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/synology.md
+head:
+  - - meta
+    - property: og:title
+      content: "Synology DiskStation"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 :::tip Note

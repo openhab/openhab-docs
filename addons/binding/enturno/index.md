@@ -4,14 +4,16 @@ label: EnturNo
 title: EnturNo - Bindings
 type: binding
 description: This binding gets Norwegian public transport real-time (estimated) data from the [Entur.org API](https://developer.entur.org/pages-intro-overview).
-logo: images/addons/enturno.png
+logo: "/logos/enturno.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.enturno/README.md
-meta:
-  - property: og:title
-    content: "EnturNo - Bindings"
-  - property: og:description
-    content: This binding gets Norwegian public transport real-time (estimated) data from the Entur.org API.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.enturno/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "EnturNo - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding gets Norwegian public transport real-time (estimated) data from the Entur.org API."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

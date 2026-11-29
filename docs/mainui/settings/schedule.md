@@ -1,11 +1,13 @@
 ---
 title: Settings - Schedule
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/schedule.md
-meta:
-  - property: og:title
-    content: "Settings - Schedule"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/schedule.md
+head:
+  - - meta
+    - property: og:title
+      content: "Settings - Schedule"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Settings - Schedule

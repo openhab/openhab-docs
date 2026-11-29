@@ -5,12 +5,14 @@ title: Salus - Bindings
 type: binding
 description: The Salus Binding facilitates seamless integration between openHAB and [Salus Cloud](https://eu.salusconnect.io/).
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.salus/README.md
-meta:
-  - property: og:title
-    content: "Salus - Bindings"
-  - property: og:description
-    content: The Salus Binding facilitates seamless integration between openHAB and Salus Cloud.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.salus/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Salus - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Salus Binding facilitates seamless integration between openHAB and Salus Cloud."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -4,15 +4,17 @@ label: Hager Flow Modbus
 title: Hager Flow Modbus - Bindings
 type: binding
 description: Integrates the Hager Flow energy management system into openHAB over Modbus.
-logo: images/addons/modbus.hager.svg
+logo: "/logos/modbus.hager.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.hager/README.md
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.hager/README.md
 prev: ../modbus/
-meta:
-  - property: og:title
-    content: "Hager Flow Modbus - Bindings"
-  - property: og:description
-    content: Integrates the Hager Flow energy management system into openHAB over Modbus.
+head:
+  - - meta
+    - property: og:title
+      content: "Hager Flow Modbus - Bindings"
+  - - meta
+    - property: og:description
+      content: "Integrates the Hager Flow energy management system into openHAB over Modbus."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

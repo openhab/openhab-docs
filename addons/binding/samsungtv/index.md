@@ -4,14 +4,16 @@ label: Samsung TV
 title: Samsung TV - Bindings
 type: binding
 description: This binding integrates the [Samsung TV's](https://www.samsung.com).
-logo: images/addons/samsungtv.png
+logo: "/logos/samsungtv.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.samsungtv/README.md
-meta:
-  - property: og:title
-    content: "Samsung TV - Bindings"
-  - property: og:description
-    content: This binding integrates the Samsung TV's.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.samsungtv/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Samsung TV - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the Samsung TV's."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

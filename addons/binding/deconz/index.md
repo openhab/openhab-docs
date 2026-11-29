@@ -4,14 +4,16 @@ label: deCONZ
 title: deCONZ - Bindings
 type: binding
 description: The Zigbee binding currently does not support the Dresden Elektronik Raspbee and ConBee Zigbee dongles.
-logo: images/addons/deconz.png
+logo: "/logos/deconz.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.deconz/README.md
-meta:
-  - property: og:title
-    content: "deCONZ - Bindings"
-  - property: og:description
-    content: The Zigbee binding currently does not support the Dresden Elektronik Raspbee and ConBee Zigbee dongles.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.deconz/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "deCONZ - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Zigbee binding currently does not support the Dresden Elektronik Raspbee and ConBee Zigbee dongles."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

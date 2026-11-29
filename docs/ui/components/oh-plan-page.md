@@ -5,11 +5,13 @@ label: Floor plan
 description: Displays markers on an image overlay
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-plan-page.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-plan-page - Floor plan"
-  - property: og:description
-    content: Displays markers on an image overlay
+head:
+  - - meta
+    - property: og:title
+      content: "oh-plan-page - Floor plan"
+  - - meta
+    - property: og:description
+      content: "Displays markers on an image overlay"
 ---
 
 # oh-plan-page - Floor plan

@@ -5,11 +5,13 @@ label: Button
 description: Button performing an action
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-button.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-button - Button"
-  - property: og:description
-    content: Button performing an action
+head:
+  - - meta
+    - property: og:title
+      content: "oh-button - Button"
+  - - meta
+    - property: og:description
+      content: "Button performing an action"
 ---
 
 # oh-button - Button

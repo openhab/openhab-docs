@@ -4,14 +4,16 @@ label: AirGradient
 title: AirGradient - Bindings
 type: binding
 description: AirGradient provides open source and open hardware air quality monitors.
-logo: images/addons/airgradient.svg
+logo: "/logos/airgradient.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.airgradient/README.md
-meta:
-  - property: og:title
-    content: "AirGradient - Bindings"
-  - property: og:description
-    content: AirGradient provides open source and open hardware air quality monitors.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.airgradient/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "AirGradient - Bindings"
+  - - meta
+    - property: og:description
+      content: "AirGradient provides open source and open hardware air quality monitors."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

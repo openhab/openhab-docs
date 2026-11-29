@@ -4,14 +4,16 @@ label: Netatmo
 title: Netatmo - Bindings
 type: binding
 description: 'The Netatmo binding integrates the following Netatmo products:'
-logo: images/addons/netatmo.png
+logo: "/logos/netatmo.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.netatmo/README.md
-meta:
-  - property: og:title
-    content: "Netatmo - Bindings"
-  - property: og:description
-    content: 'The Netatmo binding integrates the following Netatmo products:'
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.netatmo/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Netatmo - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Netatmo binding integrates the following Netatmo products:"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

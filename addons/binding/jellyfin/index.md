@@ -4,14 +4,16 @@ label: Jellyfin
 title: Jellyfin - Bindings
 type: binding
 description: This is the binding for [Jellyfin](https://jellyfin.org), the volunteer built media solution that puts you in control of your media.
-logo: images/addons/jellyfin.png
+logo: "/logos/jellyfin.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.jellyfin/README.md
-meta:
-  - property: og:title
-    content: "Jellyfin - Bindings"
-  - property: og:description
-    content: This is the binding for Jellyfin, the volunteer built media solution that puts you in control of your media.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.jellyfin/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Jellyfin - Bindings"
+  - - meta
+    - property: og:description
+      content: "This is the binding for Jellyfin, the volunteer built media solution that puts you in control of your media."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

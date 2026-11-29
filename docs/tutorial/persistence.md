@@ -1,11 +1,13 @@
 ---
 title:  Persistence
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/persistence.md
-meta:
-  - property: og:title
-    content: " Persistence"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/persistence.md
+head:
+  - - meta
+    - property: og:title
+      content: "Persistence"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Persistence

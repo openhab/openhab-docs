@@ -1,11 +1,13 @@
 ---
 title: Build System
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/buildsystem.md
-meta:
-  - property: og:title
-    content: "Build System"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/buildsystem.md
+head:
+  - - meta
+    - property: og:title
+      content: "Build System"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Build System

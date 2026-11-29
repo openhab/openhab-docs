@@ -5,11 +5,13 @@ label: List
 description: List control, hosts list items
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-list.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-list - List"
-  - property: og:description
-    content: List control, hosts list items
+head:
+  - - meta
+    - property: og:title
+      content: "oh-list - List"
+  - - meta
+    - property: og:description
+      content: "List control, hosts list items"
 ---
 
 # oh-list - List

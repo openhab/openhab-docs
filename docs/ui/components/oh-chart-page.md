@@ -5,11 +5,13 @@ label: Chart Page
 description: Visualize historical series
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-chart-page.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-chart-page - Chart Page"
-  - property: og:description
-    content: Visualize historical series
+head:
+  - - meta
+    - property: og:title
+      content: "oh-chart-page - Chart Page"
+  - - meta
+    - property: og:description
+      content: "Visualize historical series"
 ---
 
 # oh-chart-page - Chart Page

@@ -5,12 +5,14 @@ title: Serial - Bindings
 type: binding
 description: The Serial binding allows openHAB to communicate over serial ports attached to the openHAB server and TCP sockets.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.serial/README.md
-meta:
-  - property: og:title
-    content: "Serial - Bindings"
-  - property: og:description
-    content: The Serial binding allows openHAB to communicate over serial ports attached to the openHAB server and TCP sockets.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.serial/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Serial - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Serial binding allows openHAB to communicate over serial ports attached to the openHAB server and TCP sockets."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

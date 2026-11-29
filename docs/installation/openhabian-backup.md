@@ -1,11 +1,13 @@
 ---
 title: openHABian Backup
-source: https://github.com/openhab/openhabian/blob/main/docs/openhabian-backup.md
-meta:
-  - property: og:title
-    content: "openHABian Backup"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhabian/edit/main/docs/openhabian-backup.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHABian Backup"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Backing up openHABian

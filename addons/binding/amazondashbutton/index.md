@@ -4,14 +4,16 @@ label: Amazon Dash Button
 title: Amazon Dash Button - Bindings
 type: binding
 description: The [Amazon Dash Button](https://www.amazon.com/Dash-Buttons/b?node=10667898011) is a cheap and small Wi-Fi connected device to order products from Amazon with the simple press of a button.
-logo: images/addons/amazondashbutton.png
+logo: "/logos/amazondashbutton.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.amazondashbutton/README.md
-meta:
-  - property: og:title
-    content: "Amazon Dash Button - Bindings"
-  - property: og:description
-    content: The Amazon Dash Button(https://www.amazon.com/Dash-Buttons/b?node=10667898011) is a cheap and small Wi-Fi connected device to order products from Amazon with the simple press of a button.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.amazondashbutton/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Amazon Dash Button - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Amazon Dash Button(https://www.amazon.com/Dash-Buttons/b?node=10667898011) is a cheap and small Wi-Fi connected device to order products from Amazon with the simple press of a button."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

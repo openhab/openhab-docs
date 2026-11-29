@@ -5,11 +5,13 @@ label: Value Axis
 description: Reference documentation for the oh-value-axis component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-value-axis.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-value-axis - Value Axis"
-  - property: og:description
-    content: Reference documentation for the oh-value-axis component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-value-axis - Value Axis"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-value-axis component"
 ---
 
 # oh-value-axis - Value Axis

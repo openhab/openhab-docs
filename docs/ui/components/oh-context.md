@@ -5,11 +5,13 @@ label: Widget Context
 description: Non-rendered component with functions, constants, and local variables for widgets
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-context.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-context - Widget Context"
-  - property: og:description
-    content: Non-rendered component with functions, constants, and local variables for widgets
+head:
+  - - meta
+    - property: og:title
+      content: "oh-context - Widget Context"
+  - - meta
+    - property: og:description
+      content: "Non-rendered component with functions, constants, and local variables for widgets"
 ---
 
 # oh-context - Widget Context

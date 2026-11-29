@@ -4,14 +4,16 @@ label: Sbus
 title: Sbus - Bindings
 type: binding
 description: This binding integrates Sbus-compatible hardware with openHAB, allowing control and monitoring over UDP networks.
-logo: images/addons/sbus.png
+logo: "/logos/sbus.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sbus/README.md
-meta:
-  - property: og:title
-    content: "Sbus - Bindings"
-  - property: og:description
-    content: This binding integrates Sbus-compatible hardware with openHAB, allowing control and monitoring over UDP networks.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sbus/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Sbus - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Sbus-compatible hardware with openHAB, allowing control and monitoring over UDP networks."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

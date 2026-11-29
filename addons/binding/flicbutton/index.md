@@ -4,14 +4,16 @@ label: Flic Button
 title: Flic Button - Bindings
 type: binding
 description: openHAB binding for using [Flic Buttons](https://flic.io/)
-logo: images/addons/flicbutton.png
+logo: "/logos/flicbutton.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.flicbutton/README.md
-meta:
-  - property: og:title
-    content: "Flic Button - Bindings"
-  - property: og:description
-    content: openHAB binding for using Flic Buttons
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.flicbutton/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Flic Button - Bindings"
+  - - meta
+    - property: og:description
+      content: "openHAB binding for using Flic Buttons"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

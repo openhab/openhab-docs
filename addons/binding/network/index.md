@@ -4,14 +4,16 @@ label: Network
 title: Network - Bindings
 type: binding
 description: This binding allows checking whether a device is currently available on the network.
-logo: images/addons/network.svg
+logo: "/logos/network.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.network/README.md
-meta:
-  - property: og:title
-    content: "Network - Bindings"
-  - property: og:description
-    content: This binding allows checking whether a device is currently available on the network.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.network/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Network - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows checking whether a device is currently available on the network."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -5,11 +5,13 @@ label: Input Card
 description: Display an input in a card
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-input-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-input-card - Input Card"
-  - property: og:description
-    content: Display an input in a card
+head:
+  - - meta
+    - property: og:title
+      content: "oh-input-card - Input Card"
+  - - meta
+    - property: og:description
+      content: "Display an input in a card"
 ---
 
 # oh-input-card - Input Card

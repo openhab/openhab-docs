@@ -5,11 +5,13 @@ label: Fixed Grid Layout
 description: Arranges widgets on a grid of squares with user-defined sizes
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-grid-layout.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-grid-layout - Fixed Grid Layout"
-  - property: og:description
-    content: Arranges widgets on a grid of squares with user-defined sizes
+head:
+  - - meta
+    - property: og:title
+      content: "oh-grid-layout - Fixed Grid Layout"
+  - - meta
+    - property: og:description
+      content: "Arranges widgets on a grid of squares with user-defined sizes"
 ---
 
 # oh-grid-layout - Fixed Grid Layout

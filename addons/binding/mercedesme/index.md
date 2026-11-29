@@ -4,14 +4,16 @@ label: MercedesMe
 title: MercedesMe - Bindings
 type: binding
 description: This binding provides access to your Mercedes Benz vehicle like _Mercedes Me_ Smartphone App.
-logo: images/addons/mercedesme.png
+logo: "/logos/mercedesme.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mercedesme/README.md
-meta:
-  - property: og:title
-    content: "MercedesMe - Bindings"
-  - property: og:description
-    content: This binding provides access to your Mercedes Benz vehicle like _Mercedes Me_ Smartphone App.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mercedesme/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "MercedesMe - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding provides access to your Mercedes Benz vehicle like _Mercedes Me_ Smartphone App."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

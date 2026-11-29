@@ -5,11 +5,13 @@ label: Map page
 description: Displays markers on a map
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-map-page.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-map-page - Map page"
-  - property: og:description
-    content: Displays markers on a map
+head:
+  - - meta
+    - property: og:title
+      content: "oh-map-page - Map page"
+  - - meta
+    - property: og:description
+      content: "Displays markers on a map"
 ---
 
 # oh-map-page - Map page

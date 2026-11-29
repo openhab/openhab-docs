@@ -4,14 +4,16 @@ label: Oceanic
 title: Oceanic - Bindings
 type: binding
 description: This binding integrates the Oceanic water softener and management system (<www.oceanic.be>, also distributed by Syr in Germany at <www.syr.de>).
-logo: images/addons/oceanic.png
+logo: "/logos/oceanic.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.oceanic/README.md
-meta:
-  - property: og:title
-    content: "Oceanic - Bindings"
-  - property: og:description
-    content: This binding integrates the Oceanic water softener and management system (<www.oceanic.be>, also distributed by Syr in Germany at <www.syr.de>).
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.oceanic/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Oceanic - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the Oceanic water softener and management system (<www.oceanic.be>, also distributed by Syr in Germany at <www.syr.de>)."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

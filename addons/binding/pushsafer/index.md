@@ -5,12 +5,14 @@ title: Pushsafer - Bindings
 type: binding
 description: This binding allows you to notify mobile devices using the [Pushsafer API](https://www.pushsafer.com/pushapi).
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pushsafer/README.md
-meta:
-  - property: og:title
-    content: "Pushsafer - Bindings"
-  - property: og:description
-    content: This binding allows you to notify mobile devices using the Pushsafer API.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pushsafer/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Pushsafer - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows you to notify mobile devices using the Pushsafer API."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

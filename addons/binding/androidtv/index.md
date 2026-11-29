@@ -4,14 +4,16 @@ label: AndroidTV
 title: AndroidTV - Bindings
 type: binding
 description: This binding is designed to emulate different protocols to interact with the AndroidTV platform.
-logo: images/addons/androidtv.png
+logo: "/logos/androidtv.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.androidtv/README.md
-meta:
-  - property: og:title
-    content: "AndroidTV - Bindings"
-  - property: og:description
-    content: This binding is designed to emulate different protocols to interact with the AndroidTV platform.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.androidtv/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "AndroidTV - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding is designed to emulate different protocols to interact with the AndroidTV platform."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

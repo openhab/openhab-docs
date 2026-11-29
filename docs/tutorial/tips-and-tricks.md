@@ -1,11 +1,13 @@
 ---
 title:  Tips and Tricks
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/tips-and-tricks.md
-meta:
-  - property: og:title
-    content: " Tips and Tricks"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/tips-and-tricks.md
+head:
+  - - meta
+    - property: og:title
+      content: "Tips and Tricks"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Tips and Tricks

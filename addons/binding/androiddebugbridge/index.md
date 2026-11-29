@@ -4,14 +4,16 @@ label: Android Debug Bridge
 title: Android Debug Bridge - Bindings
 type: binding
 description: ":::warning"
-logo: images/addons/androiddebugbridge.png
+logo: "/logos/androiddebugbridge.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.androiddebugbridge/README.md
-meta:
-  - property: og:title
-    content: "Android Debug Bridge - Bindings"
-  - property: og:description
-    content: ":::warning"
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.androiddebugbridge/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Android Debug Bridge - Bindings"
+  - - meta
+    - property: og:description
+      content: ":::warning"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -4,14 +4,16 @@ label: LIFX
 title: LIFX - Bindings
 type: binding
 description: This binding integrates the [LIFX LED Lights](https://www.lifx.com/).
-logo: images/addons/lifx.png
+logo: "/logos/lifx.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lifx/README.md
-meta:
-  - property: og:title
-    content: "LIFX - Bindings"
-  - property: og:description
-    content: This binding integrates the LIFX LED Lights.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lifx/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "LIFX - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the LIFX LED Lights."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

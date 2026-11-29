@@ -5,11 +5,13 @@ label: Toolbox
 description: Reference documentation for the oh-chart-toolbox component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-chart-toolbox.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-chart-toolbox - Toolbox"
-  - property: og:description
-    content: Reference documentation for the oh-chart-toolbox component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-chart-toolbox - Toolbox"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-chart-toolbox component"
 ---
 
 # oh-chart-toolbox - Toolbox

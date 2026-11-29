@@ -4,14 +4,16 @@ label: KVV
 title: KVV - Bindings
 type: binding
 description: Adds support for the public API of Karlsruher Verkehrsverbund (public transport system in Karlsruhe, Germany).
-logo: images/addons/kvv.png
+logo: "/logos/kvv.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.kvv/README.md
-meta:
-  - property: og:title
-    content: "KVV - Bindings"
-  - property: og:description
-    content: Adds support for the public API of Karlsruher Verkehrsverbund (public transport system in Karlsruhe, Germany).
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kvv/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "KVV - Bindings"
+  - - meta
+    - property: og:description
+      content: "Adds support for the public API of Karlsruher Verkehrsverbund (public transport system in Karlsruhe, Germany)."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

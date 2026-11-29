@@ -1,11 +1,13 @@
 ---
 title:  Rules - Basic
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/rules_basic.md
-meta:
-  - property: og:title
-    content: " Rules - Basic"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_basic.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules - Basic"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Basic Rules and Rule Templates

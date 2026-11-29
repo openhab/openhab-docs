@@ -5,11 +5,13 @@ label: Web Frame Card
 description: Display a web page in a card
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-webframe-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-webframe-card - Web Frame Card"
-  - property: og:description
-    content: Display a web page in a card
+head:
+  - - meta
+    - property: og:title
+      content: "oh-webframe-card - Web Frame Card"
+  - - meta
+    - property: og:description
+      content: "Display a web page in a card"
 ---
 
 # oh-webframe-card - Web Frame Card

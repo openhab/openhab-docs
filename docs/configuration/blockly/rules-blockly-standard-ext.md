@@ -1,11 +1,13 @@
 ---
 title: Rules Blockly - openHAB Extensions to the Standard
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-standard-ext.md
-meta:
-  - property: og:title
-    content: "Rules Blockly - openHAB Extensions to the Standard"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-standard-ext.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules Blockly - openHAB Extensions to the Standard"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 <!-- markdownlint-disable MD036 -->
 

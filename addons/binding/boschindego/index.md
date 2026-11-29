@@ -4,14 +4,16 @@ label: Bosch Indego
 title: Bosch Indego - Bindings
 type: binding
 description: This is the Binding for Bosch Indego Connect lawn mowers.
-logo: images/addons/boschindego.png
+logo: "/logos/boschindego.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.boschindego/README.md
-meta:
-  - property: og:title
-    content: "Bosch Indego - Bindings"
-  - property: og:description
-    content: This is the Binding for Bosch Indego Connect lawn mowers.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.boschindego/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Bosch Indego - Bindings"
+  - - meta
+    - property: og:description
+      content: "This is the Binding for Bosch Indego Connect lawn mowers."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

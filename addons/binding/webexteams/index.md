@@ -4,14 +4,16 @@ label: Webex Teams
 title: Webex Teams - Bindings
 type: binding
 description: The Webex Teams binding lets you send messages to [Webex Teams](https://web.webex.com/) users and rooms via rule actions.
-logo: images/addons/webexteams.png
+logo: "/logos/webexteams.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.webexteams/README.md
-meta:
-  - property: og:title
-    content: "Webex Teams - Bindings"
-  - property: og:description
-    content: The Webex Teams binding lets you send messages to Webex Teams users and rooms via rule actions.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.webexteams/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Webex Teams - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Webex Teams binding lets you send messages to Webex Teams users and rooms via rule actions."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

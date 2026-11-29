@@ -1,11 +1,13 @@
 ---
 title:  Rules - Other Technologies
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/rules_overview.md
-meta:
-  - property: og:title
-    content: " Rules - Other Technologies"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/rules_overview.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules - Other Technologies"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Rule Technology Overview

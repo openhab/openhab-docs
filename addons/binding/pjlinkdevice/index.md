@@ -5,12 +5,14 @@ title: PJLink - Bindings
 type: binding
 description: This binding allows you to control devices with [PJLink](https://pjlink.jbmia.or.jp/english/) support.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pjlinkdevice/README.md
-meta:
-  - property: og:title
-    content: "PJLink - Bindings"
-  - property: og:description
-    content: This binding allows you to control devices with PJLink support.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pjlinkdevice/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "PJLink - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows you to control devices with PJLink support."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

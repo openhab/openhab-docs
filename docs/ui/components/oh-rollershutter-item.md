@@ -5,11 +5,13 @@ label: Rollershutter List Item
 description: Display rollershutter controls in a list
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-rollershutter-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-rollershutter-item - Rollershutter List Item"
-  - property: og:description
-    content: Display rollershutter controls in a list
+head:
+  - - meta
+    - property: og:title
+      content: "oh-rollershutter-item - Rollershutter List Item"
+  - - meta
+    - property: og:description
+      content: "Display rollershutter controls in a list"
 ---
 
 # oh-rollershutter-item - Rollershutter List Item

@@ -1,11 +1,13 @@
 ---
 title: Installation Overview
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/index.md
-meta:
-  - property: og:title
-    content: "Installation Overview"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Installation Overview"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Installation Overview

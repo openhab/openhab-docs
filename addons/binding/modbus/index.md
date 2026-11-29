@@ -4,14 +4,16 @@ label: Modbus
 title: Modbus - Bindings
 type: binding
 description: This binding supports generic Modbus TCP and serial slave devices.
-logo: images/addons/modbus.png
+logo: "/logos/modbus.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus/README.md
-meta:
-  - property: og:title
-    content: "Modbus - Bindings"
-  - property: og:description
-    content: This binding supports generic Modbus TCP and serial slave devices.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Modbus - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding supports generic Modbus TCP and serial slave devices."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

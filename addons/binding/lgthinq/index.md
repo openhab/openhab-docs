@@ -4,14 +4,16 @@ label: LG ThinQ for openHAB
 title: LG ThinQ for openHAB - Bindings
 type: binding
 description: This binding integrates the **LG ThinQ** cloud API with **openHAB**,
-logo: images/addons/lgthinq.svg
+logo: "/logos/lgthinq.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lgthinq/README.md
-meta:
-  - property: og:title
-    content: "LG ThinQ for openHAB - Bindings"
-  - property: og:description
-    content: This binding integrates the **LG ThinQ** cloud API with **openHAB**,
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lgthinq/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "LG ThinQ for openHAB - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the **LG ThinQ** cloud API with **openHAB**,"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

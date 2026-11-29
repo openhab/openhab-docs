@@ -1,11 +1,13 @@
 ---
 title: Logging
-source: https://github.com/openhab/openhab-docs/blob/main/src/administration/logging.md
-meta:
-  - property: og:title
-    content: "Logging"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/administration/logging.md
+head:
+  - - meta
+    - property: og:title
+      content: "Logging"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Logging in openHAB

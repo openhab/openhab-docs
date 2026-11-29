@@ -5,12 +5,14 @@ title: Midea AC - Bindings
 type: binding
 description: This binding integrates Air Conditioners (type AC) and Dehumidifiers that use the Midea protocol. Midea is an OEM for many brands.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mideaac/README.md
-meta:
-  - property: og:title
-    content: "Midea AC - Bindings"
-  - property: og:description
-    content: This binding integrates Air Conditioners (type AC) and Dehumidifiers that use the Midea protocol. Midea is an OEM for many brands.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mideaac/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Midea AC - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Air Conditioners (type AC) and Dehumidifiers that use the Midea protocol. Midea is an OEM for many brands."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

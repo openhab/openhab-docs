@@ -4,14 +4,16 @@ label: Anel NET-PwrCtrl
 title: Anel NET-PwrCtrl - Bindings
 type: binding
 description: Monitor and control Anel NET-PwrCtrl devices.
-logo: images/addons/anel.png
+logo: "/logos/anel.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.anel/README.md
-meta:
-  - property: og:title
-    content: "Anel NET-PwrCtrl - Bindings"
-  - property: og:description
-    content: Monitor and control Anel NET-PwrCtrl devices.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.anel/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Anel NET-PwrCtrl - Bindings"
+  - - meta
+    - property: og:description
+      content: "Monitor and control Anel NET-PwrCtrl devices."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

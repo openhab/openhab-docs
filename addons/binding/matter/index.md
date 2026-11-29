@@ -4,14 +4,16 @@ label: Matter
 title: Matter - Bindings
 type: binding
 description: The Matter Binding for openHAB allows seamless integration with Matter-compatible devices.
-logo: images/addons/matter.svg
+logo: "/logos/matter.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.matter/README.md
-meta:
-  - property: og:title
-    content: "Matter - Bindings"
-  - property: og:description
-    content: The Matter Binding for openHAB allows seamless integration with Matter-compatible devices.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.matter/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Matter - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Matter Binding for openHAB allows seamless integration with Matter-compatible devices."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

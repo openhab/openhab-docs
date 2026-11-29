@@ -1,11 +1,13 @@
 ---
 title: openHABian Troubleshooting
-source: https://github.com/openhab/openhabian/blob/main/docs/openhabian-troubleshooting.md
-meta:
-  - property: og:title
-    content: "openHABian Troubleshooting"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhabian/edit/main/docs/openhabian-troubleshooting.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHABian Troubleshooting"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # openHABian Troubleshooting

@@ -4,14 +4,16 @@ label: Qolsys IQ
 title: Qolsys IQ - Bindings
 type: binding
 description: This binding directly controls a [Qolsys IQ](https://qolsys.com/security/) security panel.
-logo: images/addons/qolsysiq.png
+logo: "/logos/qolsysiq.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.qolsysiq/README.md
-meta:
-  - property: og:title
-    content: "Qolsys IQ - Bindings"
-  - property: og:description
-    content: This binding directly controls a Qolsys IQ security panel.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.qolsysiq/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Qolsys IQ - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding directly controls a Qolsys IQ security panel."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

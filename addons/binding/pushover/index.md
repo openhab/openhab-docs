@@ -4,14 +4,16 @@ label: Pushover
 title: Pushover - Bindings
 type: binding
 description: This binding allows you to notify mobile devices using the [Pushover REST API](https://pushover.net/api).
-logo: images/addons/pushover.svg
+logo: "/logos/pushover.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pushover/README.md
-meta:
-  - property: og:title
-    content: "Pushover - Bindings"
-  - property: og:description
-    content: This binding allows you to notify mobile devices using the Pushover REST API.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pushover/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Pushover - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows you to notify mobile devices using the Pushover REST API."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -5,11 +5,13 @@ label: Calendar
 description: Reference documentation for the oh-calendar-axis component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-calendar-axis.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-calendar-axis - Calendar"
-  - property: og:description
-    content: Reference documentation for the oh-calendar-axis component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-calendar-axis - Calendar"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-calendar-axis component"
 ---
 
 # oh-calendar-axis - Calendar

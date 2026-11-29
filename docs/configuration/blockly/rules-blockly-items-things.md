@@ -1,11 +1,13 @@
 ---
 title: Rules Blockly - Items & Things
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-items-things.md
-meta:
-  - property: og:title
-    content: "Rules Blockly - Items & Things"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-items-things.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules Blockly - Items & Things"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 <!-- markdownlint-disable MD036 -->
 

@@ -4,14 +4,16 @@ label: Fine Offset Weather Station
 title: Fine Offset Weather Station - Bindings
 type: binding
 description: This binding is for weather stations manufactured by [Fine Offset](http://www.foshk.com/).
-logo: images/addons/fineoffsetweatherstation.png
+logo: "/logos/fineoffsetweatherstation.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.fineoffsetweatherstation/README.md
-meta:
-  - property: og:title
-    content: "Fine Offset Weather Station - Bindings"
-  - property: og:description
-    content: This binding is for weather stations manufactured by Fine Offset.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.fineoffsetweatherstation/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Fine Offset Weather Station - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding is for weather stations manufactured by Fine Offset."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

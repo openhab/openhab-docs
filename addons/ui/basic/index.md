@@ -4,14 +4,16 @@ label: Basic UI
 title: Basic UI - UIs
 type: ui
 description: The Basic UI is a web interface based on Material Design Lite from Google.
-logo: images/addons/basic.png
+logo: "/logos/basic.png"
 install: manual
-source: https://github.com/openhab/openhab-webui/blob/main/bundles/org.openhab.ui.basic/README.md
-meta:
-  - property: og:title
-    content: "Basic UI - UIs"
-  - property: og:description
-    content: The Basic UI is a web interface based on Material Design Lite from Google.
+source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui.basic/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Basic UI - UIs"
+  - - meta
+    - property: og:description
+      content: "The Basic UI is a web interface based on Material Design Lite from Google."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

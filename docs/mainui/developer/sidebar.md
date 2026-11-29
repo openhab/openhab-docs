@@ -1,11 +1,13 @@
 ---
 title: Developer Tools - Developer Sidebar
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/developer/sidebar.md
-meta:
-  - property: og:title
-    content: "Developer Tools - Developer Sidebar"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/sidebar.md
+head:
+  - - meta
+    - property: og:title
+      content: "Developer Tools - Developer Sidebar"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Developer Tools - Developer Sidebar

@@ -5,12 +5,14 @@ title: Teleinfo - Bindings
 type: binding
 description: The Teleinfo binding supports an interface to ENEDIS/ERDF [Teleinfo protocol](https://www.enedis.fr/sites/default/files/Enedis-NOI-CPT_54E.pdf) for (French) Electricity Meter. This binding works with a Teleinfo modem plugged to the I1 and I2 terminals of your electricity meter. Teleinfo modems can be ordered (see the [list of tested hardware](#tested-hardware) below) or build by yourself (see [this example](http://bernard.lefrancois.free.fr)).
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.teleinfo/README.md
-meta:
-  - property: og:title
-    content: "Teleinfo - Bindings"
-  - property: og:description
-    content: The Teleinfo binding supports an interface to ENEDIS/ERDF Teleinfo protocol(https://www.enedis.fr/sites/default/files/Enedis-NOI-CPT_54E.pdf) for (French) Electricity Meter. This binding works with a Teleinfo modem plugged to the I1 and I2 terminals of your electricity meter. Teleinfo modems can be ordered (see the list of tested hardware(#tested-hardware) below) or build by yourself (see this example).
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.teleinfo/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Teleinfo - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Teleinfo binding supports an interface to ENEDIS/ERDF Teleinfo protocol(https://www.enedis.fr/sites/default/files/Enedis-NOI-CPT_54E.pdf) for (French) Electricity Meter. This binding works with a Teleinfo modem plugged to the I1 and I2 terminals of your electricity meter. Teleinfo modems can be ordered (see the list of tested hardware(#tested-hardware) below) or build by yourself (see this example)."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

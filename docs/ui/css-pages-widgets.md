@@ -1,11 +1,13 @@
 ---
 title: Styling Pages & Widgets
-source: https://github.com/openhab/openhab-docs/blob/main/src/ui/css-pages-widgets.md
-meta:
-  - property: og:title
-    content: "Styling Pages & Widgets"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/ui/css-pages-widgets.md
+head:
+  - - meta
+    - property: og:title
+      content: "Styling Pages & Widgets"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Styling Pages & Widgets

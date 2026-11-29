@@ -5,11 +5,13 @@ label: Input
 description: Displays an input field, used to set a variable
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-input.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-input - Input"
-  - property: og:description
-    content: Displays an input field, used to set a variable
+head:
+  - - meta
+    - property: og:title
+      content: "oh-input - Input"
+  - - meta
+    - property: og:description
+      content: "Displays an input field, used to set a variable"
 ---
 
 # oh-input - Input

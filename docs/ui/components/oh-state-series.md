@@ -5,11 +5,13 @@ label: State Series
 description: Reference documentation for the oh-state-series component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-state-series.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-state-series - State Series"
-  - property: og:description
-    content: Reference documentation for the oh-state-series component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-state-series - State Series"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-state-series component"
 ---
 
 # oh-state-series - State Series

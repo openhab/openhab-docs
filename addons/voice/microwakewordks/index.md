@@ -5,12 +5,14 @@ title: microWakeWord Keyword Spotter - Voices
 type: voice
 description: This voice service spots wake words with [microWakeWord](https://github.com/OHF-Voice/micro-wake-word), the wake word detector of ESPHome voice devices.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.microwakewordks/README.md
-meta:
-  - property: og:title
-    content: "microWakeWord Keyword Spotter - Voices"
-  - property: og:description
-    content: This voice service spots wake words with microWakeWord, the wake word detector of ESPHome voice devices.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.microwakewordks/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "microWakeWord Keyword Spotter - Voices"
+  - - meta
+    - property: og:description
+      content: "This voice service spots wake words with microWakeWord, the wake word detector of ESPHome voice devices."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

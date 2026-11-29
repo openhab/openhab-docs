@@ -4,17 +4,19 @@ label: CalDAV
 title: CalDAV - Bindings
 type: binding
 description: The CalDAV binding connects openHAB directly to CalDAV servers.
-logo: images/addons/caldav.svg
+logo: "/logos/caldav.svg"
 install: manual
 children:
 - - doc/calendar-agenda-widget
   - Calendar Agenda Widget
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.caldav/README.md
-meta:
-  - property: og:title
-    content: "CalDAV - Bindings"
-  - property: og:description
-    content: The CalDAV binding connects openHAB directly to CalDAV servers.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.caldav/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "CalDAV - Bindings"
+  - - meta
+    - property: og:description
+      content: "The CalDAV binding connects openHAB directly to CalDAV servers."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

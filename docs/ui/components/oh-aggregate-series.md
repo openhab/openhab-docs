@@ -5,11 +5,13 @@ label: Aggregate Series
 description: Reference documentation for the oh-aggregate-series component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-aggregate-series.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-aggregate-series - Aggregate Series"
-  - property: og:description
-    content: Reference documentation for the oh-aggregate-series component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-aggregate-series - Aggregate Series"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-aggregate-series component"
 ---
 
 # oh-aggregate-series - Aggregate Series

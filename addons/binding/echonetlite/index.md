@@ -4,14 +4,16 @@ label: EchonetLite
 title: EchonetLite - Bindings
 type: binding
 description: This binding supports devices that make use of the [Echonet Lite specification](https://echonet.jp/spec_v113_lite_en/).
-logo: images/addons/echonetlite.png
+logo: "/logos/echonetlite.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.echonetlite/README.md
-meta:
-  - property: og:title
-    content: "EchonetLite - Bindings"
-  - property: og:description
-    content: This binding supports devices that make use of the Echonet Lite specification(https://echonet.jp/spec_v113_lite_en/).
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.echonetlite/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "EchonetLite - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding supports devices that make use of the Echonet Lite specification(https://echonet.jp/spec_v113_lite_en/)."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

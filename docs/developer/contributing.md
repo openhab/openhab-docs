@@ -1,11 +1,13 @@
 ---
 title: Contribution
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/contributing.md
-meta:
-  - property: og:title
-    content: "Contribution"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/contributing.md
+head:
+  - - meta
+    - property: og:title
+      content: "Contribution"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Contributing to the Development of openHAB

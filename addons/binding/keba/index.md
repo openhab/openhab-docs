@@ -4,14 +4,16 @@ label: Keba
 title: Keba - Bindings
 type: binding
 description: This binding connects openHAB to KEBA KeContact EV charging stations.
-logo: images/addons/keba.png
+logo: "/logos/keba.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.keba/README.md
-meta:
-  - property: og:title
-    content: "Keba - Bindings"
-  - property: og:description
-    content: This binding connects openHAB to KEBA KeContact EV charging stations.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.keba/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Keba - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding connects openHAB to KEBA KeContact EV charging stations."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

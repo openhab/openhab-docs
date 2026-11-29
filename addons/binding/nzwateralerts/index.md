@@ -5,12 +5,14 @@ title: NZ Water Alerts - Bindings
 type: binding
 description: Get Water Alert Levels for cities in New Zealand.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nzwateralerts/README.md
-meta:
-  - property: og:title
-    content: "NZ Water Alerts - Bindings"
-  - property: og:description
-    content: Get Water Alert Levels for cities in New Zealand.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nzwateralerts/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "NZ Water Alerts - Bindings"
+  - - meta
+    - property: og:description
+      content: "Get Water Alert Levels for cities in New Zealand."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

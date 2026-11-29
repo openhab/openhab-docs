@@ -1,11 +1,13 @@
 ---
 title: Securing Communication and Access
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/security.md
-meta:
-  - property: og:title
-    content: "Securing Communication and Access"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/security.md
+head:
+  - - meta
+    - property: og:title
+      content: "Securing Communication and Access"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Securing access to openHAB

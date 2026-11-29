@@ -4,14 +4,16 @@ label: Pioneer AVR
 title: Pioneer AVR - Bindings
 type: binding
 description: This binding integrates Pioneer AVRs.
-logo: images/addons/pioneeravr.png
+logo: "/logos/pioneeravr.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.pioneeravr/README.md
-meta:
-  - property: og:title
-    content: "Pioneer AVR - Bindings"
-  - property: og:description
-    content: This binding integrates Pioneer AVRs.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.pioneeravr/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Pioneer AVR - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Pioneer AVRs."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

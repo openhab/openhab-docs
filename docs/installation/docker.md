@@ -1,11 +1,13 @@
 ---
 title: Docker
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/docker.md
-meta:
-  - property: og:title
-    content: "Docker"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/docker.md
+head:
+  - - meta
+    - property: og:title
+      content: "Docker"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # openHAB inside a Docker Container
@@ -50,7 +52,7 @@ Some explanations are valid for Linux systems only, although some Windows exampl
 [Docker Hub](https://hub.docker.com/r/openhab/openhab/) has the basic information necessary to acquire and run the Docker image.
 Please review those instructions before continuing to select the correct image for your machine and download the image.
 
-### Create the openhab user
+### Create the `openhab` user
 
 Just because one is running in an isolated container does not mean running as root is recommended.
 So first create an `openhab` user configured to be a system user with no home and no shell.
@@ -79,13 +81,13 @@ sudo chown -R openhab:openhab /opt/openhab
 
 ### Running the Container as a Service Managed by Docker
 
-Note, always review the README on [Docker Hub](https://hub.docker.com/r/openhab/openhab/) for the most up to date set of recommended arguments and environment variables.
+Note, always review the README on [Docker Hub](https://hub.docker.com/r/openhab/openhab/) for the most up-to-date set of recommended arguments and environment variables.
 Services can be run and maintained on a Linux machine one of two ways, using Docker or using the system's built in service management (e.g. systemd).
 If using Docker to manage the service, run the following command:
 
-:::: tabs
+:::tabs
 
-::: tab Linux
+== Linux
 
 ```bash
 docker run \
@@ -104,9 +106,7 @@ docker run \
         openhab/openhab:<version>-<distribution>
 ```
 
-:::
-
-::: tab Windows
+== Windows
 
 ```bash
 docker run ^
@@ -126,8 +126,6 @@ docker run ^
 ```
 
 :::
-
-::::
 
 Where
 
@@ -151,7 +149,7 @@ To change the runtime parameters stop the container then execute the long comman
 
 ### Running the Container as a Service Controlled by Systemd
 
-Note, always review the README on [Docker Hub](https://hub.docker.com/r/openhab/openhab/) for the most up to date set of recommended arguments and environment variables.
+Note, always review the README on [Docker Hub](https://hub.docker.com/r/openhab/openhab/) for the most up-to-date set of recommended arguments and environment variables.
 If running on a Systemd based Linux distro (Ubuntu 16.04 to be specific).
 The following `openhab.service` file will start a new openHAB container every time it starts the service and destroy that container when the service stops.
 What that means is any data that you want to preserve between restarts of openHAB (e.g. configuration, databases, etc.) must be mounted from your host file system into the container.
@@ -271,24 +269,24 @@ This information can be specified via the `EXTRA_JAVA_OPTS` [Environment Variabl
 EXTRA_JAVA_OPTS="-Dorg.jupnp.network.useInterfaces=eno1 -Dorg.jupnp.network.useAddresses=192.168.0.65"
 ```
 
-:::: tabs
-
-::: tab Linux
-
 ::: tip Note
-To get full advantage of a docker/container setup it is recommended to learn about [docker compose](https://docs.docker.com/compose/).
-The following example is using docker compose syntax.
+To get full advantage of a Docker/container setup it is recommended to learn about [Docker Compose](https://docs.docker.com/compose/).
+The following example is using Dcker Compose syntax.
 :::
+
+:::tabs
+
+== Linux
 
 Identify the network interface on the host machine:
 
 ```bash
 > ip --brief address show
-lo               UNKNOWN        127.0.0.1/8 ::1/128 
-eno1             UP             192.168.0.65/24  
-eno1.4@eno1      UP             192.168.6.97/24  
-docker0          DOWN           172.17.0.1/16  
-br-7406c5aa57f0  UP             172.25.0.1/16  
+lo               UNKNOWN        127.0.0.1/8 ::1/128
+eno1             UP             192.168.0.65/24
+eno1.4@eno1      UP             192.168.6.97/24
+docker0          DOWN           172.17.0.1/16
+br-7406c5aa57f0  UP             172.25.0.1/16
 ```
 
 .env
@@ -304,10 +302,9 @@ OPENHAB_USERDATA=/opt/openhab/userdata
 EXTRA_JAVA_OPTS="-Duser.timezone=Europe/Berlin -Dorg.jupnp.network.useInterfaces=eno1 -Dorg.jupnp.network.useAddresses=192.168.0.65"
 ```
 
-docker-compose.yaml:
+compose.yaml:
 
 ```yaml
-version: '3.9'
 services:
 
   frontail:     # place frontail configuration here ...
@@ -340,20 +337,20 @@ services:
       - /dev/serial/by-id/usb-Prolific_Technology_Inc._USB-Serial_Controller_D-if00-port0:/dev/ttyUSB0
     environment:
       - CRYPTO_POLICY=unlimited
-      - EXTRA_JAVA_OPTS=${EXTRA_JAVA_OPTS} 
+      - EXTRA_JAVA_OPTS=${EXTRA_JAVA_OPTS}
 ```
 
-::::
+:::
 
 ### USB sticks
 
-USB periferals (for example for Z-Wave, or ZigBee network sticks) will not be available by default to the dockerized system.
+USB peripherals (for example for Z-Wave, or ZigBee network sticks) will not be available by default to the dockerized system.
 In Docker openHAB is running in name of `openhab`, a restricted user.
 The stick will work if you run the following command right after Docker image is started.
 
-:::: tabs
+:::tabs
 
-::: tab Linux
+== Linux
 
 ```bash
 docker exec \
@@ -362,9 +359,7 @@ docker exec \
     /bin/chmod o+rw /dev/ttyACM0
 ```
 
-:::
-
-::: tab Windows
+== Windows
 
 ```bash
 docker exec ^
@@ -374,8 +369,6 @@ docker exec ^
 ```
 
 :::
-
-::::
 
 This command changes permissions of the specific device as expected (readable and writable for everyone).
 

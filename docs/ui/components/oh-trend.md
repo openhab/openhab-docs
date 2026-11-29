@@ -5,11 +5,13 @@ label: Trend line
 description: Trend line to display the overall recent evolution of an item
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-trend.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-trend - Trend line"
-  - property: og:description
-    content: Trend line to display the overall recent evolution of an item
+head:
+  - - meta
+    - property: og:title
+      content: "oh-trend - Trend line"
+  - - meta
+    - property: og:description
+      content: "Trend line to display the overall recent evolution of an item"
 ---
 
 # oh-trend - Trend line

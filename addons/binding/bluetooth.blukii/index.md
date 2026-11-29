@@ -4,15 +4,17 @@ label: Blukii
 title: Blukii - Bindings
 type: binding
 description: This extension adds support for [Blukii](https://www.blukii.com/) Sensor Beacons.
-logo: images/addons/bluetooth.blukii.png
+logo: "/logos/bluetooth.blukii.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.blukii/README.md
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.blukii/README.md
 prev: ../bluetooth/
-meta:
-  - property: og:title
-    content: "Blukii - Bindings"
-  - property: og:description
-    content: This extension adds support for Blukii Sensor Beacons.
+head:
+  - - meta
+    - property: og:title
+      content: "Blukii - Bindings"
+  - - meta
+    - property: og:description
+      content: "This extension adds support for Blukii Sensor Beacons."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

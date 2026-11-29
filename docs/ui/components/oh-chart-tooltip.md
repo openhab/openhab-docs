@@ -5,11 +5,13 @@ label: Tooltip
 description: Reference documentation for the oh-chart-tooltip component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-chart-tooltip.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-chart-tooltip - Tooltip"
-  - property: og:description
-    content: Reference documentation for the oh-chart-tooltip component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-chart-tooltip - Tooltip"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-chart-tooltip component"
 ---
 
 # oh-chart-tooltip - Tooltip

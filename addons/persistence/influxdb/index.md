@@ -4,14 +4,16 @@ label: InfluxDB (0.9 and newer) Persistence
 title: InfluxDB (0.9 and newer) Persistence - Persistence Services
 type: persistence
 description: This service allows you to persist and query states using the [InfluxDB](https://www.influxdata.com/products/influxdb-overview/), [InfluxDB 2.0](https://v2.docs.influxdata.com/v2.0/) and [InfluxDB 3.0](https://docs.influxdata.com/influxdb3/core/) time series database. The persisted values can be queried from within openHAB.
-logo: images/addons/influxdb.svg
+logo: "/logos/influxdb.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.influxdb/README.md
-meta:
-  - property: og:title
-    content: "InfluxDB (0.9 and newer) Persistence - Persistence Services"
-  - property: og:description
-    content: This service allows you to persist and query states using the InfluxDB, InfluxDB 2.0 and InfluxDB 3.0 time series database. The persisted values can be queried from within openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.influxdb/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "InfluxDB (0.9 and newer) Persistence - Persistence Services"
+  - - meta
+    - property: og:description
+      content: "This service allows you to persist and query states using the InfluxDB, InfluxDB 2.0 and InfluxDB 3.0 time series database. The persisted values can be queried from within openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

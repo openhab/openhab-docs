@@ -5,11 +5,13 @@ label: Swiper
 description: Swiper control, allows to display multiple swipeable slides
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-swiper.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-swiper - Swiper"
-  - property: og:description
-    content: Swiper control, allows to display multiple swipeable slides
+head:
+  - - meta
+    - property: og:title
+      content: "oh-swiper - Swiper"
+  - - meta
+    - property: og:description
+      content: "Swiper control, allows to display multiple swipeable slides"
 ---
 
 # oh-swiper - Swiper

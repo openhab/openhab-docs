@@ -4,14 +4,16 @@ label: BYD Battery-Box
 title: BYD Battery-Box - Bindings
 type: binding
 description: This binding reads the BYD Battery-Box Premium HVS/HVM home batteries over your local network.
-logo: images/addons/bydbatterybox.svg
+logo: "/logos/bydbatterybox.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bydbatterybox/README.md
-meta:
-  - property: og:title
-    content: "BYD Battery-Box - Bindings"
-  - property: og:description
-    content: This binding reads the BYD Battery-Box Premium HVS/HVM home batteries over your local network.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bydbatterybox/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "BYD Battery-Box - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding reads the BYD Battery-Box Premium HVS/HVM home batteries over your local network."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

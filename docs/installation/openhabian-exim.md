@@ -1,11 +1,13 @@
 ---
 title: openHABian Mail Configuration
-source: https://github.com/openhab/openhabian/blob/main/docs/openhabian-exim.md
-meta:
-  - property: og:title
-    content: "openHABian Mail Configuration"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhabian/edit/main/docs/openhabian-exim.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHABian Mail Configuration"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 ## Mail Transfer Agent configuration

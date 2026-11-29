@@ -4,14 +4,16 @@ label: Kostal Inverter
 title: Kostal Inverter - Bindings
 type: binding
 description: Scrapes the web interface of the inverter for the metrics of the supported channels below.
-logo: images/addons/kostalinverter.png
+logo: "/logos/kostalinverter.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.kostalinverter/README.md
-meta:
-  - property: og:title
-    content: "Kostal Inverter - Bindings"
-  - property: og:description
-    content: Scrapes the web interface of the inverter for the metrics of the supported channels below.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.kostalinverter/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Kostal Inverter - Bindings"
+  - - meta
+    - property: og:description
+      content: "Scrapes the web interface of the inverter for the metrics of the supported channels below."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

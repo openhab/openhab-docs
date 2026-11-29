@@ -4,14 +4,16 @@ label: OCPP
 title: OCPP - Bindings
 type: binding
 description: This binding lets openHAB act as an OCPP 1.6-J central system, so EV chargers (charge points) that speak OCPP connect directly to openHAB — no vendor cloud required.
-logo: images/addons/ocpp.svg
+logo: "/logos/ocpp.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ocpp/README.md
-meta:
-  - property: og:title
-    content: "OCPP - Bindings"
-  - property: og:description
-    content: This binding lets openHAB act as an OCPP 1.6-J central system, so EV chargers (charge points) that speak OCPP connect directly to openHAB — no vendor cloud required.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ocpp/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "OCPP - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding lets openHAB act as an OCPP 1.6-J central system, so EV chargers (charge points) that speak OCPP connect directly to openHAB — no vendor cloud required."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

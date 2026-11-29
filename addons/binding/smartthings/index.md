@@ -4,13 +4,15 @@ label: Samsung SmartThings
 title: Samsung SmartThings - Bindings
 type: binding
 description: The Samsung SmartThings binding controls and monitors compatible Samsung appliances over the local network using authenticated CoAP over DTLS. It does not require a SmartThings Hub or cloud access.
-logo: images/addons/smartthings.png
+logo: "/logos/smartthings.png"
 install: manual
-meta:
-  - property: og:title
-    content: "Samsung SmartThings - Bindings"
-  - property: og:description
-    content: The Samsung SmartThings binding controls and monitors compatible Samsung appliances over the local network using authenticated CoAP over DTLS. It does not require a SmartThings Hub or cloud access.
+head:
+  - - meta
+    - property: og:title
+      content: "Samsung SmartThings - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Samsung SmartThings binding controls and monitors compatible Samsung appliances over the local network using authenticated CoAP over DTLS. It does not require a SmartThings Hub or cloud access."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

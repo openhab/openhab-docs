@@ -5,11 +5,13 @@ label: Toggle List Item
 description: Display a toggle switch in a list
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-toggle-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-toggle-item - Toggle List Item"
-  - property: og:description
-    content: Display a toggle switch in a list
+head:
+  - - meta
+    - property: og:title
+      content: "oh-toggle-item - Toggle List Item"
+  - - meta
+    - property: og:description
+      content: "Display a toggle switch in a list"
 ---
 
 # oh-toggle-item - Toggle List Item

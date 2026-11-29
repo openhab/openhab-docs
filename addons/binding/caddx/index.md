@@ -4,14 +4,16 @@ label: Caddx
 title: Caddx - Bindings
 type: binding
 description: The Caddx binding is used for communicating with the Caddx alarm panels. Also known as Interlogix.
-logo: images/addons/caddx.png
+logo: "/logos/caddx.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.caddx/README.md
-meta:
-  - property: og:title
-    content: "Caddx - Bindings"
-  - property: og:description
-    content: The Caddx binding is used for communicating with the Caddx alarm panels. Also known as Interlogix.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.caddx/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Caddx - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Caddx binding is used for communicating with the Caddx alarm panels. Also known as Interlogix."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

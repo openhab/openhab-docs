@@ -5,11 +5,13 @@ label: Colorpicker Cell
 description: A cell expanding to a color picker
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-colorpicker-cell.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-colorpicker-cell - Colorpicker Cell"
-  - property: og:description
-    content: A cell expanding to a color picker
+head:
+  - - meta
+    - property: og:title
+      content: "oh-colorpicker-cell - Colorpicker Cell"
+  - - meta
+    - property: og:description
+      content: "A cell expanding to a color picker"
 ---
 
 # oh-colorpicker-cell - Colorpicker Cell

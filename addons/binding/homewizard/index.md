@@ -4,14 +4,16 @@ label: HomeWizard
 title: HomeWizard - Bindings
 type: binding
 description: The HomeWizard binding provides access to several HomeWizard devices by using the local API of those devices.
-logo: images/addons/homewizard.png
+logo: "/logos/homewizard.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homewizard/README.md
-meta:
-  - property: og:title
-    content: "HomeWizard - Bindings"
-  - property: og:description
-    content: The HomeWizard binding provides access to several HomeWizard devices by using the local API of those devices.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homewizard/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "HomeWizard - Bindings"
+  - - meta
+    - property: og:description
+      content: "The HomeWizard binding provides access to several HomeWizard devices by using the local API of those devices."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

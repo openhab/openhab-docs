@@ -1,12 +1,14 @@
 ---
 title: Governance
 license: Parts of this page have been derived from the EPLv2 licensed https://www.eclipse.org/projects/handbook
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/governance.md
-meta:
-  - property: og:title
-    content: "Governance"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/governance.md
+head:
+  - - meta
+    - property: og:title
+      content: "Governance"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Governance of the openHAB Project

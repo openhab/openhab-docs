@@ -4,15 +4,17 @@ label: Bluetooth Grundfos Alpha Adapter
 title: Bluetooth Grundfos Alpha Adapter - Bindings
 type: binding
 description: This binding supports reading data from Grundfos Alpha pumps with a [Grundfos Alpha Reader](https://product-selection.grundfos.com/products/alpha-reader) or [Alpha3 pump](https://product-selection.grundfos.com/products/alpha/alpha3) with built-in Bluetooth.
-logo: images/addons/bluetooth.grundfosalpha.svg
+logo: "/logos/bluetooth.grundfosalpha.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bluetooth.grundfosalpha/README.md
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bluetooth.grundfosalpha/README.md
 prev: ../bluetooth/
-meta:
-  - property: og:title
-    content: "Bluetooth Grundfos Alpha Adapter - Bindings"
-  - property: og:description
-    content: This binding supports reading data from Grundfos Alpha pumps with a Grundfos Alpha Reader or Alpha3 pump with built-in Bluetooth.
+head:
+  - - meta
+    - property: og:title
+      content: "Bluetooth Grundfos Alpha Adapter - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding supports reading data from Grundfos Alpha pumps with a Grundfos Alpha Reader or Alpha3 pump with built-in Bluetooth."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

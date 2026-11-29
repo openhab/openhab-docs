@@ -4,14 +4,16 @@ label: LinkPlay
 title: LinkPlay - Bindings
 type: binding
 description: This binding integrates audio devices based on the LinkPlay platform.
-logo: images/addons/linkplay.png
+logo: "/logos/linkplay.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.linkplay/README.md
-meta:
-  - property: og:title
-    content: "LinkPlay - Bindings"
-  - property: og:description
-    content: This binding integrates audio devices based on the LinkPlay platform.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.linkplay/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "LinkPlay - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates audio devices based on the LinkPlay platform."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -1,11 +1,13 @@
 ---
 title: Add-on Store
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/addons.md
-meta:
-  - property: og:title
-    content: "Add-on Store"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/addons.md
+head:
+  - - meta
+    - property: og:title
+      content: "Add-on Store"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Add-on Store

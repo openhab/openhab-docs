@@ -5,11 +5,13 @@ label: Media player
 description: Media player controls, with previous track/pause/play/next buttons
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-player.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-player - Media player"
-  - property: og:description
-    content: Media player controls, with previous track/pause/play/next buttons
+head:
+  - - meta
+    - property: og:title
+      content: "oh-player - Media player"
+  - - meta
+    - property: og:description
+      content: "Media player controls, with previous track/pause/play/next buttons"
 ---
 
 # oh-player - Media player

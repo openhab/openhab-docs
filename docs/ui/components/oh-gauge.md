@@ -5,11 +5,13 @@ label: Gauge
 description: Circular or semi-circular read-only gauge
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-gauge.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-gauge - Gauge"
-  - property: og:description
-    content: Circular or semi-circular read-only gauge
+head:
+  - - meta
+    - property: og:title
+      content: "oh-gauge - Gauge"
+  - - meta
+    - property: og:description
+      content: "Circular or semi-circular read-only gauge"
 ---
 
 # oh-gauge - Gauge

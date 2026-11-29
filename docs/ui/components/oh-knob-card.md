@@ -5,11 +5,13 @@ label: Knob Card
 description: Display a knob in a card to visualize and control a quantifiable item
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-knob-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-knob-card - Knob Card"
-  - property: og:description
-    content: Display a knob in a card to visualize and control a quantifiable item
+head:
+  - - meta
+    - property: og:title
+      content: "oh-knob-card - Knob Card"
+  - - meta
+    - property: og:description
+      content: "Display a knob in a card to visualize and control a quantifiable item"
 ---
 
 # oh-knob-card - Knob & Rounded Slider Card

@@ -4,14 +4,16 @@ label: ENTSO-E
 title: ENTSO-E - Bindings
 type: binding
 description: This binding fetches day-ahead energy spot prices from ENTSO-E, the European Network of Transmission System Operators for Electricity.
-logo: images/addons/entsoe.svg
+logo: "/logos/entsoe.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.entsoe/README.md
-meta:
-  - property: og:title
-    content: "ENTSO-E - Bindings"
-  - property: og:description
-    content: This binding fetches day-ahead energy spot prices from ENTSO-E, the European Network of Transmission System Operators for Electricity.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.entsoe/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "ENTSO-E - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding fetches day-ahead energy spot prices from ENTSO-E, the European Network of Transmission System Operators for Electricity."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

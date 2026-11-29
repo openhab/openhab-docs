@@ -1,11 +1,13 @@
 ---
 title: Developer Tools - Log Viewer
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/developer/log-viewer.md
-meta:
-  - property: og:title
-    content: "Developer Tools - Log Viewer"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/log-viewer.md
+head:
+  - - meta
+    - property: og:title
+      content: "Developer Tools - Log Viewer"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Developer Tools - Log Viewer

@@ -1,11 +1,13 @@
 ---
 title: Sitemaps
-source: https://github.com/openhab/openhab-docs/blob/main/src/ui/sitemaps.md
-meta:
-  - property: og:title
-    content: "Sitemaps"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/ui/sitemaps.md
+head:
+  - - meta
+    - property: og:title
+      content: "Sitemaps"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Sitemaps

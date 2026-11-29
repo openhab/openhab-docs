@@ -1,12 +1,14 @@
 ---
 title: Sailfish OS App
 description: native Sailfish OS client for openHAB - the vendor and technology agnostic open source automation software
-source: https://github.com/openhab/openhab-sailfishos/blob/main/docs/USAGE.md
-meta:
-  - property: og:title
-    content: "Sailfish OS App"
-  - property: og:description
-    content: native Sailfish OS client for openHAB - the vendor and technology agnostic open source automation software
+source: https://github.com/openhab/openhab-sailfishos/edit/main/docs/USAGE.md
+head:
+  - - meta
+    - property: og:title
+      content: "Sailfish OS App"
+  - - meta
+    - property: og:description
+      content: "native Sailfish OS client for openHAB - the vendor and technology agnostic open source automation software"
 ---
 
 # Sailfish OS App

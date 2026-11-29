@@ -1,11 +1,13 @@
 ---
 title: Transformations
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/transformations.md
-meta:
-  - property: og:title
-    content: "Transformations"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/transformations.md
+head:
+  - - meta
+    - property: og:title
+      content: "Transformations"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Transformations
@@ -90,9 +92,9 @@ It can be `null`, a _string_, or a value of a type that properly implements `.to
 The examples show a simple transformation with the same functionality for some languages.
 It takes the length of the input string and e.g. returns `String has 5 characters`.
 
-:::: tabs
+:::tabs
 
-::: tab DSL
+== DSL
 
 The script file name is `stringlength.dsl` and the transformation is `DSL(stringlength.dsl)`.
 
@@ -102,9 +104,7 @@ var returnValue = "String has " + input.length + " characters"
 returnValue
 ```
 
-:::
-
-::: tab JS
+== JS
 
 For the modern [JavaScript Scripting](/addons/automation/jsscripting/), the script file name is `stringlength.js` and the transformation is `JS(stringlength.js)`.
 For the legacy [JavaScript Scripting Nashorn](/addons/automation/jsscriptingnashorn/), the script file name is `stringlength.nashornjs` and the transformation is `NASHORNJS(stringlength.nashornjs)`.
@@ -118,9 +118,7 @@ Note the overall syntax is the same.
 })(input)
 ```
 
-:::
-
-::: tab Python
+== Python
 
 The script file name is `stringlength.py` and the transformation is `PY(stringlength.py)`.
 
@@ -128,9 +126,7 @@ The script file name is `stringlength.py` and the transformation is `PY(stringle
 "String has " + str(len(input)) + " characters"
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 The script file name is `stringlength.rb` and the transformation is `RB(stringlength.rb)`.
 
@@ -138,9 +134,7 @@ The script file name is `stringlength.rb` and the transformation is `RB(stringle
 "String has #{input.length} characters"
 ```
 
-:::
-
-::: tab Groovy
+== Groovy
 
 The script file name is `stringlength.groovy` and the transformation is `GROOVY(stringlength.groovy)`.
 
@@ -150,8 +144,6 @@ The script file name is `stringlength.groovy` and the transformation is `GROOVY(
 
 :::
 
-::::
-
 ### Inline Script Transformation
 
 A simple transformation rule can also be given as an inline script.
@@ -160,17 +152,15 @@ Quotes within the script may need to be escaped with a `\` when used within anot
 
 Examples for Item and Sitemap Labels:
 
-:::: tabs
+:::tabs
 
-::: tab DSL
+== DSL
 
 ```java
 DSL(|"String has " + input.length + " characters")
 ```
 
-:::
-
-::: tab JS
+== JS
 
 For the modern JS Scripting, the transformation is `JS(|...)`.
 For the legacy JS Scripting, the transformation is `NASHORNJS(|...)`.
@@ -179,33 +169,25 @@ For the legacy JS Scripting, the transformation is `NASHORNJS(|...)`.
 JS(|"String has " + input.length + " characters")
 ```
 
-:::
-
-::: tab Python
+== Python
 
 ```python
 PY(|"String has " + str(len(input)) + "characters")
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 ```ruby
 RB(|"String has #{input.length} characters")
 ```
 
-:::
-
-::: tab Groovy
+== Groovy
 
 ```groovy
 GROOVY(|"String has ${input.length()} characters")
 ```
 
 :::
-
-::::
 
 Examples for inline transformations in profiles can be found below.
 

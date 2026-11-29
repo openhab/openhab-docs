@@ -4,14 +4,16 @@ label: Homie Convention
 title: Homie Convention - Bindings
 type: binding
 description: Devices that follow the [Homie convention](https://homieiot.github.io/) 3.x and 4.x are auto-discovered and represented by this binding and the Homie Thing.
-logo: images/addons/homie.svg
+logo: "/logos/homie.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.homie/README.md
-meta:
-  - property: og:title
-    content: "Homie Convention - Bindings"
-  - property: og:description
-    content: Devices that follow the Homie convention 3.x and 4.x are auto-discovered and represented by this binding and the Homie Thing.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.homie/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Homie Convention - Bindings"
+  - - meta
+    - property: og:description
+      content: "Devices that follow the Homie convention 3.x and 4.x are auto-discovered and represented by this binding and the Homie Thing."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

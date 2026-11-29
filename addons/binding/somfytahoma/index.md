@@ -4,14 +4,16 @@ label: Somfy Tahoma
 title: Somfy Tahoma - Bindings
 type: binding
 description: This binding integrates the
-logo: images/addons/somfytahoma.png
+logo: "/logos/somfytahoma.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.somfytahoma/README.md
-meta:
-  - property: og:title
-    content: "Somfy Tahoma - Bindings"
-  - property: og:description
-    content: This binding integrates the
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.somfytahoma/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Somfy Tahoma - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -4,14 +4,16 @@ label: Hyperion
 title: Hyperion - Bindings
 type: binding
 description: This binding integrates openHAB with the Hyperion ambient lighting software.
-logo: images/addons/hyperion.png
+logo: "/logos/hyperion.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hyperion/README.md
-meta:
-  - property: og:title
-    content: "Hyperion - Bindings"
-  - property: og:description
-    content: This binding integrates openHAB with the Hyperion ambient lighting software.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hyperion/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Hyperion - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates openHAB with the Hyperion ambient lighting software."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -5,11 +5,13 @@ label: Color Picker List Item
 description: Display a color picker in a list
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-colorpicker-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-colorpicker-item - Color Picker List Item"
-  - property: og:description
-    content: Display a color picker in a list
+head:
+  - - meta
+    - property: og:title
+      content: "oh-colorpicker-item - Color Picker List Item"
+  - - meta
+    - property: og:description
+      content: "Display a color picker in a list"
 ---
 
 # oh-colorpicker-item - Color Picker List Item

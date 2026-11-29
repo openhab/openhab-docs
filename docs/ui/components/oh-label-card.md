@@ -5,11 +5,13 @@ label: Label Card
 description: Display the state of an item in a card
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-label-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-label-card - Label Card"
-  - property: og:description
-    content: Display the state of an item in a card
+head:
+  - - meta
+    - property: og:title
+      content: "oh-label-card - Label Card"
+  - - meta
+    - property: og:description
+      content: "Display the state of an item in a card"
 ---
 
 # oh-label-card - Label Card

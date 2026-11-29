@@ -4,14 +4,16 @@ label: Feed
 title: Feed - Bindings
 type: binding
 description: This binding allows you to integrate feeds in the openHAB environment.
-logo: images/addons/feed.png
+logo: "/logos/feed.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.feed/README.md
-meta:
-  - property: og:title
-    content: "Feed - Bindings"
-  - property: og:description
-    content: This binding allows you to integrate feeds in the openHAB environment.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.feed/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Feed - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows you to integrate feeds in the openHAB environment."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

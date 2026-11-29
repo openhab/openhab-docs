@@ -5,11 +5,13 @@ label: Rollershutter
 description: Rollershutter control, with up/down/stop buttons
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-rollershutter.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-rollershutter - Rollershutter"
-  - property: og:description
-    content: Rollershutter control, with up/down/stop buttons
+head:
+  - - meta
+    - property: og:title
+      content: "oh-rollershutter - Rollershutter"
+  - - meta
+    - property: og:description
+      content: "Rollershutter control, with up/down/stop buttons"
 ---
 
 # oh-rollershutter - Rollershutter

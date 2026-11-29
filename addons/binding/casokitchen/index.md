@@ -4,14 +4,16 @@ label: CasoKitchen
 title: CasoKitchen - Bindings
 type: binding
 description: Provides access towards CASO Smart Kitchen devices which are connected within the [CASO Control App](https://www.casocontrol.de/).
-logo: images/addons/casokitchen.svg
+logo: "/logos/casokitchen.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.casokitchen/README.md
-meta:
-  - property: og:title
-    content: "CasoKitchen - Bindings"
-  - property: og:description
-    content: Provides access towards CASO Smart Kitchen devices which are connected within the CASO Control App.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.casokitchen/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "CasoKitchen - Bindings"
+  - - meta
+    - property: og:description
+      content: "Provides access towards CASO Smart Kitchen devices which are connected within the CASO Control App."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

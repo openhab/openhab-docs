@@ -4,14 +4,16 @@ label: myStrom
 title: myStrom - Bindings
 type: binding
 description: This extension adds support for the myStrom devices.
-logo: images/addons/mystrom.png
+logo: "/logos/mystrom.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mystrom/README.md
-meta:
-  - property: og:title
-    content: "myStrom - Bindings"
-  - property: og:description
-    content: This extension adds support for the myStrom devices.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mystrom/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "myStrom - Bindings"
+  - - meta
+    - property: og:description
+      content: "This extension adds support for the myStrom devices."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

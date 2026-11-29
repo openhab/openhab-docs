@@ -1,11 +1,13 @@
 ---
 title: Settings - Rules
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/settings/rules.md
-meta:
-  - property: og:title
-    content: "Settings - Rules"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/settings/rules.md
+head:
+  - - meta
+    - property: og:title
+      content: "Settings - Rules"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Settings - Rules

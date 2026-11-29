@@ -5,12 +5,14 @@ title: Transit - Bindings
 type: binding
 description: This binding integrates public transit information and real-time departure details from the Transit API (v4) into openHAB.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.transit/README.md
-meta:
-  - property: og:title
-    content: "Transit - Bindings"
-  - property: og:description
-    content: This binding integrates public transit information and real-time departure details from the Transit API (v4) into openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.transit/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Transit - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates public transit information and real-time departure details from the Transit API (v4) into openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

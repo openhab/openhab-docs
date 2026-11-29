@@ -5,11 +5,13 @@ label: Digital Clock
 description: Display a digital clock
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-clock.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-clock - Digital Clock"
-  - property: og:description
-    content: Display a digital clock
+head:
+  - - meta
+    - property: og:title
+      content: "oh-clock - Digital Clock"
+  - - meta
+    - property: og:description
+      content: "Display a digital clock"
 ---
 
 # oh-clock - Digital Clock

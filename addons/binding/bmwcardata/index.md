@@ -4,14 +4,16 @@ label: BMW CarData
 title: BMW CarData - Bindings
 type: binding
 description: This binding integrates BMW and MINI vehicles via BMW CarData, the official service of the BMW Group that provides the telematic data of a vehicle to its owner.
-logo: images/addons/bmwcardata.svg
+logo: "/logos/bmwcardata.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bmwcardata/README.md
-meta:
-  - property: og:title
-    content: "BMW CarData - Bindings"
-  - property: og:description
-    content: This binding integrates BMW and MINI vehicles via BMW CarData, the official service of the BMW Group that provides the telematic data of a vehicle to its owner.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bmwcardata/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "BMW CarData - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates BMW and MINI vehicles via BMW CarData, the official service of the BMW Group that provides the telematic data of a vehicle to its owner."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

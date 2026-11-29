@@ -1,11 +1,13 @@
 ---
 title: Runtime Commands
-source: https://github.com/openhab/openhab-docs/blob/main/src/administration/runtime.md
-meta:
-  - property: og:title
-    content: "Runtime Commands"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/administration/runtime.md
+head:
+  - - meta
+    - property: og:title
+      content: "Runtime Commands"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Runtime Commands

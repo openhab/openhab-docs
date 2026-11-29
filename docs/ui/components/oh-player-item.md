@@ -5,11 +5,13 @@ label: Player List Item
 description: Display player controls in a list
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-player-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-player-item - Player List Item"
-  - property: og:description
-    content: Display player controls in a list
+head:
+  - - meta
+    - property: og:title
+      content: "oh-player-item - Player List Item"
+  - - meta
+    - property: og:description
+      content: "Display player controls in a list"
 ---
 
 # oh-player-item - Player List Item

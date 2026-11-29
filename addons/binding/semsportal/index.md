@@ -4,14 +4,16 @@ label: SEMSPortal
 title: SEMSPortal - Bindings
 type: binding
 description: This binding can help you include statistics of your SEMS / GoodWe solar panel installation into openHAB.
-logo: images/addons/semsportal.png
+logo: "/logos/semsportal.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.semsportal/README.md
-meta:
-  - property: og:title
-    content: "SEMSPortal - Bindings"
-  - property: og:description
-    content: This binding can help you include statistics of your SEMS / GoodWe solar panel installation into openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.semsportal/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "SEMSPortal - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding can help you include statistics of your SEMS / GoodWe solar panel installation into openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

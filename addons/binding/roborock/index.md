@@ -4,14 +4,16 @@ label: Roborock
 title: Roborock - Bindings
 type: binding
 description: This binding is used to control Roborock robot vacuum cleaner products implementing the Roborock protocol.
-logo: images/addons/roborock.svg
+logo: "/logos/roborock.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.roborock/README.md
-meta:
-  - property: og:title
-    content: "Roborock - Bindings"
-  - property: og:description
-    content: This binding is used to control Roborock robot vacuum cleaner products implementing the Roborock protocol.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.roborock/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Roborock - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding is used to control Roborock robot vacuum cleaner products implementing the Roborock protocol."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

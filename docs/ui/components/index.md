@@ -2,11 +2,13 @@
 title: Component Reference
 description: Index of all components defined in openHAB's main UI
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/src/index.md
-meta:
-  - property: og:title
-    content: "Component Reference"
-  - property: og:description
-    content: Index of all components defined in openHAB's main UI
+head:
+  - - meta
+    - property: og:title
+      content: "Component Reference"
+  - - meta
+    - property: og:description
+      content: "Index of all components defined in openHAB's main UI"
 ---
 
 # Component Reference

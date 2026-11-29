@@ -1,11 +1,13 @@
 ---
 title: Map Pages
-source: https://github.com/openhab/openhab-docs/blob/main/src/ui/map-pages.md
-meta:
-  - property: og:title
-    content: "Map Pages"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/ui/map-pages.md
+head:
+  - - meta
+    - property: og:title
+      content: "Map Pages"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Map Pages

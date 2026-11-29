@@ -5,11 +5,13 @@ label: Slider Card
 description: Display a slider in a card to control an item
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-slider-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-slider-card - Slider Card"
-  - property: og:description
-    content: Display a slider in a card to control an item
+head:
+  - - meta
+    - property: og:title
+      content: "oh-slider-card - Slider Card"
+  - - meta
+    - property: og:description
+      content: "Display a slider in a card to control an item"
 ---
 
 # oh-slider-card - Slider Card

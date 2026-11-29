@@ -5,12 +5,14 @@ title: Broadlink Thermostat - Bindings
 type: binding
 description: The binding integrates devices based on broadlink controllers.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.broadlinkthermostat/README.md
-meta:
-  - property: og:title
-    content: "Broadlink Thermostat - Bindings"
-  - property: og:description
-    content: The binding integrates devices based on broadlink controllers.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.broadlinkthermostat/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Broadlink Thermostat - Bindings"
+  - - meta
+    - property: og:description
+      content: "The binding integrates devices based on broadlink controllers."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

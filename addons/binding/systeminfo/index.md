@@ -5,12 +5,14 @@ title: Systeminfo - Bindings
 type: binding
 description: 'The Systeminfo binding provides operating system and hardware information, including:'
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.systeminfo/README.md
-meta:
-  - property: og:title
-    content: "Systeminfo - Bindings"
-  - property: og:description
-    content: 'The Systeminfo binding provides operating system and hardware information, including:'
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.systeminfo/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Systeminfo - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Systeminfo binding provides operating system and hardware information, including:"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

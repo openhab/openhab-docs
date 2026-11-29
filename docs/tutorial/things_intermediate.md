@@ -1,11 +1,13 @@
 ---
 title:  Adding Things - Intermediate
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/things_intermediate.md
-meta:
-  - property: og:title
-    content: " Adding Things - Intermediate"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/things_intermediate.md
+head:
+  - - meta
+    - property: og:title
+      content: "Adding Things - Intermediate"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 Previous: [Adding Things - Simple](/docs/tutorial/things_simple.html)

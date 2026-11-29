@@ -4,14 +4,16 @@ label: Telegram
 title: Telegram - Bindings
 type: binding
 description: The Telegram binding allows sending and receiving messages to and from Telegram clients (<https://telegram.org>), by using the Telegram Bot API.
-logo: images/addons/telegram.png
+logo: "/logos/telegram.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.telegram/README.md
-meta:
-  - property: og:title
-    content: "Telegram - Bindings"
-  - property: og:description
-    content: The Telegram binding allows sending and receiving messages to and from Telegram clients (<https://telegram.org>), by using the Telegram Bot API.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.telegram/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Telegram - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Telegram binding allows sending and receiving messages to and from Telegram clients (<https://telegram.org>), by using the Telegram Bot API."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

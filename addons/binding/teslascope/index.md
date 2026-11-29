@@ -4,14 +4,16 @@ label: Teslascope
 title: Teslascope - Bindings
 type: binding
 description: This binding integrates [Tesla Electric Vehicles](https://www.tesla.com).
-logo: images/addons/teslascope.svg
+logo: "/logos/teslascope.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.teslascope/README.md
-meta:
-  - property: og:title
-    content: "Teslascope - Bindings"
-  - property: og:description
-    content: This binding integrates Tesla Electric Vehicles.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.teslascope/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Teslascope - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Tesla Electric Vehicles."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

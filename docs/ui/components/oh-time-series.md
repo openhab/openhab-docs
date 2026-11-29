@@ -5,11 +5,13 @@ label: Time Series
 description: Reference documentation for the oh-time-series component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-time-series.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-time-series - Time Series"
-  - property: og:description
-    content: Reference documentation for the oh-time-series component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-time-series - Time Series"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-time-series component"
 ---
 
 # oh-time-series - Time Series

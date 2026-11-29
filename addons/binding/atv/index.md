@@ -5,12 +5,14 @@ title: Apple TV - Bindings
 type: binding
 description: This binding integrates Apple TV devices and AirPlay speakers (including HomePod) into openHAB.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.atv/README.md
-meta:
-  - property: og:title
-    content: "Apple TV - Bindings"
-  - property: og:description
-    content: This binding integrates Apple TV devices and AirPlay speakers (including HomePod) into openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.atv/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Apple TV - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Apple TV devices and AirPlay speakers (including HomePod) into openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

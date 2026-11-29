@@ -4,14 +4,16 @@ label: Jinja
 title: Jinja - Transformation Services
 type: transform
 description: Transforms a value using a Jinja template.
-logo: images/addons/jinja.svg
+logo: "/logos/jinja.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.jinja/README.md
-meta:
-  - property: og:title
-    content: "Jinja - Transformation Services"
-  - property: og:description
-    content: Transforms a value using a Jinja template.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.jinja/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Jinja - Transformation Services"
+  - - meta
+    - property: og:description
+      content: "Transforms a value using a Jinja template."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

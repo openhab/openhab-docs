@@ -1,11 +1,13 @@
 ---
 title: openHAB on OpenBSD
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/openbsd.md
-meta:
-  - property: og:title
-    content: "openHAB on OpenBSD"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/openbsd.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHAB on OpenBSD"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # openHAB on OpenBSD

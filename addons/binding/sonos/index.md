@@ -4,14 +4,16 @@ label: Sonos
 title: Sonos - Bindings
 type: binding
 description: This binding integrates the [Sonos Multi-Room Audio system](https://www.sonos.com).
-logo: images/addons/sonos.svg
+logo: "/logos/sonos.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.sonos/README.md
-meta:
-  - property: og:title
-    content: "Sonos - Bindings"
-  - property: og:description
-    content: This binding integrates the Sonos Multi-Room Audio system.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.sonos/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Sonos - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates the Sonos Multi-Room Audio system."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

@@ -5,11 +5,13 @@ label: Knob
 description: Knob control, allow to change a number value on a circular track
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-knob.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-knob - Knob"
-  - property: og:description
-    content: Knob control, allow to change a number value on a circular track
+head:
+  - - meta
+    - property: og:title
+      content: "oh-knob - Knob"
+  - - meta
+    - property: og:description
+      content: "Knob control, allow to change a number value on a circular track"
 ---
 
 # oh-knob - Knob & Rounded Slider

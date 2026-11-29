@@ -1,11 +1,13 @@
 ---
 title: openHAB on Linux
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/linux.md
-meta:
-  - property: og:title
-    content: "openHAB on Linux"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/linux.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHAB on Linux"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # openHAB on Linux

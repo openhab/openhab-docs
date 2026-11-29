@@ -5,11 +5,13 @@ label: Image
 description: Displays an image from a URL or an item
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-image.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-image - Image"
-  - property: og:description
-    content: Displays an image from a URL or an item
+head:
+  - - meta
+    - property: og:title
+      content: "oh-image - Image"
+  - - meta
+    - property: og:description
+      content: "Displays an image from a URL or an item"
 ---
 
 # oh-image - Image

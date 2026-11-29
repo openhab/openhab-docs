@@ -1,11 +1,13 @@
 ---
 title: Developer Tools - Overview
-source: https://github.com/openhab/openhab-docs/blob/main/src/mainui/developer/index.md
-meta:
-  - property: og:title
-    content: "Developer Tools - Overview"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/mainui/developer/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Developer Tools - Overview"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Developer Tools - Overview

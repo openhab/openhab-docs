@@ -5,11 +5,13 @@ label: Slider List Item
 description: Display a slider control in a list
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-slider-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-slider-item - Slider List Item"
-  - property: og:description
-    content: Display a slider control in a list
+head:
+  - - meta
+    - property: og:title
+      content: "oh-slider-item - Slider List Item"
+  - - meta
+    - property: og:description
+      content: "Display a slider control in a list"
 ---
 
 # oh-slider-item - Slider List Item

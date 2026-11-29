@@ -4,14 +4,16 @@ label: Java Persistence API (JPA) Persistence
 title: Java Persistence API (JPA) Persistence - Persistence Services
 type: persistence
 description: This service allows you to persist state updates using an SQL or NoSQL database through the [Java Persistence API](https://en.wikipedia.org/wiki/Java_Persistence_API).
-logo: images/addons/jpa.svg
+logo: "/logos/jpa.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.jpa/README.md
-meta:
-  - property: og:title
-    content: "Java Persistence API (JPA) Persistence - Persistence Services"
-  - property: og:description
-    content: This service allows you to persist state updates using an SQL or NoSQL database through the Java Persistence API(https://en.wikipedia.org/wiki/Java_Persistence_API).
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.jpa/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Java Persistence API (JPA) Persistence - Persistence Services"
+  - - meta
+    - property: og:description
+      content: "This service allows you to persist state updates using an SQL or NoSQL database through the Java Persistence API(https://en.wikipedia.org/wiki/Java_Persistence_API)."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

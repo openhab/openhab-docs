@@ -1,11 +1,13 @@
 ---
 title: Audio & Voice
-source: https://github.com/openhab/openhab-docs/blob/main/src/developer/audio/index.md
-meta:
-  - property: og:title
-    content: "Audio & Voice"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/developer/audio/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Audio & Voice"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Audio & Voice

@@ -1,11 +1,13 @@
 ---
 title: Introduction
-source: https://github.com/openhab/openhab-docs/blob/main/src/index.md
-meta:
-  - property: og:title
-    content: "Introduction"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Introduction"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 <style>

@@ -1,11 +1,13 @@
 ---
 title: openHAB on macOS
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/macos.md
-meta:
-  - property: og:title
-    content: "openHAB on macOS"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/macos.md
+head:
+  - - meta
+    - property: og:title
+      content: "openHAB on macOS"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # openHAB on macOS

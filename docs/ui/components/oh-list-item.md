@@ -5,11 +5,13 @@ label: List Item
 description: A list item
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-list-item.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-list-item - List Item"
-  - property: og:description
-    content: A list item
+head:
+  - - meta
+    - property: og:title
+      content: "oh-list-item - List Item"
+  - - meta
+    - property: og:description
+      content: "A list item"
 ---
 
 # oh-list-item - List Item

@@ -4,14 +4,16 @@ label: VELUX ACTIVE
 title: VELUX ACTIVE - Bindings
 type: binding
 description: This binding supports VELUX ACTIVE with NETATMO accounts, gateways, indoor climate sensors, departure switches and connected windows/covers.
-logo: images/addons/veluxactive.svg
+logo: "/logos/veluxactive.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.veluxactive/README.md
-meta:
-  - property: og:title
-    content: "VELUX ACTIVE - Bindings"
-  - property: og:description
-    content: This binding supports VELUX ACTIVE with NETATMO accounts, gateways, indoor climate sensors, departure switches and connected windows/covers.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.veluxactive/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "VELUX ACTIVE - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding supports VELUX ACTIVE with NETATMO accounts, gateways, indoor climate sensors, departure switches and connected windows/covers."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

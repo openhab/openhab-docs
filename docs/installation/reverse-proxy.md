@@ -1,11 +1,13 @@
 ---
 title: Running openHAB Behind a Reverse Proxy
-source: https://github.com/openhab/openhab-docs/blob/main/src/installation/reverse-proxy.md
-meta:
-  - property: og:title
-    content: "Running openHAB Behind a Reverse Proxy"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/installation/reverse-proxy.md
+head:
+  - - meta
+    - property: og:title
+      content: "Running openHAB Behind a Reverse Proxy"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Running openHAB Behind a Reverse Proxy using NGINX

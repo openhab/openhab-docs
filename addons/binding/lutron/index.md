@@ -4,17 +4,19 @@ label: Lutron
 title: Lutron - Bindings
 type: binding
 description: This binding integrates with [Lutron](https://www.lutron.com) lighting control and home automation systems.
-logo: images/addons/lutron.png
+logo: "/logos/lutron.png"
 install: manual
 children:
 - - doc/leapnotes
   - Configuring LEAP Authentication
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lutron/README.md
-meta:
-  - property: og:title
-    content: "Lutron - Bindings"
-  - property: og:description
-    content: This binding integrates with Lutron lighting control and home automation systems.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lutron/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Lutron - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates with Lutron lighting control and home automation systems."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

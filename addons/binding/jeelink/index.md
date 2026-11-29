@@ -4,14 +4,16 @@ label: JeeLink
 title: JeeLink - Bindings
 type: binding
 description: This binding integrates JeeLink USB RF receivers and LaCrosseGateways.
-logo: images/addons/jeelink.png
+logo: "/logos/jeelink.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.jeelink/README.md
-meta:
-  - property: og:title
-    content: "JeeLink - Bindings"
-  - property: og:description
-    content: This binding integrates JeeLink USB RF receivers and LaCrosseGateways.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.jeelink/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "JeeLink - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates JeeLink USB RF receivers and LaCrosseGateways."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

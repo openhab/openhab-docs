@@ -5,11 +5,13 @@ label: Cartesian Grid
 description: Reference documentation for the oh-chart-grid component
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-chart-grid.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-chart-grid - Cartesian Grid"
-  - property: og:description
-    content: Reference documentation for the oh-chart-grid component
+head:
+  - - meta
+    - property: og:title
+      content: "oh-chart-grid - Cartesian Grid"
+  - - meta
+    - property: og:description
+      content: "Reference documentation for the oh-chart-grid component"
 ---
 
 # oh-chart-grid - Cartesian Grid

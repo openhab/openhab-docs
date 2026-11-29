@@ -5,12 +5,14 @@ title: Rollershutter Position Emulation Profile Service - Transformation Service
 type: transform
 description: The Rollershutter Position emulates an absolute position setting for Rollershutter devices which only support basic UP/DOWN/STOP commands.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.rollershutterposition/README.md
-meta:
-  - property: og:title
-    content: "Rollershutter Position Emulation Profile Service - Transformation Services"
-  - property: og:description
-    content: The Rollershutter Position emulates an absolute position setting for Rollershutter devices which only support basic UP/DOWN/STOP commands.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.rollershutterposition/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rollershutter Position Emulation Profile Service - Transformation Services"
+  - - meta
+    - property: og:description
+      content: "The Rollershutter Position emulates an absolute position setting for Rollershutter devices which only support basic UP/DOWN/STOP commands."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

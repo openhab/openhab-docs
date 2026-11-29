@@ -1,11 +1,13 @@
 ---
 title: Pages - Introduction
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/pages_intro.md
-meta:
-  - property: og:title
-    content: "Pages - Introduction"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/pages_intro.md
+head:
+  - - meta
+    - property: og:title
+      content: "Pages - Introduction"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Introduction to Pages

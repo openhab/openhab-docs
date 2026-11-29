@@ -4,14 +4,16 @@ label: Renault
 title: Renault - Bindings
 type: binding
 description: This binding allows MyRenault App. users to get battery status and other data from their cars.
-logo: images/addons/renault.svg
+logo: "/logos/renault.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.renault/README.md
-meta:
-  - property: og:title
-    content: "Renault - Bindings"
-  - property: og:description
-    content: This binding allows MyRenault App. users to get battery status and other data from their cars.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.renault/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Renault - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding allows MyRenault App. users to get battery status and other data from their cars."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

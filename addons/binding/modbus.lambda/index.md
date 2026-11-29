@@ -4,15 +4,17 @@ label: Lambda Heat Pump
 title: Lambda Heat Pump - Bindings
 type: binding
 description: This extension adds support for the Lambda Heat Pump modbus protocol as provided by
-logo: images/addons/modbus.lambda.png
+logo: "/logos/modbus.lambda.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.lambda/README.md
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.modbus.lambda/README.md
 prev: ../modbus/
-meta:
-  - property: og:title
-    content: "Lambda Heat Pump - Bindings"
-  - property: og:description
-    content: This extension adds support for the Lambda Heat Pump modbus protocol as provided by
+head:
+  - - meta
+    - property: og:title
+      content: "Lambda Heat Pump - Bindings"
+  - - meta
+    - property: og:description
+      content: "This extension adds support for the Lambda Heat Pump modbus protocol as provided by"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

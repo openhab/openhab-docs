@@ -4,14 +4,16 @@ label: SMSModem
 title: SMSModem - Bindings
 type: binding
 description: This binding connects to a USB serial GSM modem (or a network exposed one, see ser2net) and allows openHAB to send and receive SMS through it.
-logo: images/addons/smsmodem.png
+logo: "/logos/smsmodem.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.smsmodem/README.md
-meta:
-  - property: og:title
-    content: "SMSModem - Bindings"
-  - property: og:description
-    content: This binding connects to a USB serial GSM modem (or a network exposed one, see ser2net) and allows openHAB to send and receive SMS through it.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.smsmodem/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "SMSModem - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding connects to a USB serial GSM modem (or a network exposed one, see ser2net) and allows openHAB to send and receive SMS through it."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

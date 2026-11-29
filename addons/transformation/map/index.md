@@ -4,14 +4,16 @@ label: Map
 title: Map - Transformation Services
 type: transform
 description: Transforms the input by mapping it to another string.
-logo: images/addons/map.svg
+logo: "/logos/map.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.map/README.md
-meta:
-  - property: og:title
-    content: "Map - Transformation Services"
-  - property: og:description
-    content: Transforms the input by mapping it to another string.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.map/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Map - Transformation Services"
+  - - meta
+    - property: og:description
+      content: "Transforms the input by mapping it to another string."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

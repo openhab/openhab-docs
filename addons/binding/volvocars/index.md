@@ -4,14 +4,16 @@ label: Volvo Cars
 title: Volvo Cars - Bindings
 type: binding
 description: 'This binding integrates Volvo cars using the official [Volvo Cars APIs](https://developer.volvocars.com): the Connected Vehicle API, the Energy API and the Location API.'
-logo: images/addons/volvocars.svg
+logo: "/logos/volvocars.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.volvocars/README.md
-meta:
-  - property: og:title
-    content: "Volvo Cars - Bindings"
-  - property: og:description
-    content: 'This binding integrates Volvo cars using the official Volvo Cars APIs: the Connected Vehicle API, the Energy API and the Location API.'
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.volvocars/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Volvo Cars - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Volvo cars using the official Volvo Cars APIs: the Connected Vehicle API, the Energy API and the Location API."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

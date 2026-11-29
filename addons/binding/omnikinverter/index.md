@@ -5,12 +5,14 @@ title: Omnik Inverter - Bindings
 type: binding
 description: This binding reads metrics from Omnik Solar Inverters.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.omnikinverter/README.md
-meta:
-  - property: og:title
-    content: "Omnik Inverter - Bindings"
-  - property: og:description
-    content: This binding reads metrics from Omnik Solar Inverters.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.omnikinverter/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Omnik Inverter - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding reads metrics from Omnik Solar Inverters."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

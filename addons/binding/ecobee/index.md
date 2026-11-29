@@ -4,14 +4,16 @@ label: Ecobee
 title: Ecobee - Bindings
 type: binding
 description: "[Ecobee Inc.](https://www.ecobee.com/)  of Toronto, Canada, sells a range of Wi-Fi"
-logo: images/addons/ecobee.png
+logo: "/logos/ecobee.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.ecobee/README.md
-meta:
-  - property: og:title
-    content: "Ecobee - Bindings"
-  - property: og:description
-    content: "Ecobee Inc.  of Toronto, Canada, sells a range of Wi-Fi"
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.ecobee/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Ecobee - Bindings"
+  - - meta
+    - property: og:description
+      content: "Ecobee Inc.  of Toronto, Canada, sells a range of Wi-Fi"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

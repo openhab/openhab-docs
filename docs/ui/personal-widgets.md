@@ -1,11 +1,13 @@
 ---
 title: Creating Personal Widgets
-source: https://github.com/openhab/openhab-docs/blob/main/src/ui/personal-widgets.md
-meta:
-  - property: og:title
-    content: "Creating Personal Widgets"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/ui/personal-widgets.md
+head:
+  - - meta
+    - property: og:title
+      content: "Creating Personal Widgets"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Creating Personal Widgets

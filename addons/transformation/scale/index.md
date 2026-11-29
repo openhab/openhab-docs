@@ -4,14 +4,16 @@ label: Scale
 title: Scale - Transformation Services
 type: transform
 description: The Scale Transformation Service is an easy-to-use tool that helps with the discretization of numeric inputs.
-logo: images/addons/scale.svg
+logo: "/logos/scale.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.transformation.scale/README.md
-meta:
-  - property: og:title
-    content: "Scale - Transformation Services"
-  - property: og:description
-    content: The Scale Transformation Service is an easy-to-use tool that helps with the discretization of numeric inputs.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.transformation.scale/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Scale - Transformation Services"
+  - - meta
+    - property: og:description
+      content: "The Scale Transformation Service is an easy-to-use tool that helps with the discretization of numeric inputs."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

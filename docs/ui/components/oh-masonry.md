@@ -5,11 +5,13 @@ label: Masonry Layout
 description: Arranges widgets automatically depending on the screen size
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-masonry.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-masonry - Masonry Layout"
-  - property: og:description
-    content: Arranges widgets automatically depending on the screen size
+head:
+  - - meta
+    - property: og:title
+      content: "oh-masonry - Masonry Layout"
+  - - meta
+    - property: og:description
+      content: "Arranges widgets automatically depending on the screen size"
 ---
 
 # oh-masonry - Masonry Layout

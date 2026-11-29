@@ -5,11 +5,13 @@ label: Layout Grid Row
 description: A row in a grid layout
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-grid-row.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-grid-row - Layout Grid Row"
-  - property: og:description
-    content: A row in a grid layout
+head:
+  - - meta
+    - property: og:title
+      content: "oh-grid-row - Layout Grid Row"
+  - - meta
+    - property: og:description
+      content: "A row in a grid layout"
 ---
 
 # oh-grid-row - Layout Grid Row

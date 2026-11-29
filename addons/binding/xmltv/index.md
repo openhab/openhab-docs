@@ -5,12 +5,14 @@ title: XMLTV - Bindings
 type: binding
 description: XMLTV is an XML-based file format for describing TV listings.
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.xmltv/README.md
-meta:
-  - property: og:title
-    content: "XMLTV - Bindings"
-  - property: og:description
-    content: XMLTV is an XML-based file format for describing TV listings.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.xmltv/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "XMLTV - Bindings"
+  - - meta
+    - property: og:description
+      content: "XMLTV is an XML-based file format for describing TV listings."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

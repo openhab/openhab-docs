@@ -1,11 +1,13 @@
 ---
 title: Profiles
-source: https://github.com/openhab/openhab-docs/blob/main/src/concepts/profiles.md
-meta:
-  - property: og:title
-    content: "Profiles"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/concepts/profiles.md
+head:
+  - - meta
+    - property: og:title
+      content: "Profiles"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Profiles

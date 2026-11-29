@@ -4,14 +4,16 @@ label: Vitotronic
 title: Vitotronic - Bindings
 type: binding
 description: Viessmann heating systems with Vitotronic has an optolink Interface for maintenance.
-logo: images/addons/vitotronic.png
+logo: "/logos/vitotronic.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.vitotronic/README.md
-meta:
-  - property: og:title
-    content: "Vitotronic - Bindings"
-  - property: og:description
-    content: Viessmann heating systems with Vitotronic has an optolink Interface for maintenance.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.vitotronic/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Vitotronic - Bindings"
+  - - meta
+    - property: og:description
+      content: "Viessmann heating systems with Vitotronic has an optolink Interface for maintenance."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

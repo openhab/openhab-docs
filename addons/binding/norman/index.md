@@ -4,14 +4,16 @@ label: Norman Smart Motorization
 title: Norman Smart Motorization - Bindings
 type: binding
 description: This binding integrates Norman ShadeAuto motorized shades (manufactured by Nien Made) with openHAB.
-logo: images/addons/norman.svg
+logo: "/logos/norman.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.norman/README.md
-meta:
-  - property: og:title
-    content: "Norman Smart Motorization - Bindings"
-  - property: og:description
-    content: This binding integrates Norman ShadeAuto motorized shades (manufactured by Nien Made) with openHAB.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.norman/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Norman Smart Motorization - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding integrates Norman ShadeAuto motorized shades (manufactured by Nien Made) with openHAB."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

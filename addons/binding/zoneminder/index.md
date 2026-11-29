@@ -4,14 +4,16 @@ label: ZoneMinder
 title: ZoneMinder - Bindings
 type: binding
 description: Supports the ZoneMinder video surveillance system.
-logo: images/addons/zoneminder.png
+logo: "/logos/zoneminder.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.zoneminder/README.md
-meta:
-  - property: og:title
-    content: "ZoneMinder - Bindings"
-  - property: og:description
-    content: Supports the ZoneMinder video surveillance system.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.zoneminder/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "ZoneMinder - Bindings"
+  - - meta
+    - property: og:description
+      content: "Supports the ZoneMinder video surveillance system."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

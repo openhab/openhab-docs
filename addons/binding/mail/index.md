@@ -4,14 +4,16 @@ label: Mail
 title: Mail - Bindings
 type: binding
 description: The Mail binding provides support for sending mails from rules.
-logo: images/addons/mail.svg
+logo: "/logos/mail.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.mail/README.md
-meta:
-  - property: og:title
-    content: "Mail - Bindings"
-  - property: og:description
-    content: The Mail binding provides support for sending mails from rules.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.mail/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Mail - Bindings"
+  - - meta
+    - property: og:description
+      content: "The Mail binding provides support for sending mails from rules."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

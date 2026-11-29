@@ -5,11 +5,13 @@ label: Color Picker Card
 description: Display a color picker in a card
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-colorpicker-card.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-colorpicker-card - Color Picker Card"
-  - property: og:description
-    content: Display a color picker in a card
+head:
+  - - meta
+    - property: og:title
+      content: "oh-colorpicker-card - Color Picker Card"
+  - - meta
+    - property: og:description
+      content: "Display a color picker in a card"
 ---
 
 # oh-colorpicker-card - Color Picker Card

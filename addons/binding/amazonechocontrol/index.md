@@ -4,14 +4,16 @@ label: Amazon Echo Control
 title: Amazon Echo Control - Bindings
 type: binding
 description: This binding can control Amazon Echo devices (Alexa) and Smarthome devices connected through Alexa or a skill.
-logo: images/addons/amazonechocontrol.png
+logo: "/logos/amazonechocontrol.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.amazonechocontrol/README.md
-meta:
-  - property: og:title
-    content: "Amazon Echo Control - Bindings"
-  - property: og:description
-    content: This binding can control Amazon Echo devices (Alexa) and Smarthome devices connected through Alexa or a skill.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.amazonechocontrol/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Amazon Echo Control - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding can control Amazon Echo devices (Alexa) and Smarthome devices connected through Alexa or a skill."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

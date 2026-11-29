@@ -4,14 +4,16 @@ label: DWD Unwetter
 title: DWD Unwetter - Bindings
 type: binding
 description: Binding to retrieve the Weather Warnings of the 'Deutscher Wetterdienstes' from the [DWD Geoserver](https://maps.dwd.de/geoserver/web/).
-logo: images/addons/dwdunwetter.svg
+logo: "/logos/dwdunwetter.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dwdunwetter/README.md
-meta:
-  - property: og:title
-    content: "DWD Unwetter - Bindings"
-  - property: og:description
-    content: Binding to retrieve the Weather Warnings of the 'Deutscher Wetterdienstes' from the DWD Geoserver.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.dwdunwetter/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "DWD Unwetter - Bindings"
+  - - meta
+    - property: og:description
+      content: "Binding to retrieve the Weather Warnings of the 'Deutscher Wetterdienstes' from the DWD Geoserver."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

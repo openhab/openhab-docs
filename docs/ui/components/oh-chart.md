@@ -5,11 +5,13 @@ label: Chart
 description: Visualize series of data
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-chart.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-chart - Chart"
-  - property: og:description
-    content: Visualize series of data
+head:
+  - - meta
+    - property: og:title
+      content: "oh-chart - Chart"
+  - - meta
+    - property: og:description
+      content: "Visualize series of data"
 ---
 
 # oh-chart - Chart

@@ -5,11 +5,13 @@ label: Circle Marker
 description: A circle on a map, to represent a radius
 source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui/doc/components/oh-map-circle-marker.md
 prev: /docs/ui/components/
-meta:
-  - property: og:title
-    content: "oh-map-circle-marker - Circle Marker"
-  - property: og:description
-    content: A circle on a map, to represent a radius
+head:
+  - - meta
+    - property: og:title
+      content: "oh-map-circle-marker - Circle Marker"
+  - - meta
+    - property: og:description
+      content: "A circle on a map, to represent a radius"
 ---
 
 # oh-map-circle-marker - Circle Marker

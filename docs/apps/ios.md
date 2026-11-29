@@ -1,11 +1,13 @@
 ---
 title: iOS App
-source: https://github.com/openhab/openhab-docs/blob/main/src/apps/ios.md
-meta:
-  - property: og:title
-    content: "iOS App"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/apps/ios.md
+head:
+  - - meta
+    - property: og:title
+      content: "iOS App"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # iOS App

@@ -4,14 +4,16 @@ label: LG webOS
 title: LG webOS - Bindings
 type: binding
 description: The binding integrates LG WebOS based smart TVs.
-logo: images/addons/lgwebos.png
+logo: "/logos/lgwebos.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.lgwebos/README.md
-meta:
-  - property: og:title
-    content: "LG webOS - Bindings"
-  - property: og:description
-    content: The binding integrates LG WebOS based smart TVs.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.lgwebos/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "LG webOS - Bindings"
+  - - meta
+    - property: og:description
+      content: "The binding integrates LG WebOS based smart TVs."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

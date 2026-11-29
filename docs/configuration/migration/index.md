@@ -1,12 +1,14 @@
 ---
 title: Migration from openHAB 2
 description: Description of Breaking Changes and needed steps for a proper Migration from openHAB 2
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/migration/index.md
-meta:
-  - property: og:title
-    content: "Migration from openHAB 2"
-  - property: og:description
-    content: Description of Breaking Changes and needed steps for a proper Migration from openHAB 2
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/migration/index.md
+head:
+  - - meta
+    - property: og:title
+      content: "Migration from openHAB 2"
+  - - meta
+    - property: og:description
+      content: "Description of Breaking Changes and needed steps for a proper Migration from openHAB 2"
 ---
 
 # Migrating from openHAB 2

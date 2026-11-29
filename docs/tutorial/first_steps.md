@@ -1,11 +1,13 @@
 ---
 title: Getting Started - First Steps
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/first_steps.md
-meta:
-  - property: og:title
-    content: "Getting Started - First Steps"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/first_steps.md
+head:
+  - - meta
+    - property: og:title
+      content: "Getting Started - First Steps"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # First Steps

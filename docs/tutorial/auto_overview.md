@@ -1,11 +1,13 @@
 ---
 title: Pages - Overview Page
-source: https://github.com/openhab/openhab-docs/blob/main/src/tutorial/auto_overview.md
-meta:
-  - property: og:title
-    content: "Pages - Overview Page"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/tutorial/auto_overview.md
+head:
+  - - meta
+    - property: og:title
+      content: "Pages - Overview Page"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 
 # Automatically Generated Overview Tabs

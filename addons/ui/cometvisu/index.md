@@ -4,14 +4,16 @@ label: CometVisu Backend for openHAB
 title: CometVisu Backend for openHAB - UIs
 type: ui
 description: This adds a backend for the web based visualization CometVisu <https://www.cometvisu.org>.
-logo: images/addons/cometvisu.png
+logo: "/logos/cometvisu.png"
 install: manual
-source: https://github.com/openhab/openhab-webui/blob/main/bundles/org.openhab.ui.cometvisu/README.md
-meta:
-  - property: og:title
-    content: "CometVisu Backend for openHAB - UIs"
-  - property: og:description
-    content: This adds a backend for the web based visualization CometVisu <https://www.cometvisu.org>.
+source: https://github.com/openhab/openhab-webui/edit/main/bundles/org.openhab.ui.cometvisu/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "CometVisu Backend for openHAB - UIs"
+  - - meta
+    - property: og:description
+      content: "This adds a backend for the web based visualization CometVisu <https://www.cometvisu.org>."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

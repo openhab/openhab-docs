@@ -1,11 +1,13 @@
 ---
 title: Rules Blockly - Persistence
-source: https://github.com/openhab/openhab-docs/blob/main/src/configuration/blockly/rules-blockly-persistence.md
-meta:
-  - property: og:title
-    content: "Rules Blockly - Persistence"
-  - property: og:description
-    content: a vendor and technology agnostic open source automation software for your home
+source: https://github.com/openhab/openhab-docs/edit/main/src/configuration/blockly/rules-blockly-persistence.md
+head:
+  - - meta
+    - property: og:title
+      content: "Rules Blockly - Persistence"
+  - - meta
+    - property: og:description
+      content: "a vendor and technology agnostic open source automation software for your home"
 ---
 <!-- markdownlint-disable MD036 -->
 

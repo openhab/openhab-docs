@@ -4,14 +4,16 @@ label: AirParif
 title: AirParif - Bindings
 type: binding
 description: This binding uses the [AirParif service](https://www.airparif.fr/) for providing air quality information for Paris and departments of the Ile-de-France.
-logo: images/addons/airparif.png
+logo: "/logos/airparif.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.airparif/README.md
-meta:
-  - property: og:title
-    content: "AirParif - Bindings"
-  - property: og:description
-    content: This binding uses the AirParif service for providing air quality information for Paris and departments of the Ile-de-France.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.airparif/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "AirParif - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding uses the AirParif service for providing air quality information for Paris and departments of the Ile-de-France."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

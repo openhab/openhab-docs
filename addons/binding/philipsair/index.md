@@ -4,14 +4,16 @@ label: Philips Air Purifier
 title: Philips Air Purifier - Bindings
 type: binding
 description: This binding monitors and controls Philips air purifiers and combined air purifier/humidifiers over the local network.
-logo: images/addons/philipsair.svg
+logo: "/logos/philipsair.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.philipsair/README.md
-meta:
-  - property: og:title
-    content: "Philips Air Purifier - Bindings"
-  - property: og:description
-    content: This binding monitors and controls Philips air purifiers and combined air purifier/humidifiers over the local network.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.philipsair/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "Philips Air Purifier - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding monitors and controls Philips air purifiers and combined air purifier/humidifiers over the local network."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->

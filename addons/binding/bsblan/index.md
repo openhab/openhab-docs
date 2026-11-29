@@ -4,14 +4,16 @@ label: BSB-LAN
 title: BSB-LAN - Bindings
 type: binding
 description: This binding uses the REST API of [BSB-LPB-PPS-LAN](https://github.com/fredlcore/BSB-LAN) to obtain data from the device.
-logo: images/addons/bsblan.png
+logo: "/logos/bsblan.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bsblan/README.md
-meta:
-  - property: og:title
-    content: "BSB-LAN - Bindings"
-  - property: og:description
-    content: This binding uses the REST API of BSB-LPB-PPS-LAN to obtain data from the device.
+source: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.bsblan/README.md
+head:
+  - - meta
+    - property: og:title
+      content: "BSB-LAN - Bindings"
+  - - meta
+    - property: og:description
+      content: "This binding uses the REST API of BSB-LPB-PPS-LAN to obtain data from the device."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
