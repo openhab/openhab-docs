@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Migration from openHAB 2
 description: Description of Breaking Changes and needed steps for a proper Migration from openHAB 2
 ---

@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Rules Blockly - Units of Measurements
 ---
 <!-- markdownlint-disable MD036 -->

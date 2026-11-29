@@ -1,5 +1,4 @@
 ---
-layout: developersguide
 title: Configuration Descriptions
 ---
 

@@ -1,7 +1,3 @@
----
-layout: documentation
----
-
 # Installation of Add-ons
 
 Add-ons can be installed in different ways, described below.

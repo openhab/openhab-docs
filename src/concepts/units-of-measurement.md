@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Units Of Measurement
 ---
 

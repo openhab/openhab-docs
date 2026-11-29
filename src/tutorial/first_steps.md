@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Getting Started - First Steps
 ---
 

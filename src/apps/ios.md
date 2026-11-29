@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: iOS App
 ---
 

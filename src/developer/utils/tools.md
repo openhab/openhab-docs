@@ -1,5 +1,4 @@
 ---
-layout: developersguide
 title: Framework Tools
 ---
 

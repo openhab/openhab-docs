@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Running openHAB Behind a Reverse Proxy
 ---
 

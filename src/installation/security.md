@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Securing Communication and Access
 ---
 
