@@ -1,7 +1,14 @@
+# Deploy previews build the docs with the openhab-website build stack, see scripts/preview.rb
+[build]
+  command = "ruby scripts/preview.rb build --no-serve"
+  publish = ".website/.vitepress/dist"
+
 [build.environment]
   MISE_RUBY_COMPILE = "false"
 
+# The website has its own home page, so the redirect has to be forced to open the docs by default
 [[redirects]]
   from = "/"
-  to = "/docs"
-
+  to = "/docs/"
+  status = 302
+  force = true

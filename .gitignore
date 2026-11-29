@@ -23,7 +23,6 @@ project.pbxproj
 .vuepress/thing-types.json
 /addons
 /docs
-vuepress
 
 .DS_Store
 
