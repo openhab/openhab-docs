@@ -4,6 +4,7 @@ label: Dreame
 title: Dreame - Bindings
 type: binding
 description: This binding integrates supported Dreame robotic vacuums and Dreame or MOVA robotic lawn mowers with openHAB through
+logo: images/addons/dreame.svg
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dreame/README.md
 meta:
@@ -16,6 +17,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Dreame Binding
+
+<AddonLogo />
 
 This binding integrates supported Dreame robotic vacuums and Dreame or MOVA robotic lawn mowers with openHAB through
 the Dreamehome or MOVAhome cloud.
