@@ -8,7 +8,7 @@ meta:
     content: a vendor and technology agnostic open source automation software for your home
 ---
 
-Previous: [Adding Things - Simple](/tutorial/things_simple.html)
+Previous: [Adding Things - Simple](/docs/tutorial/things_simple.html)
 
 # Adding Things - Intermediate
 
