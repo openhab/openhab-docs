@@ -41,7 +41,7 @@ Using code, you can quickly duplicate the breakpoints for similar columns.
 The breakpoints work like this: the `width` property of the column is the default width that will be applied for the smallest screen, then `xsmall`, `small`, `medium`, `large`, `xlarge` width will apply on wider screens appropriately:
 
 | Property | Minimum screen width | Examples of devices |
-|----------|----------------------|---------------------|
+| ---------- | ---------------------- | --------------------- |
 | `width` | No minimum, default | All devices including phones |
 | `xsmall` | >= 480px | Smartphones in landscape mode |
 | `small` | >= 568px | Smaller tablets (Nexus 7...) in portrait mode |

@@ -111,12 +111,12 @@ To customize the state of the Item, the "State Description" metadata must be con
 This metadata lets you define the format and any transformations to apply to the Item's state before it is displayed.
 When this metadata is defined, it will be used by default everywhere in Main UI.
 
-Field | What it does
--|-
-Read Only | A toggle that when set tells Main UI the Item is not controllable (e.g. a Switch used to represent a sensor state) so a text/label widget will be used instead of a toggle.
-Pattern | Defines the pattern used to display the state. This is where you will define the transformation and any other formatting information using the same [syntax used by sitemaps](/docs/configuration/items.html#state-presentation). Everything that can go between the `[ ]` in an Item label as described by that doc (excluding the `[ ]` themselves) can go here.
-Min/Max/Step | Hints to Main UI used for slider, setpoint, and knob type widgets.
-Options | Can be used with Actions (see below) to provide a mapping between the state of the Item and a command to issue.
+| Field        | What it does                                                                                                                                                                                                                                                                                                                                                       |
+|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Read Only    | A toggle that when set tells Main UI the Item is not controllable (e.g. a Switch used to represent a sensor state) so a text/label widget will be used instead of a toggle.                                                                                                                                                                                        |
+| Pattern      | Defines the pattern used to display the state. This is where you will define the transformation and any other formatting information using the same [syntax used by sitemaps](/docs/configuration/items.html#state-presentation). Everything that can go between the `[ ]` in an Item label as described by that doc (excluding the `[ ]` themselves) can go here. |
+| Min/Max/Step | Hints to Main UI used for slider, setpoint, and knob type widgets.                                                                                                                                                                                                                                                                                                 |
+| Options      | Can be used with Actions (see below) to provide a mapping between the state of the Item and a command to issue.                                                                                                                                                                                                                                                    |
 
 There may be times when you want to suppress the state of the Item entirely.
 In those cases, enter a space as the pattern and the Item's state will not be shown.
