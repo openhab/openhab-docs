@@ -71,34 +71,34 @@ Cons:
 
 This tutorial presents a series of concepts and steps that build upon one another, so please review the tutorial in the recommended order.
 
-[First Steps](/docs/tutorial/first_steps.html): Initial configuration
+[First Steps](/tutorial/first_steps.html): Initial configuration
 
-[Adding Things: Simple](/docs/tutorial/things_simple.html): Discovering Things
+[Adding Things: Simple](/tutorial/things_simple.html): Discovering Things
 
-[Adding Things: Intermediate](/docs/tutorial/things_intermediate.html): Creating Bridges
+[Adding Things: Intermediate](/tutorial/things_intermediate.html): Creating Bridges
 
-[Adding Things: Advanced](/docs/tutorial/things_advanced.html): Manual creation of Things
+[Adding Things: Advanced](/tutorial/things_advanced.html): Manual creation of Things
 
-[Items and the Semantic Model](/docs/tutorial/model.html): Creating Items and Putting Them into a Semantic Model
+[Items and the Semantic Model](/tutorial/model.html): Creating Items and Putting Them into a Semantic Model
 
-[Persistence](/docs/tutorial/persistence.html): Saving and Retrieving Historic Data
+[Persistence](/tutorial/persistence.html): Saving and Retrieving Historic Data
 
-[Intro to Pages](/docs/tutorial/pages_intro.html): Visualizing and Using the Home Automation
+[Intro to Pages](/tutorial/pages_intro.html): Visualizing and Using the Home Automation
 
-[Overview Page](/docs/tutorial/auto_overview.html): Automatically Generated Overview Page
+[Overview Page](/tutorial/auto_overview.html): Automatically Generated Overview Page
 
-[Item Widget Customization](/docs/tutorial/item_widgets.html): Customize How Items Appear in Cards
+[Item Widget Customization](/tutorial/item_widgets.html): Customize How Items Appear in Cards
 
-[Custom Item Widgets](/docs/tutorial/custom_widgets.html): Creating your own widgets
+[Custom Item Widgets](/tutorial/custom_widgets.html): Creating your own widgets
 
 <!--
-[Rules: Simple](/docs/tutorial/rules_simple.html): Introduction to rules and a simple example
+[Rules: Simple](/tutorial/rules_simple.html): Introduction to rules and a simple example
 
-[Rules: Intermediate](/docs/tutorial/rules_intermediate.html): Rules that involve some scripting
+[Rules: Intermediate](/tutorial/rules_intermediate.html): Rules that involve some scripting
 
-[openHAB Cloud](/docs/tutorial/cloud.html): Connecting to the free openHAB Cloud Service
+[openHAB Cloud](/tutorial/cloud.html): Connecting to the free openHAB Cloud Service
 
-[Putting it all Together](/docs/tutorial/example.html) Comprehensive Example
+[Putting it all Together](/tutorial/example.html) Comprehensive Example
 -->
 
 <EditPageLink/>
