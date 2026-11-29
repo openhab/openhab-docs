@@ -21,6 +21,8 @@ Users with the administrator role can use the left panel menu to access:
 
 - [**Settings**](settings)<br>
   The settings menu provides access to all settings that are configurable from the UI.
+- [**Health**](health)<br>
+  The health menu shows potential issues with your setup, e.g. Things that are not online or go offline from time to time.
 - [**Add-on Store**](addons)<br>
   openHAB can and has to be extended via add-ons. Add-ons include bindings, automation, persistence and much more. Visit the store to discover all available add-ons.
 - [**Developer Tools**](developer)<br>
