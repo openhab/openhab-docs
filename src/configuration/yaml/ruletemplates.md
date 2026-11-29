@@ -128,7 +128,7 @@ Otherwise, generating rules from the rule template will fail.
 ### Modules Sections
 
 The modules sections are identical to those for rules, see the documentation for [triggers](./rules.md#triggers-section), [conditions](./rules.md#conditions-section) and [actions](./rules.md#actions-section).
-The only difference is that the `config` sections can contain placeholders of the form <span v-pre>`{{placeholder_name}}`</span>.
+The only difference is that the `config` sections can contain placeholders of the form `{{placeholder_name}}`.
 
 ### Example
 
