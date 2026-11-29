@@ -13,9 +13,16 @@ def verbose(message)
   puts message if $verbose
 end
 
-# Converts a GitHub "blob" URL into the URL of GitHub's web editor for that file
+# Converts a GitHub "blob" URL into the URL of GitHub's web editor for that file, returns nil for other URLs
 def github_edit_url(url)
-  url.sub(%r{(https://github\.com/[^/\s]+/[^/\s]+)/blob/}, '\\1/edit/')
+  match = url.match(%r{\A(https://github\.com/[^/\s]+/[^/\s]+)/blob/(.+)\z})
+  match && "#{match[1]}/edit/#{match[2]}"
+end
+
+# Writes the "edit" frontmatter entry used for the "Edit this page" link, if the source can be edited on GitHub
+def put_edit_url(out, source)
+  edit_url = github_edit_url(source.strip)
+  out.puts "edit: #{edit_url}" if edit_url
 end
 
 # Reads the value of a single-line YAML frontmatter entry, falling back to the raw text if it is not valid YAML
@@ -31,6 +38,7 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
   in_frontmatter = false
   frontmatter_processed = false
   has_source = false
+  existing_source = nil
   og_title = "openHAB"
   og_description = "a vendor and technology agnostic open source automation software for your home"
 
@@ -58,8 +66,7 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
 
       if in_frontmatter && line =~ /^source:/
         has_source = true
-        # The source is used for the "Edit this page" link
-        line = github_edit_url(line)
+        existing_source = frontmatter_value(line, "source")
       end
 
       og_title = frontmatter_value(line, "title") if in_frontmatter && line =~ /^title:/
@@ -73,10 +80,13 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
         if !in_frontmatter
           in_frontmatter = true
         elsif !frontmatter_processed
-          if !has_source && source
+          if has_source
+            put_edit_url(out, existing_source)
+          elsif source
             # Prefer already present source
-            out.puts "source: #{github_edit_url(source)}"
-          elsif !has_source
+            out.puts "source: #{source}"
+            put_edit_url(out, source)
+          else
             # Try to determine the source
             outdir_parts = outdir.split("/")
             addons_idx = outdir_parts.index("addons")
@@ -106,7 +116,10 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
                 source = "https://github.com/openhab/openhab-addons/blob/#{ADDONS_REPO_BRANCH}/bundles/org.openhab.#{addon_type}.#{addon}/README.md"
               end
 
-              out.puts "source: #{github_edit_url(source)}" if source != ""
+              if source != ""
+                out.puts "source: #{source}"
+                put_edit_url(out, source)
+              end
 
               # For sub-bundles, set the "prev" link to the main add-on
               out.puts "prev: ../#{addon.split(".")[0]}/" if addon.include?(".")
