@@ -52,24 +52,20 @@ These libraries come in various forms and are installed in different ways but th
 
 See the automation add-on's reference for how to access and install the Helper Library for your language of choice.
 
-:::: tabs
+:::tabs
 
-::: tab JS
+== JS
 
 In the case of JavaScript Scripting, the Helper Library comes with the add-on (nothing to install separately) and it is automatically imported into your rules for you (advanced users can turn off that auto import in Main UI Settings -> JS Scripting).
 To get the latest version of the Helper Library instead of waiting for the next release of OH, it can be installed using `npm`.
 
-:::
-
-::: tab JRuby
+== JRuby
 
 Ruby scripting is implemented using the JRuby Scripting add-on.
 It will install its helper library by default, and it is automatically imported into your rules.
 The specific version used, along with any additional Ruby Gems, can be configured in Main UI Settings -> JRuby Scripting by modifying the `gems` setting.
 
 :::
-
-::::
 
 Again, see the add-on's reference for details.
 
@@ -102,9 +98,9 @@ This text field provides text highlighting and some code completion which helps 
 
 As with the Blockly example, we want to start the rule using a log statement we can see in openhab.log when the rule runs.
 
-:::: tabs
+:::tabs
 
-::: tab JS
+== JS
 
 As previously mentioned, the Helper Library for this language comes with the add-on and is imported by default, so see the [JavaScript Scripting add-on's reference](/addons/automation/jsscripting/) for the full guide on how to do anything you might want to do.
 For help with general JavaScript coding, there are tons of tutorials and reference documents on the web a search away.
@@ -115,9 +111,7 @@ One can either use the [log actions](/addons/automation/jsscripting/#log) but mo
 console.info('Motion was detected');
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 If you are new to Ruby, check out [Ruby Basics](https://openhab.github.io/openhab-jruby/main/file.ruby-basics.html) for a quick overview of the language.
 The Ruby language and the [JRuby Helper Library](https://openhab.github.io/openhab-jruby/) offers a streamlined syntax for writing file-based and UI-based rules, making it easy and intuitive to work with openHAB constructs, while also delivering the full features of the Ruby language.
@@ -128,15 +122,13 @@ logger.info "Motion was detected"
 
 :::
 
-::::
-
 Save and test the rule by running it manually and verify you see this statement in the logs.
 
 Next we want to send a command to the light to turn it on.
 
-:::: tabs
+:::tabs
 
-::: tab JS
+== JS
 
 Reading the docs we see that access to the Item registry is provided through [`Items`](/addons/automation/jsscripting/#items) where we can get access to a JavaScript Object that represents the Item.
 This Object has a `sendCommand()` function that takes the command.
@@ -146,9 +138,7 @@ console.info('Motion was detected');
 items.getItem('FrontPorchLight').sendCommand('ON');
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 In JRuby, openHAB Items are represented directly by their names.
 You can also access them through the [items](https://openhab.github.io/openhab-jruby/main/OpenHAB/DSL.html#items-class_method) registry so you can find them using a string.
@@ -166,15 +156,13 @@ FrontPorchLight.on # this sends the ON command to the Item
 
 :::
 
-::::
-
 Save and test and verify you see the log statement and the Item receive an ON command.
 
 Now we want to create a Timer to go off in 30 minutes.
 
-:::: tabs
+:::tabs
 
-::: tab JS
+== JS
 
 We find the Timer creation documented under [ScriptExecution](/addons/automation/jsscripting/#scriptexecution-actions).
 A Timer will execute a block of code passed to it as the second argument at the time specified by the first argument.
@@ -206,9 +194,7 @@ var lightsOut = function() {
 actions.ScriptExecution.createTimer(time.ZonedDateTime.now().plusMinutes(30), lightsOut);
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 Timers are created by calling the [after](https://openhab.github.io/openhab-jruby/main/OpenHAB/DSL.html#after-class_method) method.
 It accepts a [Duration](https://openhab.github.io/openhab-jruby/main/OpenHAB/CoreExt/Java/Duration.html), a Ruby [Time](https://docs.ruby-lang.org/en/master/Time.htmll), or a Java [ZonedDateTime](https://openhab.github.io/openhab-jruby/main/OpenHAB/CoreExt/Java/ZonedDateTime.html) object to specify when the timer should execute.
@@ -226,16 +212,14 @@ end
 
 :::
 
-::::
-
 Save and test that you see the log statement and the Item receive the `ON` command and 30 minutes later the second log statement and the `OFF` command.
 (hint, change the time passed to the timer to something smaller to make testing easier then change it back once things are working).
 
 Now all we are lacking is the ability to reschedule that timer if motion is seen again in the 30 minute period.
 
-:::: tabs
+:::tabs
 
-::: tab JS
+== JS
 
 Looking back at the docs we find the [cache](/addons/automation/jsscripting/#cache).
 This is a map of key/value pairs that exists outside of the rule.
@@ -270,9 +254,7 @@ Another benefit of saving the timer in the `cache` is that it will be cancelled 
 This will prevent the timer from executing after the original script had been removed or reloaded.
 Care must still be taken within the timer function not to reschedule itself if it has been cancelled.
 
-:::
-
-::: tab JRuby
+== JRuby
 
 In JRuby, an easy way to reschedule the same timer is done by providing a unique `id` to the timer.
 This is called a [reentrant timer](https://openhab.github.io/openhab-jruby/main/OpenHAB/DSL.html#reentrant-timers).
@@ -297,8 +279,6 @@ Full flexibility to work and manipulate the timer is available for more advanced
 
 :::
 
-::::
-
 Save and test that the rule sends the on and off commands as described.
 
 ### But only if: Conditions
@@ -313,9 +293,9 @@ When `true` the rule will run, otherwise it's skipped.
 
 Sunset is available in an Item called `Sunset` and we need to test to see if `now` is between then and `23:00`.
 
-:::: tabs
+:::tabs
 
-::: tab JS
+== JS
 
 In order to do that we need to convert the `Sunset` state to a JS-Joda date time.
 
@@ -342,9 +322,7 @@ var endTime = time.ZonedDateTime.now().withHour(23).withMinute(0).withSecond(0).
 now.isAfter(sunset) && now.isBefore(endTime)
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 ```ruby
 Time.now.between?(Sunset.state.to_s.."23:00")
@@ -364,8 +342,6 @@ See [Working with Time](https://openhab.github.io/openhab-jruby/main/index.html#
 
 :::
 
-::::
-
 ## Advanced Topics
 
 ### Libraries
@@ -374,9 +350,9 @@ Most of the languages support installation and importing of third party librarie
 Many of the languages will have special tools to download and install these libraries and there might be extra requirements to use them in openHAB.
 See the add-on's docs and the forum for details on the automation add-on chosen.
 
-:::: tabs
+:::tabs
 
-::: tab JS
+== JS
 
 For JS Scripting, `npm` is supported for the installation of third party libraries.
 Run the `npm` command from the `$OH_CONF/automation/js` folder.
@@ -393,9 +369,7 @@ That keeps it from being modified or overwritten by `npm` when upgrading or inst
 There are several third party openHAB specific libraries on `npm` already.
 Search the forum for details.
 
-:::
-
-::: tab JRuby
+== JRuby
 
 You can install JRuby-compatible Gems from [rubygems.org](https://rubygems.org) by listing them in the JRuby Script add-on [configurations](https://openhab.github.io/openhab-jruby/main/index.html#configuration).
 Alternatively, [inline Bundler](https://bundler.io/guides/bundler_in_a_single_file_ruby_script.html) is available from inside your script.
@@ -436,8 +410,6 @@ end
 ```
 
 :::
-
-::::
 
 ### Debugging
 

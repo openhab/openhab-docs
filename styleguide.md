@@ -29,3 +29,25 @@ An unordered loose list (applied if bigger or with nested lists):
 - Some more text
 
 - And even more text that could also stretch over multiple lines
+
+## VitePress Syntax
+
+The documentation is rendered with [VitePress](https://vitepress.dev/).
+
+Tabs use the [vitepress-plugin-tabs](https://github.com/sapphi-red/vitepress-plugin-tabs) syntax:
+
+```markdown
+:::tabs
+
+== DSL
+
+Content of the first tab.
+
+== JS
+
+Content of the second tab.
+
+:::
+```
+
+A tabs block is closed by the first `:::`, so don't put other containers such as `::: tip` inside a tab.
