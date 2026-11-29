@@ -4,6 +4,7 @@ label: BYD Battery-Box
 title: BYD Battery-Box - Bindings
 type: binding
 description: This binding reads the BYD Battery-Box Premium HVS/HVM home batteries over your local network.
+logo: images/addons/bydbatterybox.svg
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.bydbatterybox/README.md
 meta:
@@ -16,6 +17,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # BYD Battery-Box Binding
+
+<AddonLogo />
 
 This binding reads the BYD Battery-Box Premium HVS/HVM home batteries over your local network.
 Its focus is long-term monitoring of the battery's health: every cell voltage and cell temperature, balancing, state of charge and state of health, and the battery's own event logs.

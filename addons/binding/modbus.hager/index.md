@@ -4,6 +4,7 @@ label: Hager Flow Modbus
 title: Hager Flow Modbus - Bindings
 type: binding
 description: Integrates the Hager Flow energy management system into openHAB over Modbus.
+logo: images/addons/modbus.hager.svg
 install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.modbus.hager/README.md
 prev: ../modbus/
@@ -17,6 +18,8 @@ meta:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Hager Flow Modbus Binding
+
+<AddonLogo />
 
 Integrates the Hager Flow energy management system into openHAB over Modbus.
 The Hager Flow XEM470 exposes several logical devices on one connection, each of them addressed by its own Modbus unit id: the energy manager itself, up to eight charging stations (EVSE), a battery storage, up to eight power meters and up to ten SG-Ready devices.
