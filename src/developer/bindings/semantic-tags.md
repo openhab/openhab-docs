@@ -1,5 +1,4 @@
 ---
-layout: developersguide
 title: Developer Guidelines on Semantic Tags
 ---
 

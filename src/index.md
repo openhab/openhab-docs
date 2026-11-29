@@ -1,6 +1,5 @@
 ---
 title: Introduction
-layout: documentation
 ---
 
 <style>

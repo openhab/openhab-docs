@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Windows 10 App
 ---
 

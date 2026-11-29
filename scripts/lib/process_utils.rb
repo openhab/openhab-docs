@@ -81,10 +81,8 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
   output_path.dirname.mkpath
   output_path.open("w") do |out|
     lines.each.with_index(1 - line_offset) do |line, line_number|
-      next if line =~ /^layout: documentation/
-      next if line =~ /^layout: tutorial/
-      next if line =~ /^layout: developers/
-      next if line =~ /^layout: intro/
+      # Jekyll layouts, still used by external content (e.g. openHABian), would select a non-existing VitePress layout
+      next if line =~ /^layout: (documentation|tutorial|developers|intro)/
       next if line =~ /^{% include base.html %}/
       next if line =~ /\{: #/
       next if line =~ /\{::options/

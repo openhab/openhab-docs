@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Rules Blockly - Timers & Delays
 ---
 <!-- markdownlint-disable MD036 -->

@@ -1,5 +1,4 @@
 ---
-layout: documentation
 title: Rules Blockly - Items & Things
 ---
 <!-- markdownlint-disable MD036 -->
