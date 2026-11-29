@@ -128,4 +128,4 @@ items:
 >
 > - [Item-Channel Link Profile](/configuration/items.html#profiles)
 > - [Script Transformation Profile](/configuration/transformations.html#script-transformation-profile)
-> - List of available [transformation addons](https://www.openhab.org/addons/#transform), most of which support profiles
+> - List of available [transformation add-ons](https://www.openhab.org/addons/#transform), most of which support profiles
