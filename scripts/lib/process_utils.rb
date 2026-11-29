@@ -4,6 +4,8 @@ require "fileutils"
 require "pathname"
 require "net/http"
 require "uri"
+require "json"
+require "yaml"
 
 ADDONS_REPO_BRANCH = "main"
 
@@ -11,7 +13,20 @@ def verbose(message)
   puts message if $verbose
 end
 
-# This function converts a "source" file to something looking good in VuePress
+# Converts a GitHub "blob" URL into the URL of GitHub's web editor for that file
+def github_edit_url(url)
+  url.sub(%r{(https://github\.com/[^/\s]+/[^/\s]+)/blob/}, '\\1/edit/')
+end
+
+# Reads the value of a single-line YAML frontmatter entry, falling back to the raw text if it is not valid YAML
+def frontmatter_value(line, key)
+  value = YAML.safe_load(line)
+  (value.is_a?(Hash) && value.key?(key)) ? value[key].to_s : line.sub(/\A#{key}:\s*/, "").chomp
+rescue Psych::Exception
+  line.sub(/\A#{key}:\s*/, "").chomp
+end
+
+# This function converts a "source" file to something looking good in VitePress
 def process_markdown(indir, file, outdir, source, outfile = nil)
   in_frontmatter = false
   frontmatter_processed = false
@@ -41,11 +56,15 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
       next if line =~ /TOC/
       next if line =~ /no_toc/
 
-      has_source = true if in_frontmatter && line =~ /^source:/
+      if in_frontmatter && line =~ /^source:/
+        has_source = true
+        # The source is used for the "Edit this page" link
+        line = github_edit_url(line)
+      end
 
-      og_title = line.gsub("title: ", "").gsub("\n", "") if in_frontmatter && line =~ /^title:/
+      og_title = frontmatter_value(line, "title") if in_frontmatter && line =~ /^title:/
       if in_frontmatter && line =~ /^description:/
-        og_description = line.gsub("description: ", "").gsub("\n", "").gsub("[", "").gsub("]", "").gsub(
+        og_description = frontmatter_value(line, "description").gsub("[", "").gsub("]", "").gsub(
           %r{\(http[:/\-0-9A-Za-z.]+\)}, ""
         )
       end
@@ -56,7 +75,7 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
         elsif !frontmatter_processed
           if !has_source && source
             # Prefer already present source
-            out.puts "source: #{source}"
+            out.puts "source: #{github_edit_url(source)}"
           elsif !has_source
             # Try to determine the source
             outdir_parts = outdir.split("/")
@@ -87,7 +106,7 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
                 source = "https://github.com/openhab/openhab-addons/blob/#{ADDONS_REPO_BRANCH}/bundles/org.openhab.#{addon_type}.#{addon}/README.md"
               end
 
-              out.puts "source: #{source}" if source != ""
+              out.puts "source: #{github_edit_url(source)}" if source != ""
 
               # For sub-bundles, set the "prev" link to the main add-on
               out.puts "prev: ../#{addon.split(".")[0]}/" if addon.include?(".")
@@ -97,12 +116,13 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
             end
           end
 
-          # Add OpenGraph tags
-          out.puts "meta:"
-          out.puts "  - property: og:title"
-          out.puts "    content: \"#{og_title.gsub('"', '\"')}\""
-          out.puts "  - property: og:description"
-          out.puts "    content: #{og_description}"
+          # Add OpenGraph tags (JSON strings are valid YAML scalars, so they are used for quoting)
+          out.puts "head:"
+          { "og:title" => og_title, "og:description" => og_description }.each do |property, content|
+            out.puts "  - - meta"
+            out.puts "    - property: #{property}"
+            out.puts "      content: #{content.strip.to_json}"
+          end
 
           in_frontmatter = false
           frontmatter_processed = true

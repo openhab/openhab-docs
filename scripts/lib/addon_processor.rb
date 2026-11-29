@@ -13,7 +13,7 @@ require "yaml"
 # 3. Strips OSGi package prefixes from bundle names (e.g. org.openhab.binding.) to get add-on IDs.
 # 4. Cleans target directories and recursively copies config, documentation, and image assets.
 # 5. Formats each add-on README: extracts the title, logo, and description; merges Karaf
-#    installation status; generates VuePress YAML frontmatter; and writes the resulting
+#    installation status; generates VitePress YAML frontmatter; and writes the resulting
 #    index.md file.
 #
 # It is called by fetch-external-docs.rb to process and place add-on documentations.
@@ -151,10 +151,11 @@ module AddonProcessor
         "description" => description
       }
 
+      # The website serves images/addons/ as /logos/
       if logo_svg
-        front_matter["logo"] = "images/addons/#{id}.svg"
+        front_matter["logo"] = "/logos/#{id}.svg"
       elsif logo_png
-        front_matter["logo"] = "images/addons/#{id}.png"
+        front_matter["logo"] = "/logos/#{id}.png"
       end
 
       # Find install type from features list

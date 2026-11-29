@@ -298,9 +298,9 @@ It is recommended to use helper libraries where they are available, as they prov
 
 This example is using the [Astro Binding](/addons/bindings/astro) which calculates many values for sun and moon, including sunrise.
 
-:::: tabs
+:::tabs
 
-::: tab UI
+== UI
 
 ![Sunrise Rule Screenshot](./images/rule-sunrise.jpeg)
 
@@ -334,9 +334,7 @@ actions:
     type: core.ItemCommandAction
 ```
 
-:::
-
-::: tab DSL
+== DSL
 
 ```java
 rule "Raise the blinds & adjust temperature on sunrise"
@@ -348,9 +346,7 @@ then
 end
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 ```ruby
 rule "Raise the blinds & adjust temperature on sunrise" do
@@ -362,9 +358,7 @@ rule "Raise the blinds & adjust temperature on sunrise" do
 end
 ```
 
-:::
-
-::: tab JS
+== JS
 
 ```javascript
 const { rules, triggers, items } = require('openhab');
@@ -384,8 +378,6 @@ rules.JSRule({
 
 :::
 
-::::
-
 ### When you leave home, turn off the lights and lower the temperature
 
 Presence detection can be achieved in many ways, this example is not able to cover a mechanism used for presence detection.
@@ -393,9 +385,9 @@ Most presence detection mechanisms control a switch Item with `ON` for present a
 
 Examples for presence detection include the [iCloud Binding](/addons/bindings/icloud/#icloud-rules), [Network Binding](/addons/bindings/network/#presence-detection-configure-target-device), [GPSTracker Binding](/addons/bindings/gpstracker/#distance-channel-and-presence-switch), etc., but you could also use a simple wall switch.
 
-:::: tabs
+:::tabs
 
-::: tab UI
+== UI
 
 ![Leaving Home Screenshot](./images/rule-leaving.jpeg)
 
@@ -425,9 +417,7 @@ actions:
     type: core.ItemCommandAction
 ```
 
-:::
-
-::: tab DSL
+== DSL
 
 ```java
 rule "Turn off the lights & adjust temperature on leaving"
@@ -439,9 +429,7 @@ then
 end
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 ```ruby
 rule "Turn off the lights & adjust temperature on leaving" do
@@ -453,9 +441,7 @@ rule "Turn off the lights & adjust temperature on leaving" do
 end
 ```
 
-:::
-
-::: tab JS
+== JS
 
 ```javascript
 const { rules, triggers, items } = require('openhab');
@@ -475,13 +461,11 @@ rules.JSRule({
 
 :::
 
-::::
-
 ### When you return home, and it is between 1 PM and 6 PM, play your favorite music
 
-:::: tabs
+:::tabs
 
-::: tab UI
+== UI
 
 ![Returning Home Screenshot](./images/rule-arrival.jpeg)
 
@@ -511,9 +495,7 @@ actions:
     type: core.ItemCommandAction
 ```
 
-:::
-
-::: tab DSL
+== DSL
 
 ```java
 rule "Play music on arrival, but only on afternoon" uid = "Music-on-arrival" [ Music ]
@@ -526,9 +508,7 @@ then
 end
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 ```ruby
 rule "Play music on arrival, but only on afternoon" do
@@ -538,9 +518,7 @@ rule "Play music on arrival, but only on afternoon" do
 end
 ```
 
-:::
-
-::: tab JS
+== JS
 
 ```javascript
 const { rules, triggers, items, time } = require('openhab');
@@ -561,13 +539,11 @@ rules.JSRule({
 
 :::
 
-::::
-
 ### Remind you that the window is open for an hour
 
-:::: tabs
+:::tabs
 
-::: tab UI
+== UI
 
 ![Open Window Screenshot](./images/rule-openwindow.jpeg)
 
@@ -614,9 +590,7 @@ actions:
     type: script.ScriptAction
 ```
 
-:::
-
-::: tab DSL
+== DSL
 
 ```java
 rule "Window open reminder"
@@ -629,9 +603,7 @@ then
 end
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 ```ruby
 rule "Window open reminder" do
@@ -643,9 +615,7 @@ rule "Window open reminder" do
 end
 ```
 
-:::
-
-::: tab JS
+== JS
 
 ```javascript
 const { rules, triggers, items, actions } = require('openhab');
@@ -677,17 +647,15 @@ rules.JSRule({
 
 :::
 
-::::
-
 ### A "Scene" rule
 
 This rule example allows you to set multiple Items to a defined state using a single action.
 
 You might know this concept of "Scenes" from Apple HomeKit, Google Home, Philips Hue, etc.
 
-:::: tabs
+:::tabs
 
-::: tab UI
+== UI
 
 ![Scene Screenshot](./images/rule-scene.jpeg)
 
@@ -733,9 +701,7 @@ actions:
     type: core.ItemCommandAction
 ```
 
-:::
-
-::: tab DSL
+== DSL
 
 ```java
 rule "Movie Scene"
@@ -750,9 +716,7 @@ then
 end
 ```
 
-:::
-
-::: tab JRuby
+== JRuby
 
 ```ruby
 rule "Movie Scene" do
@@ -767,9 +731,7 @@ rule "Movie Scene" do
 end
 ```
 
-:::
-
-::: tab JS
+== JS
 
 ```javascript
 const { rules, triggers, items } = require('openhab');
@@ -791,5 +753,3 @@ rules.JSRule({
 ```
 
 :::
-
-::::
