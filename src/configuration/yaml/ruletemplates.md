@@ -20,7 +20,7 @@ The differences are:
 
 - Rule templates, unlike rules, can't link to a template.
 - Rule templates have no `config` section, as they don't have any configuration themselves.
-- Rule templates can contain placeholders (<span v-pre>{{placeholder_name}}</span>) in their module definitions.
+- Rule templates can contain placeholders (<span v-pre>`{{placeholder_name}}`</span>) in their module definitions.
 - Rule templates have an additional section, `configDescriptions`, which defines one parameter definition per placeholder. It defines the name, label, description, type and optionally restrictions and a default value of each placeholder.
 
 The template UID, label and configuration description parameters are a part of the rule template only, all other fields are inherited by the resulting rules.
@@ -128,7 +128,7 @@ Otherwise, generating rules from the rule template will fail.
 ### Modules Sections
 
 The modules sections are identical to those for rules, see the documentation for [triggers](./rules.md#triggers-section), [conditions](./rules.md#conditions-section) and [actions](./rules.md#actions-section).
-The only difference is that the `config` sections can contain placeholders of the form <span v-pre>{{placeholder_name}}</span>.
+The only difference is that the `config` sections can contain placeholders of the form <span v-pre>`{{placeholder_name}}`</span>.
 
 ### Example
 
