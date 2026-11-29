@@ -51,6 +51,3 @@ Content of the second tab.
 ```
 
 A tabs block is closed by the first `:::`, so don't put other containers such as `::: tip` inside a tab.
-
-Vue interpolates `{{ ... }}` everywhere except in code blocks.
-Wrap literal double curly braces in prose or inline code with `<span v-pre>`, e.g. ``<span v-pre>`{{placeholder}}`</span>``.
