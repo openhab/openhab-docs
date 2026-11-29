@@ -33,6 +33,23 @@ rescue Psych::Exception
   line.sub(/\A#{key}:\s*/, "").chomp
 end
 
+# Returns the text of the first level 1 heading outside of code blocks, or nil
+def first_heading(lines)
+  fence = nil
+  lines.each do |line|
+    if (match = line.match(/\A\s*(`{3,}|~{3,})/))
+      if fence.nil?
+        fence = match[1]
+      elsif match[1].start_with?(fence)
+        fence = nil
+      end
+    elsif fence.nil? && line.start_with?("# ")
+      return line.delete_prefix("# ").strip
+    end
+  end
+  nil
+end
+
 # This function converts a "source" file to something looking good in VitePress
 def process_markdown(indir, file, outdir, source, outfile = nil)
   in_frontmatter = false
@@ -51,9 +68,19 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
     return
   end
 
+  lines = input_path.readlines.map { |line| line.sub(/\r\n\z/, "\n") }
+  # Add an empty frontmatter if there is none, so that it is completed below
+  line_offset = 0
+  unless lines.first&.chomp == "---"
+    lines.unshift(+"---\n", +"---\n")
+    line_offset = 2
+  end
+  # Used as OpenGraph title if the frontmatter has no title
+  og_title = first_heading(lines) || og_title
+
   output_path.dirname.mkpath
   output_path.open("w") do |out|
-    input_path.each_line.with_index(1) do |line, line_number|
+    lines.each.with_index(1 - line_offset) do |line, line_number|
       next if line =~ /^layout: documentation/
       next if line =~ /^layout: tutorial/
       next if line =~ /^layout: developers/
