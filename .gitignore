@@ -8,9 +8,6 @@ project.pbxproj
 *.xcscmblueprint
 *.xcuserstate
 
-# Update process
-.external-resources
-
 # IntelliJ
 *.iml
 .idea
@@ -18,14 +15,17 @@ project.pbxproj
 # VS Code
 .vscode
 
-# Built docs
-.prepare-docs-manifest
-.vitepress/addons-sidebar.js
-.vitepress/thing-types.json
-addons
-docs
+# Update process
+/.external-resources
 
-.DS_Store
+# Built docs
+/.prepare-docs-manifest
+/.vitepress/addons-sidebar.js
+/.vitepress/thing-types.json
+/addons
+/docs
 
 # Website clone used by scripts/preview.rb
-.website
+/.website
+
+.DS_Store
