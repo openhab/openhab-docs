@@ -22,6 +22,7 @@ project.pbxproj
 /.prepare-docs-manifest
 /.vitepress/addons-sidebar.js
 /.vitepress/thing-types.json
+/.vitepress/zwave-devices
 /addons
 /docs
 

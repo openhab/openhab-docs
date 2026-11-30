@@ -150,6 +150,25 @@ def main
   end
   puts "  ✔ Processed add-on readme files"
 
+  # The Z-Wave device docs are too many to build as pages, the website serves them as static files for its
+  # ThingDocRenderer instead, so they always match the docs version
+  zwave_devices_dir = File.join(BASE_DIR, ".vitepress/zwave-devices")
+  FileUtils.rm_rf(zwave_devices_dir)
+  zwave_device_docs = Dir.glob(File.join(RESOURCE_FOLDER, "openhab-addons/bundles/org.openhab.binding.zwave/doc/*/*.md"))
+  zwave_device_docs.each do |file|
+    target_dir = File.join(zwave_devices_dir, File.basename(File.dirname(file)))
+    FileUtils.mkdir_p(target_dir)
+    FileUtils.cp(file, target_dir)
+  end
+  puts "  ✔ Copied #{zwave_device_docs.size} Z-Wave device docs"
+
+  # Process the Z-Wave things list in place, which also rewrites its links to the thing viewer
+  zwave_doc_dir = File.join(BASE_DIR, "addons/bindings/zwave/doc")
+  if File.exist?(File.join(zwave_doc_dir, "things.md"))
+    process_markdown(zwave_doc_dir, "things.md", zwave_doc_dir,
+                     "https://github.com/openhab/org.openhab.binding.zwave/blob/main/doc/things.md")
+  end
+
   puts "  Writing add-on sidebar..."
   AddonSidebar.write(File.join(BASE_DIR, "addons"), File.join(BASE_DIR, ".vitepress/addons-sidebar.js"))
 

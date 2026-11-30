@@ -154,7 +154,7 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
       end
 
       # Replace links to generated docs in ZWave's things.md by links to the internal viewer
-      line.gsub!(%r{]\((.*)/(.*)\)}, '](../thing.html?manufacturer=\1&file=\2)') if input_path.fnmatch?("*/zwave/doc/things.md")
+      line.gsub!(%r{\]\(([^():/]+)/([^()/]+)\)}, '](../thing.html?manufacturer=\1&file=\2)') if input_path.fnmatch?("*/zwave/doc/things.md")
 
       # Misc replaces (relative links, remove placeholder interpreted as custom tags)
 
