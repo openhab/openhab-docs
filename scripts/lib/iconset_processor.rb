@@ -13,9 +13,9 @@ module IconsetProcessor
   # - Generate a markdown file with the list of icons and their categories
   # - Copy the icons to the `${dst}/classic/icons` folder.
   #
-  # @param src [Pathname, String] the path to the original iconsets (e.g. ".vuepress/openhab-docs/_addons_iconsets")
+  # @param src [Pathname, String] the path to the original iconsets (e.g. ".external-resources/openhab-webui/bundles")
   # @param dst [Pathname, String] the path to the output directory (e.g. "docs/configuration/iconsets")
-  # @param data [Pathname, String] the path to the CSV data files (e.g. ".vuepress/openhab-docs/_data")
+  # @param data [Pathname, String] the path to the CSV data files (e.g. "classic_iconset_data")
   #
   def self.process_iconset(src:, dst:, data:)
     puts "  Processing Classic iconset..."

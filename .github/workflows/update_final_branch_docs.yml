@@ -47,18 +47,19 @@ jobs:
       - name: Update files in final branch
         working-directory: final-branch
         run: |
-          # Remove existing directories in final branch checkout
-          rm -rf docs images addons scripts .vuepress
+          # Remove existing directories in final branch checkout (.vuepress was renamed to .vitepress)
+          rm -rf docs images addons scripts .vitepress
+          git rm -r -q --ignore-unmatch .vuepress
 
           # Copy updated directories from the main branch workspace
           cp -r ../docs ./
           cp -r ../images ./
           cp -r ../addons ./
           cp -r ../scripts ./
-          cp -r ../.vuepress ./
+          cp -r ../.vitepress ./
 
           # Stage the changes
-          git add docs images addons scripts .vuepress
+          git add docs images addons scripts .vitepress
 
       - name: Commit and push if changed
         id: commit_push

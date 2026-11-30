@@ -20,8 +20,8 @@ project.pbxproj
 
 # Built docs
 .prepare-docs-manifest
-.vuepress/addons-sidebar.js
-.vuepress/thing-types.json
+.vitepress/addons-sidebar.js
+.vitepress/thing-types.json
 addons
 docs
 
