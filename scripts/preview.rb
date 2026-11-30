@@ -25,8 +25,8 @@ WEBSITE_REF = ENV.fetch("OH_WEBSITE_REF", "main")
 MIN_NODE_MAJOR = 24
 
 # Files that trigger a re-sync of the docs when changed in dev mode
-WATCHED = %w[src/**/* images/**/* .vuepress/docs-sidebar.js].freeze
-SIDEBAR = ".vuepress/docs-sidebar.js"
+WATCHED = %w[src/**/* images/**/* .vitepress/docs-sidebar.js].freeze
+SIDEBAR = ".vitepress/docs-sidebar.js"
 POLL_INTERVAL = 1
 
 options = { command: "dev", update: true, serve: true }

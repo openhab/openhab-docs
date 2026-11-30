@@ -125,7 +125,7 @@ def main
   JfrogFetcher.fetch_features_xml(File.join(RESOURCE_FOLDER, "jfrog-files/feature.xml"))
 
   # 3. Generate thing-types JSON
-  ThingTypesProcessor.collect_thing_types(RESOURCE_FOLDER, File.join(BASE_DIR, ".vuepress/thing-types.json"))
+  ThingTypesProcessor.collect_thing_types(RESOURCE_FOLDER, File.join(BASE_DIR, ".vitepress/thing-types.json"))
 
   # 4. Process add-on markdown files
   AddonProcessor.process_all(
@@ -151,7 +151,7 @@ def main
   puts "  ✔ Processed add-on readme files"
 
   puts "  Writing add-on sidebar..."
-  AddonSidebar.write(File.join(BASE_DIR, "addons"), File.join(BASE_DIR, ".vuepress/addons-sidebar.js"))
+  AddonSidebar.write(File.join(BASE_DIR, "addons"), File.join(BASE_DIR, ".vitepress/addons-sidebar.js"))
 
   # 4b. Fetch openhab.d.ts definitions based on JS Scripting POM version
   fetch_openhab_js_types
