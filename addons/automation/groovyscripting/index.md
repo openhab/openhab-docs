@@ -4,9 +4,9 @@ label: Groovy Scripting
 title: Groovy Scripting - Automation
 type: automation
 description: This add-on provides support for [Groovy](https://groovy-lang.org/) 6.0.0 that can be used as a scripting language within automation rules.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.groovyscripting/README.md
 logo: "/logos/groovyscripting.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.groovyscripting/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.groovyscripting/README.md
 head:
   - - meta

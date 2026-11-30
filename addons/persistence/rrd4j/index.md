@@ -4,9 +4,9 @@ label: RRD4J Persistence
 title: RRD4J Persistence - Persistence Services
 type: persistence
 description: The [rrd4j](https://github.com/rrd4j/rrd4j) persistence service is based on a round-robin database.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.rrd4j/README.md
 logo: "/logos/rrd4j.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.rrd4j/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.rrd4j/README.md
 head:
   - - meta

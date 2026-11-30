@@ -18,6 +18,15 @@ require "yaml"
 #
 # It is called by fetch-external-docs.rb to process and place add-on documentations.
 module AddonProcessor
+  # GitHub URLs of the bundle folders of the add-on repositories, the README paths are appended to them
+  ADDONS_SOURCE_URL = "https://github.com/openhab/openhab-addons/blob/main/bundles"
+  WEBUI_SOURCE_URL = "https://github.com/openhab/openhab-webui/blob/main/bundles"
+  # Add-ons maintained in their own repository, which is cloned into the openhab-addons bundles folder
+  SOURCE_OVERRIDES = {
+    "org.openhab.binding.zigbee" => "https://github.com/openhab/org.openhab.binding.zigbee/blob/main/org.openhab.binding.zigbee/README.md",
+    "org.openhab.binding.zwave" => "https://github.com/openhab/org.openhab.binding.zwave/blob/main/README.md"
+  }.freeze
+
   def self.collect_feature_xml(features, xml_path, attrs)
     return unless File.exist?(xml_path)
 
@@ -41,7 +50,7 @@ module AddonProcessor
     features
   end
 
-  def self.process_addon_type(features, dest_addons_dir, images_dir, src_bundles_dir, type, dest_folder_name, suffix, lblremoves, pkgremoves)
+  def self.process_addon_type(features, dest_addons_dir, images_dir, src_bundles_dir, source_url, type, dest_folder_name, suffix, lblremoves, pkgremoves)
     puts "  Processing add-on type: #{type} -> #{dest_folder_name}..."
 
     unless Dir.exist?(src_bundles_dir)
@@ -148,8 +157,12 @@ module AddonProcessor
         "label" => label,
         "title" => "#{label}#{suffix}",
         "type" => type,
-        "description" => description
+        "description" => description,
+        "source" => SOURCE_OVERRIDES.fetch(addon_name) { "#{source_url}/#{addon_name}/#{File.basename(readme_src)}" }
       }
+
+      # Sub-bundles (e.g. bluetooth.airthings) link back to their main add-on
+      front_matter["prev"] = "../#{id.split(".")[0]}/" if id.include?(".")
 
       # The website serves images/addons/ as /logos/
       if logo_svg
@@ -218,17 +231,21 @@ module AddonProcessor
   def self.process_all(distro_features_path, snapshot_features_path, addons_bundles_dir, webui_bundles_dir, dest_addons_dir, images_dir)
     features = collect_features(distro_features_path, snapshot_features_path)
 
-    # Arguments: features, dest_addons_dir, images_dir, src_bundles_dir, type, dest_folder_name, suffix, lblremoves, pkgremoves
-    process_addon_type(features, dest_addons_dir, images_dir, addons_bundles_dir, "automation", "automation", " - Automation", [], ["org.openhab.automation."])
-    process_addon_type(features, dest_addons_dir, images_dir, addons_bundles_dir, "binding", "binding", " - Bindings", [" Binding"], ["org.openhab.binding."])
-    process_addon_type(features, dest_addons_dir, images_dir, addons_bundles_dir, "io", "integration", " - System Integrations", [" Service"], ["org.openhab.io."])
-    process_addon_type(features, dest_addons_dir, images_dir, addons_bundles_dir, "persistence", "persistence", " - Persistence Services", [/\\s*Persistence\\s*$/], ["org.openhab.persistence."])
-    process_addon_type(features, dest_addons_dir, images_dir, addons_bundles_dir, "transform", "transformation", " - Transformation Services", [" Transformation Service"], ["org.openhab.transform."])
-    process_addon_type(features, dest_addons_dir, images_dir, addons_bundles_dir, "voice", "voice", " - Voices", [], ["org.openhab.voice."])
+    # The destination folders are named like the add-on URLs of the website, e.g. /addons/bindings/
+    [
+      ["automation", "automation", " - Automation", [], ["org.openhab.automation."]],
+      ["binding", "bindings", " - Bindings", [" Binding"], ["org.openhab.binding."]],
+      ["io", "integrations", " - System Integrations", [" Service"], ["org.openhab.io."]],
+      ["persistence", "persistence", " - Persistence Services", [/\\s*Persistence\\s*$/], ["org.openhab.persistence."]],
+      ["transform", "transformations", " - Transformation Services", [" Transformation Service"], ["org.openhab.transform."]],
+      ["voice", "voice", " - Voices", [], ["org.openhab.voice."]]
+    ].each do |type, dest_folder_name, suffix, lblremoves, pkgremoves|
+      process_addon_type(features, dest_addons_dir, images_dir, addons_bundles_dir, ADDONS_SOURCE_URL, type, dest_folder_name, suffix, lblremoves, pkgremoves)
+    end
 
     # UI bundles from webui repo
     # Note: Maven POM has excludes for ui-docs: iconset, org.openhab.ui.iconset.classic, cordova, src
     # Here we only process bundles under openhab-webui/bundles containing 'org.openhab.ui.' but excluding iconset.
-    process_addon_type(features, dest_addons_dir, images_dir, webui_bundles_dir, "ui", "ui", " - UIs", [], ["org.openhab.ui."])
+    process_addon_type(features, dest_addons_dir, images_dir, webui_bundles_dir, WEBUI_SOURCE_URL, "ui", "ui", " - UIs", [], ["org.openhab.ui."])
   end
 end

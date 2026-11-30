@@ -4,9 +4,9 @@ label: JavaScript Scripting (Nashorn)
 title: JavaScript Scripting (Nashorn) - Automation
 type: automation
 description: This add-on allows you to use your older ECMAScript 5.1 code on newer Java versions until the code is migrated to ECMAScript 2021+.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.jsscriptingnashorn/README.md
 logo: "/logos/jsscriptingnashorn.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.jsscriptingnashorn/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.jsscriptingnashorn/README.md
 head:
   - - meta

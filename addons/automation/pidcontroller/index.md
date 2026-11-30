@@ -4,9 +4,9 @@ label: PID Controller Automation
 title: PID Controller Automation - Automation
 type: automation
 description: This automation implements a [PID](https://en.wikipedia.org/wiki/PID_controller)-T1 controller for openHAB.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.pidcontroller/README.md
 logo: "/logos/pidcontroller.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.pidcontroller/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.pidcontroller/README.md
 head:
   - - meta

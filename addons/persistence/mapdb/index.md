@@ -4,9 +4,9 @@ label: MapDB Persistence
 title: MapDB Persistence - Persistence Services
 type: persistence
 description: The [MapDB](https://mapdb.org/) persistence service is based on a simple key-value store that only saves the last value.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.mapdb/README.md
 logo: "/logos/mapdb.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.mapdb/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.mapdb/README.md
 head:
   - - meta

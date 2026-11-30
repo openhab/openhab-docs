@@ -4,9 +4,9 @@ label: JRuby Scripting
 title: JRuby Scripting - Automation
 type: automation
 description: This add-on provides Ruby scripting language for automation rules.
+source: https://github.com/openhab/openhab-jruby/blob/main/USAGE.md
 logo: "/logos/jrubyscripting.png"
 install: manual
-source: https://github.com/openhab/openhab-jruby/blob/main/USAGE.md
 edit: https://github.com/openhab/openhab-jruby/edit/main/USAGE.md
 head:
   - - meta

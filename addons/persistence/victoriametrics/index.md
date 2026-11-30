@@ -4,9 +4,9 @@ label: VictoriaMetrics Persistence
 title: VictoriaMetrics Persistence - Persistence Services
 type: persistence
 description: This service allows you to persist and query states using the [VictoriaMetrics](https://victoriametrics.com/) time series database.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.victoriametrics/README.md
 logo: "/logos/victoriametrics.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.victoriametrics/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.victoriametrics/README.md
 head:
   - - meta

@@ -4,9 +4,9 @@ label: TimescaleDB Persistence
 title: TimescaleDB Persistence - Persistence Services
 type: persistence
 description: This service persists and queries openHAB item states using [TimescaleDB](https://www.timescale.com/), a time-series database built on PostgreSQL.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.timescaledb/README.md
 logo: "/logos/timescaledb.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.timescaledb/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.timescaledb/README.md
 head:
   - - meta

@@ -4,9 +4,9 @@ label: Java Persistence API (JPA) Persistence
 title: Java Persistence API (JPA) Persistence - Persistence Services
 type: persistence
 description: This service allows you to persist state updates using an SQL or NoSQL database through the [Java Persistence API](https://en.wikipedia.org/wiki/Java_Persistence_API).
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.jpa/README.md
 logo: "/logos/jpa.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.jpa/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.jpa/README.md
 head:
   - - meta

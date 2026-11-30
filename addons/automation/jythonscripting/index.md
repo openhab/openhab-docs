@@ -4,9 +4,9 @@ label: Jython Scripting
 title: Jython Scripting - Automation
 type: automation
 description: This add-on provides [Jython](https://www.jython.org/) 2.7 that can be used as a scripting language within automation rules and which eliminates the need to download Jython and create `EXTRA_JAVA_OPTS` entries for `bootclasspath`, `python.home` and `python.path`.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.jythonscripting/README.md
 logo: "/logos/jythonscripting.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.jythonscripting/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.jythonscripting/README.md
 head:
   - - meta

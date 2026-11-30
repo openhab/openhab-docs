@@ -4,9 +4,9 @@ label: JDBC Persistence
 title: JDBC Persistence - Persistence Services
 type: persistence
 description: This service writes and reads item states to and from a number of relational database systems that support [Java Database Connectivity (JDBC)](https://en.wikipedia.org/wiki/Java_Database_Connectivity).
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.jdbc/README.md
 logo: "/logos/jdbc.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.jdbc/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.jdbc/README.md
 head:
   - - meta

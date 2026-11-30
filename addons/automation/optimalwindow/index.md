@@ -4,9 +4,9 @@ label: Optimal Window Automation
 title: Optimal Window Automation - Automation
 type: automation
 description: Run devices during the cheapest, cleanest or sunniest period.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.optimalwindow/README.md
 logo: "/logos/optimalwindow.svg"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.automation.optimalwindow/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.automation.optimalwindow/README.md
 head:
   - - meta

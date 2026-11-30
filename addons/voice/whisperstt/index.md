@@ -4,8 +4,8 @@ label: Whisper Speech-to-Text
 title: Whisper Speech-to-Text - Voices
 type: voice
 description: Whisper STT Service uses [whisper.cpp](https://github.com/ggerganov/whisper.cpp) to perform offline speech-to-text in openHAB.
-install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.whisperstt/README.md
+install: manual
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.whisperstt/README.md
 head:
   - - meta

@@ -4,9 +4,9 @@ label: Amazon DynamoDB Persistence
 title: Amazon DynamoDB Persistence - Persistence Services
 type: persistence
 description: This service allows you to persist state updates using the [Amazon DynamoDB](https://aws.amazon.com/dynamodb/) database.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.dynamodb/README.md
 logo: "/logos/dynamodb.png"
 install: manual
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.persistence.dynamodb/README.md
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.persistence.dynamodb/README.md
 head:
   - - meta

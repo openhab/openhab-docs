@@ -4,8 +4,8 @@ label: Pico Text-to-Speech
 title: Pico Text-to-Speech - Voices
 type: voice
 description: The Pico Text-to-Speech (TTS) service uses the TTS binary from SVOX for producing spoken text.
-install: manual
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.voice.picotts/README.md
+install: manual
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.voice.picotts/README.md
 head:
   - - meta
