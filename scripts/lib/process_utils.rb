@@ -179,11 +179,6 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
       log_replace.call("<activeState>", '\<activeState\>')
       log_replace.call("<passiveState>", '\<passiveState\>')
       log_replace.call("(?<!`)<dimension>(?!`)", '\<dimension\>')
-      # line = line.gsub("<TransformProgram>", '\<TransformProgram\>')  # fixed in source
-      # line = line.gsub("<FlahshbriefingDeviceID>", "`<FlahshbriefingDeviceID>`") if file =~ /amazonechocontrol/ # already fixed in source - also misspelling fixed
-      # line = line.gsub("<SerialNumber>", "&lt;SerialNumber&gt;") if file =~ /airvisualnode/ # already fixed in source
-      # line = line.gsub("<version>", "&lt;version&gt;") if file =~ /caldav/ # binding no longer exists
-      # replace.call("by <step>", "by `<step>`") if file =~ /ipx8001/ # binding no longer exists
       log_replace.call("'<package name>:<widget ID>'", "`<package name>:<widget ID>`") if input_path_str =~ /lametrictime/
       log_replace.call("<mac address of bridge>", "`<mac address of bridge>`") if input_path_str =~ /milight/
       log_replace.call("<mac>", "`<mac>`") if input_path_str =~ /milight/
