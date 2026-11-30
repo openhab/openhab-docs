@@ -97,12 +97,20 @@ module AddonProcessor
       %w[doc cfg images icons].each do |sub_dir|
         source_sub = File.join(addon_path, sub_dir)
         if id == "zwave" && sub_dir == "doc"
-          zwave_things_md = File.join(source_sub, "thing.md")
+          zwave_things_md = File.join(source_sub, "things.md")
           if File.exist?(zwave_things_md)
             target_doc_dir = File.join(target_dir, "doc")
             FileUtils.mkdir_p(target_doc_dir)
-            FileUtils.cp(zwave_things_md, File.join(target_doc_dir, "thing.md"))
+            FileUtils.cp(zwave_things_md, File.join(target_doc_dir, "things.md"))
           end
+          # The page renders the device docs, which are copied to .vitepress/zwave-devices by fetch-external-content.rb
+          File.write(File.join(target_dir, "thing.md"), <<~MD)
+            ---
+            title: Z-Wave Thing
+            ---
+
+            <ThingDocRenderer />
+          MD
           next
         end
         FileUtils.cp_r(source_sub, target_dir) if Dir.exist?(source_sub)
