@@ -1,4 +1,2 @@
-addons-*
-public/logos
-tmp
-dist
+addons-sidebar.js
+thing-types.json

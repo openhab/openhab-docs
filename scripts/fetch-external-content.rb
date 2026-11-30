@@ -6,6 +6,7 @@ require "csv"
 require_relative "lib/repo_manager"
 require_relative "lib/jfrog_fetcher"
 require_relative "lib/addon_processor"
+require_relative "lib/addon_sidebar"
 require_relative "lib/thing_types_processor"
 require_relative "lib/process_utils"
 require_relative "lib/iconset_processor"
@@ -148,6 +149,9 @@ def main
     File.delete(temp_readme)
   end
   puts "  ✔ Processed add-on readme files"
+
+  puts "  Writing add-on sidebar..."
+  AddonSidebar.write(File.join(BASE_DIR, "addons"), File.join(BASE_DIR, ".vuepress/addons-sidebar.js"))
 
   # 4b. Fetch openhab.d.ts definitions based on JS Scripting POM version
   fetch_openhab_js_types

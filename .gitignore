@@ -20,7 +20,6 @@ project.pbxproj
 
 # Built docs
 .prepare-docs-manifest
-.vuepress/thing-types.json
 /addons
 /docs
 

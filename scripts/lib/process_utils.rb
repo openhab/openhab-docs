@@ -7,8 +7,6 @@ require "uri"
 require "json"
 require "yaml"
 
-ADDONS_REPO_BRANCH = "main"
-
 def verbose(message)
   puts message if $verbose
 end
@@ -108,50 +106,8 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
           if has_source
             put_edit_url(out, existing_source)
           elsif source
-            # Prefer already present source
             out.puts "source: #{source}"
             put_edit_url(out, source)
-          else
-            # Try to determine the source
-            outdir_parts = outdir.split("/")
-            addons_idx = outdir_parts.index("addons")
-            if addons_idx
-              outdir_parts = outdir_parts[addons_idx..-1]
-            end
-            outdir_parts[1] = "binding" if outdir_parts[1] == "bindings"
-            outdir_parts[1] = "transform" if outdir_parts[1] == "transformations"
-            outdir_parts[1] = "io" if outdir_parts[1] == "integrations"
-            outdir_parts[1] = "persistence" if outdir_parts[1] == "persistences"
-            outdir_parts[1] = "voice" if outdir_parts[1] == "voices"
-            outdir_parts[1] = "ui" if outdir_parts[1] == "uis"
-            if outdir_parts[0] == "addons"
-              addon_type = outdir_parts[1]
-              addon = outdir_parts[2]
-              source = ""
-              if addon_type == "ui"
-                puts "    (add-on type is ui)"
-                source = "https://github.com/openhab/openhab-webui/blob/#{ADDONS_REPO_BRANCH}/bundles/org.openhab.ui.#{addon}/README.md"
-              elsif addon == "zigbee"
-                puts "    (add-on is zigbee)"
-                source = "https://github.com/openhab/org.openhab.binding.zigbee/blob/#{ADDONS_REPO_BRANCH}/org.openhab.binding.zigbee/README.md"
-              elsif addon == "zwave" && input_path_str !~ /things/
-                puts "    (add-on is zwave)"
-                source = "https://github.com/openhab/org.openhab.binding.zwave/blob/#{ADDONS_REPO_BRANCH}/README.md"
-              elsif input_path_str !~ /things/
-                source = "https://github.com/openhab/openhab-addons/blob/#{ADDONS_REPO_BRANCH}/bundles/org.openhab.#{addon_type}.#{addon}/README.md"
-              end
-
-              if source != ""
-                out.puts "source: #{source}"
-                put_edit_url(out, source)
-              end
-
-              # For sub-bundles, set the "prev" link to the main add-on
-              out.puts "prev: ../#{addon.split(".")[0]}/" if addon.include?(".")
-
-              # Prev link to the main binding doc for zwave/doc/things.md
-              out.puts "prev: ../" if addon == "zwave" && outdir.end_with?("/doc") && input_path.basename.to_s == "things.md"
-            end
           end
 
           # Add OpenGraph tags (JSON strings are valid YAML scalars, so they are used for quoting)
