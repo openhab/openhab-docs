@@ -20,11 +20,12 @@ project.pbxproj
 
 # Built docs
 .prepare-docs-manifest
+.vuepress/addons-sidebar.js
 .vuepress/thing-types.json
-/addons
-/docs
+addons
+docs
 
 .DS_Store
 
 # Website clone used by scripts/preview.rb
-/.website
+.website
