@@ -3,7 +3,6 @@ layout: documentation
 title: ZHS03 - ZWave
 ---
 
-{% include base.html %}
 
 # ZHS03 Wall Controller
 This describes the Z-Wave device *ZHS03*, manufactured by *Pixela Corporation* with the thing type UID of ```pixela_schwzhs03_00_000```.

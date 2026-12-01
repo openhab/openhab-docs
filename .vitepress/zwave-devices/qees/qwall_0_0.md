@@ -3,7 +3,6 @@ layout: documentation
 title: Wall - ZWave
 ---
 
-{% include base.html %}
 
 # Wall Wall mountable mini 4 button remote
 This describes the Z-Wave device *Wall*, manufactured by *Qees* with the thing type UID of ```qees_qwall_00_000```.

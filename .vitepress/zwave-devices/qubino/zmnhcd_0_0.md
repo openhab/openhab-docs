@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHCD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHCD Flush Shutter
 This describes the Z-Wave device *ZMNHCD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhcd_00_000```.

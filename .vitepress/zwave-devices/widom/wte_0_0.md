@@ -3,7 +3,6 @@ layout: documentation
 title: WTE - ZWave
 ---
 
-{% include base.html %}
 
 # WTE Widom Smart Dimmer
 This describes the Z-Wave device *WTE*, manufactured by *wiDom* with the thing type UID of ```widom_wte_00_000```.

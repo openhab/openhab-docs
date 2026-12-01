@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Pro 3 - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Pro 3 A DIN rail mountable 3-channel smart switch with potential-free contacts
 This describes the Z-Wave device *Wave Pro 3*, manufactured by *Shelly* with the thing type UID of ```shelly_wavepro3_00_000```.

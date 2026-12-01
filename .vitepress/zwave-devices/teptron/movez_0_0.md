@@ -3,7 +3,6 @@ layout: documentation
 title: MoveZ - ZWave
 ---
 
-{% include base.html %}
 
 # MoveZ ZWave Blind Controllers
 This describes the Z-Wave device *MoveZ*, manufactured by *Teptron AB* with the thing type UID of ```teptron_movez_00_000```.

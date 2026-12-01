@@ -3,7 +3,6 @@ layout: documentation
 title: FF-ZWAVE5-ECO - ZWave
 ---
 
-{% include base.html %}
 
 # FF-ZWAVE5-ECO Firefighter Audio Detector
 This describes the Z-Wave device *FF-ZWAVE5-ECO*, manufactured by *Ecolink* with the thing type UID of ```eco_firefighter5_00_000```.

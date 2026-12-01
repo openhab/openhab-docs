@@ -3,7 +3,6 @@ layout: documentation
 title: WSS-4E-ZW - ZWave
 ---
 
-{% include base.html %}
 
 # WSS-4E-ZW Smart Scenario Switch
 This describes the Z-Wave device *WSS-4E-ZW*, manufactured by *Climax Technology, Ltd.* with the thing type UID of ```climax_wss4ezw_00_000```.

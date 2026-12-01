@@ -3,7 +3,6 @@ layout: documentation
 title: NZW31 - ZWave
 ---
 
-{% include base.html %}
 
 # NZW31 In-wall Dimming Switch
 This describes the Z-Wave device *NZW31*, manufactured by *NIE Technology* with the thing type UID of ```nietech_dimmer_00_000```.

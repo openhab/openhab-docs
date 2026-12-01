@@ -3,7 +3,6 @@ layout: documentation
 title: SmartPower - ZWave
 ---
 
-{% include base.html %}
 
 # SmartPower RAone SmartPower
 This describes the Z-Wave device *SmartPower*, manufactured by *INNOVUS* with the thing type UID of ```innovus_smartpower_00_000```.

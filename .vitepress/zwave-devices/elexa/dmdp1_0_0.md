@@ -3,7 +3,6 @@ layout: documentation
 title: DMDP1 - ZWave
 ---
 
-{% include base.html %}
 
 # DMDP1 Dome Window and Door Sensor Pro
 This describes the Z-Wave device *DMDP1*, manufactured by *Elexa Consumer Products Inc.* with the thing type UID of ```elexa_dmdp1_00_000```.

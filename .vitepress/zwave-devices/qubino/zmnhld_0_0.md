@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHLD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHLD Flush PWM Thermostat
 This describes the Z-Wave device *ZMNHLD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhld_00_000```.

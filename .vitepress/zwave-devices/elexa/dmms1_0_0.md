@@ -3,7 +3,6 @@ layout: documentation
 title: DMMS1 - ZWave
 ---
 
-{% include base.html %}
 
 # DMMS1 Dome Z-Wave Plus Motion Detector with Light Sensor and Flexible Magnetic Mount
 This describes the Z-Wave device *DMMS1*, manufactured by *Elexa Consumer Products Inc.* with the thing type UID of ```elexa_dmms1_00_000```.

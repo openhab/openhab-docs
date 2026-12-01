@@ -3,7 +3,6 @@ layout: documentation
 title: MotionSwitch LED - ZWave
 ---
 
-{% include base.html %}
 
 # MotionSwitch LED Infrared motion detector with orientation light
 This describes the Z-Wave device *MotionSwitch LED*, manufactured by *Steinel* with the thing type UID of ```steinel_motionswitchled_00_000```.

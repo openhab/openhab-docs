@@ -3,7 +3,6 @@ layout: documentation
 title: Fan4-Control - ZWave
 ---
 
-{% include base.html %}
 
 # Fan4-Control Fan Coil Thermostat (4-pipe)
 This describes the Z-Wave device *Fan4-Control*, manufactured by *[Fibargroup](http://www.fibaro.com/)* with the thing type UID of ```fibaro_fan4control_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZME_TIO_3S - ZWave
 ---
 
-{% include base.html %}
 
 # ZME\_TIO\_3S TION 3S Ventilator
 This describes the Z-Wave device *ZME_TIO_3S*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_zmetio3s_00_000```.

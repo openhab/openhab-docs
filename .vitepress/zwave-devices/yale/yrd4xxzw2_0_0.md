@@ -3,7 +3,6 @@ layout: documentation
 title: YRD4XX-ZW2 - ZWave
 ---
 
-{% include base.html %}
 
 # YRD4XX-ZW2 Yale 2nd Generation Assure Deadbolt
 This describes the Z-Wave device *YRD4XX-ZW2*, manufactured by *ASSA ABLOY* with the thing type UID of ```yale_yrd4xxzw2_00_000```.

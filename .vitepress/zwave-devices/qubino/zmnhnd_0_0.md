@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHND - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHND Flush 1D relay
 This describes the Z-Wave device *ZMNHND*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhnd_00_000```.

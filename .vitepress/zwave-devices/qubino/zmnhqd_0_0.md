@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHQD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHQD Qubino LUXY Smart Light
 This describes the Z-Wave device *ZMNHQD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhqd_00_000```.

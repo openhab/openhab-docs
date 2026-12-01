@@ -3,7 +3,6 @@ layout: documentation
 title: WWDZWE - ZWave
 ---
 
-{% include base.html %}
 
 # WWDZWE Water Sensor
 This describes the Z-Wave device *WWDZWE*, manufactured by *Ubitech* with the thing type UID of ```ubitech_wwdzwe_00_000```.

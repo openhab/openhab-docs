@@ -3,7 +3,6 @@ layout: documentation
 title: Yale Smart Door Lock Z-Wave Module - ZWave
 ---
 
-{% include base.html %}
 
 # Yale Smart Door Lock Z-Wave Module The Yale Smart Door Lock Z-Wave module allows you to control your Yale Connected Smart Door Lock from anywhere in the world when linked to a leading Z
 This describes the Z-Wave device *Yale Smart Door Lock Z-Wave Module*, manufactured by *ASSA ABLOY* with the thing type UID of ```yale_zwavemodule_00_000```.

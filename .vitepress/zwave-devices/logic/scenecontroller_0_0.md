@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit Z-Scene Controller - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit Z-Scene Controller Push button 6-gang
 This describes the Z-Wave device *Heatit Z-Scene Controller*, manufactured by *[Logic Group](http://www.logic-group.com)* with the thing type UID of ```logic_scenecontroller_00_000```.

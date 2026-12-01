@@ -3,7 +3,6 @@ layout: documentation
 title: iPlugDim - ZWave
 ---
 
-{% include base.html %}
 
 # iPlugDim Wall Plug with dimming function
 This describes the Z-Wave device *iPlugDim*, manufactured by *Wintop* with the thing type UID of ```wintop_iplugdim_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: GWPN6 - ZWave
 ---
 
-{% include base.html %}
 
 # GWPN6 Multi-socket PowerNode (6-plug)
 This describes the Z-Wave device *GWPN6*, manufactured by *GreenWave Reality Inc.* with the thing type UID of ```greenwave_gwpn6_00_000```.

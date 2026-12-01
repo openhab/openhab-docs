@@ -3,7 +3,6 @@ layout: documentation
 title: TILTZWAVE5 - ZWave
 ---
 
-{% include base.html %}
 
 # TILTZWAVE5 Z-Wave Plus Garage Door Tilt Sensor
 This describes the Z-Wave device *TILTZWAVE5*, manufactured by *Ecolink* with the thing type UID of ```eco_tiltzwave5_00_000```.

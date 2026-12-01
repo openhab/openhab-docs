@@ -3,7 +3,6 @@ layout: documentation
 title: SOS/Remote Control - ZWave
 ---
 
-{% include base.html %}
 
 # SOS/Remote Control Z-Wave Remote for Scene selection and SOS button
 This describes the Z-Wave device *SOS/Remote Control*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_sosremote_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: EZRS - ZWave
 ---
 
-{% include base.html %}
 
 # EZRS Mobilus Tubular Motor
 This describes the Z-Wave device *EZRS*, manufactured by *MOBILUS MOTOR Spólka z o.o.* with the thing type UID of ```mobilus_m35ezrs_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: GoControl GC-TBZ48 - ZWave
 ---
 
-{% include base.html %}
 
 # GoControl GC-TBZ48 Z-Wave Plus Thermostat
 This describes the Z-Wave device *GoControl GC-TBZ48*, manufactured by *Linear Corp* with the thing type UID of ```linear_gctbz48_00_000```.

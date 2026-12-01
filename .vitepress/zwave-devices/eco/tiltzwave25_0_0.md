@@ -3,7 +3,6 @@ layout: documentation
 title: TILT-ZWAVE2.5-ECO - ZWave
 ---
 
-{% include base.html %}
 
 # TILT-ZWAVE2.5-ECO Z-wave Plus Gold Plated Reliability Garage Door Tilt Sensor
 This describes the Z-Wave device *TILT-ZWAVE2.5-ECO*, manufactured by *Ecolink* with the thing type UID of ```eco_tiltzwave25_00_000```.

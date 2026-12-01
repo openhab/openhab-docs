@@ -3,7 +3,6 @@ layout: documentation
 title: VRCS2 - ZWave
 ---
 
-{% include base.html %}
 
 # VRCS2 Vizia RF + 2-Button Scene Controller with Switches
 This describes the Z-Wave device *VRCS2*, manufactured by *Leviton* with the thing type UID of ```leviton_vrcs2_00_000```.

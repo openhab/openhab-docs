@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-DS01Z - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-DS01Z Door/Window Sensor
 This describes the Z-Wave device *NAS-DS01Z*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_nasds01z_00_000```.

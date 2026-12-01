@@ -3,7 +3,6 @@ layout: documentation
 title: Vitrum III EU Dimmer - ZWave
 ---
 
-{% include base.html %}
 
 # Vitrum III EU Dimmer
 This describes the Z-Wave device *Vitrum III EU Dimmer*, manufactured by *VDA* with the thing type UID of ```vda_dimmer3_00_000```.

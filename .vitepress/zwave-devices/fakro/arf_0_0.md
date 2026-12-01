@@ -3,7 +3,6 @@ layout: documentation
 title: ARF - ZWave
 ---
 
-{% include base.html %}
 
 # ARF Roller blind module
 This describes the Z-Wave device *ARF*, manufactured by *Fakro* with the thing type UID of ```fakro_arf_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: TRV-1ZW - ZWave
 ---
 
-{% include base.html %}
 
 # TRV-1ZW Thermostatic Radiator Valve
 This describes the Z-Wave device *TRV-1ZW*, manufactured by *Climax Technology, Ltd.* with the thing type UID of ```climax_trv1zw_00_000```.

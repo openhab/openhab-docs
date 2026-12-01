@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit Z-HAN2 - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit Z-HAN2 Z-Wave HAN sensor for AMS meters (smart meters).
 This describes the Z-Wave device *Heatit Z-HAN2*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_heatitzhan2_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: P1-dongle - ZWave
 ---
 
-{% include base.html %}
 
 # P1-dongle P1-dongle
 This describes the Z-Wave device *P1-dongle*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_p1dongle_00_000```.

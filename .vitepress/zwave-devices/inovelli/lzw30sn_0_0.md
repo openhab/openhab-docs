@@ -3,7 +3,6 @@ layout: documentation
 title: LZW30-SN - ZWave
 ---
 
-{% include base.html %}
 
 # LZW30-SN Red Series On/Off switch
 This describes the Z-Wave device *LZW30-SN*, manufactured by *Inovelli* with the thing type UID of ```inovelli_lzw30sn_00_000```.

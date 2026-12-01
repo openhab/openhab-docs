@@ -3,7 +3,6 @@ layout: documentation
 title: PlugInSwitch - ZWave
 ---
 
-{% include base.html %}
 
 # PlugInSwitch PlugIn Switch with power monitoring
 This describes the Z-Wave device *PlugInSwitch*, manufactured by *Wintop* with the thing type UID of ```wintop_dhsitswpdhs_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZWN-SC7 - ZWave
 ---
 
-{% include base.html %}
 
 # ZWN-SC7 Scene Controller
 This describes the Z-Wave device *ZWN-SC7*, manufactured by *Wenzhou MTLC Electric Appliances Co.,Ltd.* with the thing type UID of ```enerwave_zwnsc7_00_000```.

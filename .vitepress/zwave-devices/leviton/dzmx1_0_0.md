@@ -3,7 +3,6 @@ layout: documentation
 title: DZMX1 - ZWave
 ---
 
-{% include base.html %}
 
 # DZMX1 Scene Capable Push On/Off
 This describes the Z-Wave device *DZMX1*, manufactured by *Leviton* with the thing type UID of ```leviton_dzmx1_00_000```.

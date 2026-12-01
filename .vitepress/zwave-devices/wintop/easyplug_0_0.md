@@ -3,7 +3,6 @@ layout: documentation
 title: EasyPlug - ZWave
 ---
 
-{% include base.html %}
 
 # EasyPlug Wall Plug
 This describes the Z-Wave device *EasyPlug*, manufactured by *Wintop* with the thing type UID of ```wintop_easyplug_00_000```.

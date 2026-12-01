@@ -3,7 +3,6 @@ layout: documentation
 title: ARZ Solar - ZWave
 ---
 
-{% include base.html %}
 
 # ARZ Solar Roller Shutter
 This describes the Z-Wave device *ARZ Solar*, manufactured by *Fakro* with the thing type UID of ```fakro_arzsolar_00_000```.

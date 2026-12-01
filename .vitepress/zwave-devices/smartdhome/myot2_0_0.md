@@ -3,7 +3,6 @@ layout: documentation
 title: MYOT2 - ZWave
 ---
 
-{% include base.html %}
 
 # MYOT2 OpenTherm Interfaces for boiler
 This describes the Z-Wave device *MYOT2*, manufactured by *SmartDHOME* with the thing type UID of ```smartdhome_myot2_00_000```.

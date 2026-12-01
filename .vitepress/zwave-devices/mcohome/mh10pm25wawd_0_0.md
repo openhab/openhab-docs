@@ -3,7 +3,6 @@ layout: documentation
 title: MH10-PM2.5-WA/WD - ZWave
 ---
 
-{% include base.html %}
 
 # MH10-PM2.5-WA/WD PM2.5 Monitor (Zwave Plus)
 This describes the Z-Wave device *MH10-PM2.5-WA/WD*, manufactured by *[McoHome Technology Co., Ltd](http://www.mcohome.com/)* with the thing type UID of ```mcohome_mh10pm25wawd_00_000```.

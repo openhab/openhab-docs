@@ -3,7 +3,6 @@ layout: documentation
 title: FGWREU-111 - ZWave
 ---
 
-{% include base.html %}
 
 # FGWREU-111 Fibaro Walli Roller Shutter
 This describes the Z-Wave device *FGWREU-111*, manufactured by *[Fibargroup](http://www.fibaro.com/)* with the thing type UID of ```fibaro_fgwreu111_00_000```.

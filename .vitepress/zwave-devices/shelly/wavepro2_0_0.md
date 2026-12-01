@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Pro 2 - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Pro 2 A DIN rail mountable 2-channel smart switch with potential-free contacts
 This describes the Z-Wave device *Wave Pro 2*, manufactured by *Shelly* with the thing type UID of ```shelly_wavepro2_00_000```.

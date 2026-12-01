@@ -3,7 +3,6 @@ layout: documentation
 title: NeoMotion - ZWave
 ---
 
-{% include base.html %}
 
 # NeoMotion Motion Sensor
 This describes the Z-Wave device *NeoMotion*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_neomotion_00_000```.

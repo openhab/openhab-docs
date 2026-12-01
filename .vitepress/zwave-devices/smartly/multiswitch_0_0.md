@@ -3,7 +3,6 @@ layout: documentation
 title: FMS01 - ZWave
 ---
 
-{% include base.html %}
 
 # FMS01 Multifunction Switch
 This describes the Z-Wave device *FMS01*, manufactured by *Smartly AS* with the thing type UID of ```smartly_multiswitch_00_000```.

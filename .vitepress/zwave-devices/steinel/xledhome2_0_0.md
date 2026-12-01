@@ -3,7 +3,6 @@ layout: documentation
 title: XLED Home 2 - ZWave
 ---
 
-{% include base.html %}
 
 # XLED Home 2 PIR sensor with relay and light
 This describes the Z-Wave device *XLED Home 2*, manufactured by *Steinel* with the thing type UID of ```steinel_xledhome2_00_000```.

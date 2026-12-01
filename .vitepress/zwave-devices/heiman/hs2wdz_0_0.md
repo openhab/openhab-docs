@@ -3,7 +3,6 @@ layout: documentation
 title: HS2WD-Z - ZWave
 ---
 
-{% include base.html %}
 
 # HS2WD-Z Smart Siren
 This describes the Z-Wave device *HS2WD-Z*, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_hs2wdz_00_000```.

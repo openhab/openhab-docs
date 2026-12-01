@@ -3,7 +3,6 @@ layout: documentation
 title: 2Gen Motion - ZWave
 ---
 
-{% include base.html %}
 
 # 2Gen Motion 2nd Gen Motion Sensor
 This describes the Z-Wave device *2Gen Motion*, manufactured by *Ring* with the thing type UID of ```ring_2genmotion_00_000```.

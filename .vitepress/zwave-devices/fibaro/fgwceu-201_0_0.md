@@ -3,7 +3,6 @@ layout: documentation
 title: FGWCEU-201 - ZWave
 ---
 
-{% include base.html %}
 
 # FGWCEU-201 FIBARO Walli Double Wall Mounted Remote Controller
 This describes the Z-Wave device *FGWCEU-201*, manufactured by *[Fibargroup](http://www.fibaro.com/)* with the thing type UID of ```fibaro_fgwceu-201_00_000```.

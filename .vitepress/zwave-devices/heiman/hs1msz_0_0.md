@@ -3,7 +3,6 @@ layout: documentation
 title: HS1MS-Z - ZWave
 ---
 
-{% include base.html %}
 
 # HS1MS-Z Smart Motion Sensor
 This describes the Z-Wave device *HS1MS-Z*, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_hs1msz_00_000```.

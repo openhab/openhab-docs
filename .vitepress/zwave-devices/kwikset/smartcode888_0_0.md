@@ -3,7 +3,6 @@ layout: documentation
 title: SmartCode 888 - ZWave
 ---
 
-{% include base.html %}
 
 # SmartCode 888 Touchpad Electronic Deadbolt
 This describes the Z-Wave device *SmartCode 888*, manufactured by *[Black & Decker](http://www.kwikset.com/)* with the thing type UID of ```kwikset_smartcode888_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: Forest Shuttle - ZWave
 ---
 
-{% include base.html %}
 
 # Forest Shuttle Curtain rail motor controller
 This describes the Z-Wave device *Forest Shuttle*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_motorcontroller_00_000```.

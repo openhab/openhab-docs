@@ -3,7 +3,6 @@ layout: documentation
 title: HE-ZW-SW-5A-1 - ZWave
 ---
 
-{% include base.html %}
 
 # HE-ZW-SW-5A-1 5 Way Switch old
 This describes the Z-Wave device *HE-ZW-SW-5A-1*, manufactured by *Heltun* with the thing type UID of ```heltun_hezwsw5a1_00_000```.

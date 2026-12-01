@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit Z-Water2 - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit Z-Water2 Heatit Z-Water2 is a DIN-rail regulator for controlling waterbased heating systems. The module clips right onto a DIN-rail and allows you to control y
 This describes the Z-Wave device *Heatit Z-Water2*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_heatitzwater2_00_000```.

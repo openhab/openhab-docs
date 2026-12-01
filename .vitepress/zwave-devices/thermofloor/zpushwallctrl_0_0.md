@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit Z-Push Wall Controller - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit Z-Push Wall Controller Wall Mounted Switch
 This describes the Z-Wave device *Heatit Z-Push Wall Controller*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_zpushwallctrl_00_000```.

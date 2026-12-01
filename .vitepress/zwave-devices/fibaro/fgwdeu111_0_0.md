@@ -3,7 +3,6 @@ layout: documentation
 title: FGWDEU - ZWave
 ---
 
-{% include base.html %}
 
 # FGWDEU Fibaro Walli Dimmer
 This describes the Z-Wave device *FGWDEU*, manufactured by *[Fibargroup](http://www.fibaro.com/)* with the thing type UID of ```fibaro_fgwdeu111_00_000```.

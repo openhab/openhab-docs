@@ -3,7 +3,6 @@ layout: documentation
 title: LDM32 - ZWave
 ---
 
-{% include base.html %}
 
 # LDM32 MK Honeywell Astral 2 Load Wall Dimmer - LDM32UC
 This describes the Z-Wave device *LDM32*, manufactured by *Novar Electrical Devices and Systems (EDS)* with the thing type UID of ```novar_ldm32uc_00_000```.

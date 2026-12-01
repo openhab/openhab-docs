@@ -3,7 +3,6 @@ layout: documentation
 title: RF96PIRBMS - ZWave
 ---
 
-{% include base.html %}
 
 # RF96PIRBMS Motion Sensor
 This describes the Z-Wave device *RF96PIRBMS*, manufactured by *Cooper Wiring Devices* with the thing type UID of ```cooper_rf96pirbms_00_000```.

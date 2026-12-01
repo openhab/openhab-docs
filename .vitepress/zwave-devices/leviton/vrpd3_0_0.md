@@ -3,7 +3,6 @@ layout: documentation
 title: VRPD3 - ZWave
 ---
 
-{% include base.html %}
 
 # VRPD3 Scene Capable Plug-in Dimmer
 This describes the Z-Wave device *VRPD3*, manufactured by *Leviton* with the thing type UID of ```leviton_vrpd3_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZRTSI-VNODE - ZWave
 ---
 
-{% include base.html %}
 
 # ZRTSI-VNODE Z-Wave to RTS Interface Virtual Node
 This describes the Z-Wave device *ZRTSI-VNODE*, manufactured by *[Somfy](http://www.somfy.com/)* with the thing type UID of ```somfy_zrtsivnode_00_000```.

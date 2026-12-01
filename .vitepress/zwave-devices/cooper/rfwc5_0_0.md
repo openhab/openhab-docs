@@ -3,7 +3,6 @@ layout: documentation
 title: RFWC5 - ZWave
 ---
 
-{% include base.html %}
 
 # RFWC5 5-Scene Keypad
 This describes the Z-Wave device *RFWC5*, manufactured by *Cooper Wiring Devices* with the thing type UID of ```cooper_rfwc5_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: VRPA1 - ZWave
 ---
 
-{% include base.html %}
 
 # VRPA1 Vizia RF + Scene Capable Plug-in Module
 This describes the Z-Wave device *VRPA1*, manufactured by *Leviton* with the thing type UID of ```leviton_vrpa1_00_000```.

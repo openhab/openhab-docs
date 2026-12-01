@@ -3,7 +3,6 @@ layout: documentation
 title: 0131 - ZWave
 ---
 
-{% include base.html %}
 
 # 0131 Door/Window Sensor
 This describes the Z-Wave device *0131*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_zipds01z_03_080```.

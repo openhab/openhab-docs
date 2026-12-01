@@ -3,7 +3,6 @@ layout: documentation
 title: AZAI6ZWxXXX - ZWave
 ---
 
-{% include base.html %}
 
 # AZAI6ZWxXXX Aidoo AC Controller
 This describes the Z-Wave device *AZAI6ZWxXXX*, manufactured by *Airzone* with the thing type UID of ```airzone_azai6zw_00_000```.

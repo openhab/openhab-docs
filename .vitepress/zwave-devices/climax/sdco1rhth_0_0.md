@@ -3,7 +3,6 @@ layout: documentation
 title: SDCO-1-RhTH-ZW-SC-OTA - ZWave
 ---
 
-{% include base.html %}
 
 # SDCO-1-RhTH-ZW-SC-OTA Smoke and Carbon Monocide Detector
 This describes the Z-Wave device *SDCO-1-RhTH-ZW-SC-OTA*, manufactured by *Climax Technology, Ltd.* with the thing type UID of ```climax_sdco1rhth_00_000```.

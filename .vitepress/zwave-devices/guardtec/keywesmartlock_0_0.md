@@ -3,7 +3,6 @@ layout: documentation
 title: KeyWe Smart lock  - ZWave
 ---
 
-{% include base.html %}
 
 # KeyWe Smart lock Smart lock GKW-2000D
 This describes the Z-Wave device *KeyWe Smart lock *, manufactured by *Guardtec* with the thing type UID of ```guardtec_keywesmartlock_00_000```.

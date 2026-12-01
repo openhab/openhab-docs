@@ -3,7 +3,6 @@ layout: documentation
 title: IB2.0 - ZWave
 ---
 
-{% include base.html %}
 
 # IB2.0 Window Blind Controller
 This describes the Z-Wave device *IB2.0*, manufactured by *HAB Home Intelligence, LLC* with the thing type UID of ```habhome_iblindsib20_00_000```.

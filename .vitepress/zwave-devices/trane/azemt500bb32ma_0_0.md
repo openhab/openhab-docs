@@ -3,7 +3,6 @@ layout: documentation
 title: AZEMT500BB32MA - ZWave
 ---
 
-{% include base.html %}
 
 # AZEMT500BB32MA American Standard Z-Wave Programmable Thermostat
 This describes the Z-Wave device *AZEMT500BB32MA*, manufactured by *Trane Corporation* with the thing type UID of ```trane_azemt500bb32ma_00_000```.

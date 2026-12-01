@@ -3,7 +3,6 @@ layout: documentation
 title: DZPD3 - ZWave
 ---
 
-{% include base.html %}
 
 # DZPD3 Lamp Module
 This describes the Z-Wave device *DZPD3*, manufactured by *Leviton* with the thing type UID of ```leviton_dzpd3_00_000```.

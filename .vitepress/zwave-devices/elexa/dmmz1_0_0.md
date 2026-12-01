@@ -3,7 +3,6 @@ layout: documentation
 title: DMMZ1 - ZWave
 ---
 
-{% include base.html %}
 
 # DMMZ1 Dome Battery powered Z-Wave Plus enabled mousetrap
 This describes the Z-Wave device *DMMZ1*, manufactured by *Elexa Consumer Products Inc.* with the thing type UID of ```elexa_dmmz1_00_000```.

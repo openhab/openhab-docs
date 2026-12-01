@@ -3,7 +3,6 @@ layout: documentation
 title: Wave 1PM Mini - ZWave
 ---
 
-{% include base.html %}
 
 # Wave 1PM Mini Z-Wave small form factor smart switch with power management
 This describes the Z-Wave device *Wave 1PM Mini*, manufactured by *Shelly* with the thing type UID of ```shelly_wave1pmmini_00_000```.

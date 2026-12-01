@@ -3,7 +3,6 @@ layout: documentation
 title: RGBWE27ZW - ZWave
 ---
 
-{% include base.html %}
 
 # RGBWE27ZW RGBW bulb
 This describes the Z-Wave device *RGBWE27ZW*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_rgbwe27zw_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: HM-HS1CA - ZWave
 ---
 
-{% include base.html %}
 
 # HM-HS1CA CO Sensor with acoustic alarm
 This describes the Z-Wave device *HM-HS1CA*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_hmhs1ca_00_000```.

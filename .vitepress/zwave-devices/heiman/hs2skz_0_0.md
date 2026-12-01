@@ -3,7 +3,6 @@ layout: documentation
 title: HS2SK-Z - ZWave
 ---
 
-{% include base.html %}
 
 # HS2SK-Z Smart Metering Plug
 This describes the Z-Wave device *HS2SK-Z*, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_hs2skz_00_000```.

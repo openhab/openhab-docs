@@ -3,7 +3,6 @@ layout: documentation
 title: ph-pse02 - ZWave
 ---
 
-{% include base.html %}
 
 # ph-pse02 Multisound indoor siren
 This describes the Z-Wave device *ph-pse02*, manufactured by *Devolo* with the thing type UID of ```devolo_phpse02_00_000```.

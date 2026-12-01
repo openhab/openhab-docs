@@ -3,7 +3,6 @@ layout: documentation
 title: Z-Push Button 4 (FH) - ZWave
 ---
 
-{% include base.html %}
 
 # Z-Push Button 4 (FH) Wall Mounted Switch
 This describes the Z-Wave device *Z-Push Button 4 (FH)*, manufactured by *Future Home AS* with the thing type UID of ```futurehome_hizpushbtn4fh_00_000```.

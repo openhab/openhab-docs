@@ -3,7 +3,6 @@ layout: documentation
 title: Shuttle S/L - ZWave
 ---
 
-{% include base.html %}
 
 # Shuttle S/L Drapery hardware
 This describes the Z-Wave device *Shuttle S/L*, manufactured by *Forest Group Nederland B.V* with the thing type UID of ```forest_shuttlesl_00_000```.

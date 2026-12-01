@@ -3,7 +3,6 @@ layout: documentation
 title: LRM-AS - ZWave
 ---
 
-{% include base.html %}
 
 # LRM-AS Wall Mounted Dimmer
 This describes the Z-Wave device *LRM-AS*, manufactured by *Evolve* with the thing type UID of ```evolve_lrmas_00_000```.

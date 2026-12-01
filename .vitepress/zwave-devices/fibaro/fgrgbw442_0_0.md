@@ -3,7 +3,6 @@ layout: documentation
 title: FGRGBW-442 - ZWave
 ---
 
-{% include base.html %}
 
 # FGRGBW-442 RGBW CONTROLLER 2
 This describes the Z-Wave device *FGRGBW-442*, manufactured by *[Fibargroup](http://www.fibaro.com/)* with the thing type UID of ```fibaro_fgrgbw442_00_000```.

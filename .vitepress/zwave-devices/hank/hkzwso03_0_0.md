@@ -3,7 +3,6 @@ layout: documentation
 title: HKZW_SO03 - ZWave
 ---
 
-{% include base.html %}
 
 # HKZW_SO03 Smart Plug
 This describes the Z-Wave device *HKZW_SO03*, manufactured by *[Hank](http://www.hank-tech.com/)* with the thing type UID of ```hank_hkzwso03_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHXD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHXD Qubino 3-Phase Smart Meter
 This describes the Z-Wave device *ZMNHXD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhxd_00_000```.

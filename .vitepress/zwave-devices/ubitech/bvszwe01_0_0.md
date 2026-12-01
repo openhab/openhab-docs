@@ -3,7 +3,6 @@ layout: documentation
 title: BVSZWE01 - ZWave
 ---
 
-{% include base.html %}
 
 # BVSZWE01 Ball Valve Servo
 This describes the Z-Wave device *BVSZWE01*, manufactured by *Ubitech* with the thing type UID of ```ubitech_bvszwe01_00_000```.

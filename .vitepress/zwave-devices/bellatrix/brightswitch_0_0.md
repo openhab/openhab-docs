@@ -3,7 +3,6 @@ layout: documentation
 title: BrightSwitch - ZWave
 ---
 
-{% include base.html %}
 
 # BrightSwitch Touch screen wall switch
 This describes the Z-Wave device *BrightSwitch*, manufactured by *Bellatrix Systems, Inc.* with the thing type UID of ```bellatrix_brightswitch_00_000```.

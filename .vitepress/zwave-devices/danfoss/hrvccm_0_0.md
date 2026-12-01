@@ -3,7 +3,6 @@ layout: documentation
 title: HRVCCM - ZWave
 ---
 
-{% include base.html %}
 
 # HRVCCM Air CCM
 This describes the Z-Wave device *HRVCCM*, manufactured by *Danfoss* with the thing type UID of ```danfoss_hrvccm_00_000```.

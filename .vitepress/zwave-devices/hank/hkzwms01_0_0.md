@@ -3,7 +3,6 @@ layout: documentation
 title: HKZW_MS01 - ZWave
 ---
 
-{% include base.html %}
 
 # HKZW_MS01 Multisensor
 This describes the Z-Wave device *HKZW_MS01*, manufactured by *[Hank](http://www.hank-tech.com/)* with the thing type UID of ```hank_hkzwms01_00_000```.

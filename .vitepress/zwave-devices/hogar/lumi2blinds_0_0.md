@@ -3,7 +3,6 @@ layout: documentation
 title: Lumi 2 Blinds ZWave Switch - ZWave
 ---
 
-{% include base.html %}
 
 # Lumi 2 Blinds ZWave Switch Lumi 2 blinds ZWave Controller with 4*Up/Down buttons
 This describes the Z-Wave device *Lumi 2 Blinds ZWave Switch*, manufactured by *[Hogar Controls](http://hogarcontrols.com/)* with the thing type UID of ```hogar_lumi2blinds_00_000```.

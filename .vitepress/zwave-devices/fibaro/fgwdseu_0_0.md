@@ -3,7 +3,6 @@ layout: documentation
 title: FGWDSEU-221 - ZWave
 ---
 
-{% include base.html %}
 
 # FGWDSEU-221 FIBARO Walli Double Switch
 This describes the Z-Wave device *FGWDSEU-221*, manufactured by *[Fibargroup](http://www.fibaro.com/)* with the thing type UID of ```fibaro_fgwdseu_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: VRCZ4 - ZWave
 ---
 
-{% include base.html %}
 
 # VRCZ4 4 zone controller
 This describes the Z-Wave device *VRCZ4*, manufactured by *Leviton* with the thing type UID of ```leviton_vrcz4_00_000```.

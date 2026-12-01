@@ -3,7 +3,6 @@ layout: documentation
 title: DMWS1 - ZWave
 ---
 
-{% include base.html %}
 
 # DMWS1 Dome Leak Sensor
 This describes the Z-Wave device *DMWS1*, manufactured by *Elexa Consumer Products Inc.* with the thing type UID of ```elexa_dmws1_00_000```.

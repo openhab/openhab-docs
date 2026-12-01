@@ -3,7 +3,6 @@ layout: documentation
 title: Vitrum Satellite IV - ZWave
 ---
 
-{% include base.html %}
 
 # Vitrum Satellite IV Vitrum touch switch satellite 4 buttons
 This describes the Z-Wave device *Vitrum Satellite IV*, manufactured by *VDA* with the thing type UID of ```vda_satelliteiv_00_000```.

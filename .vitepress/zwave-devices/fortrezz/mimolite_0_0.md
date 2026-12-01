@@ -3,7 +3,6 @@ layout: documentation
 title: MIMOlite - ZWave
 ---
 
-{% include base.html %}
 
 # MIMOlite Digital or Analog Voltage input and/or Dry Contact Relay
 This describes the Z-Wave device *MIMOlite*, manufactured by *FortrezZ LLC* with the thing type UID of ```fortrezz_mimolite_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: VZW31-SN - ZWave
 ---
 
-{% include base.html %}
 
 # VZW31-SN Red Series 2-1 Switch
 This describes the Z-Wave device *VZW31-SN*, manufactured by *Inovelli* with the thing type UID of ```inovelli_vzw31sn_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: TLS-ZWAVE5 - ZWave
 ---
 
-{% include base.html %}
 
 # TLS-ZWAVE5 Automated Light Switch
 This describes the Z-Wave device *TLS-ZWAVE5*, manufactured by *Ecolink* with the thing type UID of ```eco_tlszwave5_00_000```.

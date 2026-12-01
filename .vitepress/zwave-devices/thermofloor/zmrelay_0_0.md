@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit ZM Relay - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit ZM Relay Single Relay 16A
 This describes the Z-Wave device *Heatit ZM Relay*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_zmrelay_00_000```.

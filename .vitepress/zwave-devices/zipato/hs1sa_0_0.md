@@ -3,7 +3,6 @@ layout: documentation
 title: HS1SA - ZWave
 ---
 
-{% include base.html %}
 
 # HS1SA Smoke Detector
 This describes the Z-Wave device *HS1SA*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_hs1sa_00_000```.

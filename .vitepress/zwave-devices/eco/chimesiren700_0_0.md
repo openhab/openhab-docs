@@ -3,7 +3,6 @@ layout: documentation
 title: ISZW7-ECO - ZWave
 ---
 
-{% include base.html %}
 
 # ISZW7-ECO Z-Wave 700 Chime + Siren
 This describes the Z-Wave device *ISZW7-ECO*, manufactured by *Ecolink* with the thing type UID of ```eco_chimesiren700_00_000```.

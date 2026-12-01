@@ -3,7 +3,6 @@ layout: documentation
 title: powerSwitch - ZWave
 ---
 
-{% include base.html %}
 
 # powerSwitch Power Switch EU
 This describes the Z-Wave device *powerSwitch*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_powerswitch_00_000```.

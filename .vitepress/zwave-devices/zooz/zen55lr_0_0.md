@@ -3,7 +3,6 @@ layout: documentation
 title: ZEN55 LR - ZWave
 ---
 
-{% include base.html %}
 
 # ZEN55 LR DC Signal Sensor (Smoke and CO Detector Bridge)
 This describes the Z-Wave device *ZEN55 LR*, manufactured by *[Zooz](http://www.getzooz.com/)* with the thing type UID of ```zooz_zen55lr_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: MATRIX ZBA7140 - ZWave
 ---
 
-{% include base.html %}
 
 # MATRIX ZBA7140 Matrix ZBA7140
 This describes the Z-Wave device *MATRIX ZBA7140*, manufactured by *[Logic Group](http://www.logic-group.com)* with the thing type UID of ```logic_matrixzba7140_00_000```.

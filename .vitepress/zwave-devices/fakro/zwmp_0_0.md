@@ -3,7 +3,6 @@ layout: documentation
 title: ZWMP - ZWave
 ---
 
-{% include base.html %}
 
 # ZWMP Weather Module
 This describes the Z-Wave device *ZWMP*, manufactured by *Fakro* with the thing type UID of ```fakro_zwmp_00_000```.

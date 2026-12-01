@@ -3,7 +3,6 @@ layout: documentation
 title: ZME_KFOB-S - ZWave
 ---
 
-{% include base.html %}
 
 # ZME_KFOB-S Secure 4 Button Key Chain Controller
 This describes the Z-Wave device *ZME_KFOB-S*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_zmekfobs_00_000```.

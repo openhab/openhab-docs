@@ -3,7 +3,6 @@ layout: documentation
 title: DTHERMZ5 - ZWave
 ---
 
-{% include base.html %}
 
 # DTHERMZ5 Z-Wave room sensor
 This describes the Z-Wave device *DTHERMZ5*, manufactured by *Danfoss* with the thing type UID of ```danfoss_dthermz5_00_000```.

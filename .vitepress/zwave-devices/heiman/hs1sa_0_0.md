@@ -3,7 +3,6 @@ layout: documentation
 title: HS1SA/3SA - ZWave
 ---
 
-{% include base.html %}
 
 # HS1SA/3SA Smart Smoke Detector
 This describes the Z-Wave device *HS1SA/3SA*, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_hs1sa_00_000```.

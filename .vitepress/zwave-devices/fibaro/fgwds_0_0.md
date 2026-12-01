@@ -3,7 +3,6 @@ layout: documentation
 title: FGWDS - ZWave
 ---
 
-{% include base.html %}
 
 # FGWDS Fibaro Walli Single Switch
 This describes the Z-Wave device *FGWDS*, manufactured by *[Fibargroup](http://www.fibaro.com/)* with the thing type UID of ```fibaro_fgwds_00_000```.

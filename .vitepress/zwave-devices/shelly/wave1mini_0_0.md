@@ -3,7 +3,6 @@ layout: documentation
 title: Wave 1 Mini - ZWave
 ---
 
-{% include base.html %}
 
 # Wave 1 Mini A secure, energy-efficient Z-Wave smart switch
 This describes the Z-Wave device *Wave 1 Mini*, manufactured by *Shelly* with the thing type UID of ```shelly_wave1mini_00_000```.

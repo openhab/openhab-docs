@@ -3,7 +3,6 @@ layout: documentation
 title: DX1CG-Z - ZWave
 ---
 
-{% include base.html %}
 
 # DX1CG-Z CH4 Gas Sensor
 This describes the Z-Wave device *DX1CG-Z*, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_dx1cgz_00_000```.

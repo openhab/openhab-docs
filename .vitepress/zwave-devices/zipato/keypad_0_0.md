@@ -3,7 +3,6 @@ layout: documentation
 title: MINI KEYPAD RFID - ZWave
 ---
 
-{% include base.html %}
 
 # MINI KEYPAD RFID Keypad with alarm activation rfid tag
 This describes the Z-Wave device *MINI KEYPAD RFID*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_keypad_00_000```.

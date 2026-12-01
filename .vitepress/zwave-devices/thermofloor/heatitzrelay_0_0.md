@@ -3,7 +3,6 @@ layout: documentation
 title: HEATIT Z-RELAY - ZWave
 ---
 
-{% include base.html %}
 
 # HEATIT Z-RELAY Multipurpose relay
 This describes the Z-Wave device *HEATIT Z-RELAY*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_heatitzrelay_00_000```.

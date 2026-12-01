@@ -3,7 +3,6 @@ layout: documentation
 title: Z-Smoke Detector - ZWave
 ---
 
-{% include base.html %}
 
 # Z-Smoke Detector Smoke, temperature and motion detector
 This describes the Z-Wave device *Z-Smoke Detector*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_zsmoke_00_000```.

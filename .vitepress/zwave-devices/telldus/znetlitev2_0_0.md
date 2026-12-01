@@ -3,7 +3,6 @@ layout: documentation
 title: ZNet Lite v2 - ZWave
 ---
 
-{% include base.html %}
 
 # ZNet Lite v2 TellStick Z-wave Controller
 This describes the Z-Wave device *ZNet Lite v2*, manufactured by *[Telldus Technologies AB](http://www.telldus.com/)* with the thing type UID of ```telldus_znetlitev2_00_000```.

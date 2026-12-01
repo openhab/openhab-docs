@@ -3,7 +3,6 @@ layout: documentation
 title: ZW6HD - ZWave
 ---
 
-{% include base.html %}
 
 # ZW6HD Scene Capable Dimmer
 This describes the Z-Wave device *ZW6HD*, manufactured by *Leviton* with the thing type UID of ```leviton_zw6hddimer_00_000```.

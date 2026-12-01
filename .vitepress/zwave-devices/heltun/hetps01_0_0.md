@@ -3,7 +3,6 @@ layout: documentation
 title: HE-TPS01 - ZWave
 ---
 
-{% include base.html %}
 
 # HE-TPS01 Touch Panel Switch One Button
 This describes the Z-Wave device *HE-TPS01*, manufactured by *Heltun* with the thing type UID of ```heltun_hetps01_00_000```.

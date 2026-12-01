@@ -3,7 +3,6 @@ layout: documentation
 title: iLock - ZWave
 ---
 
-{% include base.html %}
 
 # iLock Smart lock
 This describes the Z-Wave device *iLock*, manufactured by *Shenzhen iSurpass Technology Co. ,Ltd* with the thing type UID of ```isurpass_ilock_00_000```.

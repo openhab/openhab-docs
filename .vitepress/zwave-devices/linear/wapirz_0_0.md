@@ -3,7 +3,6 @@ layout: documentation
 title: WAPIRZ-1 - ZWave
 ---
 
-{% include base.html %}
 
 # WAPIRZ-1 PIR Motion Detector
 This describes the Z-Wave device *WAPIRZ-1*, manufactured by *Linear Corp* with the thing type UID of ```linear_wapirz_00_000```.

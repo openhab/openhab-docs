@@ -3,7 +3,6 @@ layout: documentation
 title: Smoke Detector - ZWave
 ---
 
-{% include base.html %}
 
 # Smoke Detector Carbon monoxide detector, smoke detector
 This describes the Z-Wave device *Smoke Detector*, manufactured by *Shenzhen iSurpass Technology Co. ,Ltd* with the thing type UID of ```isurpass_smokedetector_00_000```.

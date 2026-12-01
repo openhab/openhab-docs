@@ -3,7 +3,6 @@ layout: documentation
 title: HEATIT Z-TEMP3 - ZWave
 ---
 
-{% include base.html %}
 
 # HEATIT Z-TEMP3 Waterbased heating thermostat
 This describes the Z-Wave device *HEATIT Z-TEMP3*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_heatitz-temp3_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: DHS-WIN-BLW-DHS - ZWave
 ---
 
-{% include base.html %}
 
 # DHS-WIN-BLW-DHS Blind controller
 This describes the Z-Wave device *DHS-WIN-BLW-DHS*, manufactured by *Wintop* with the thing type UID of ```wintop_dhswinblwdhs_00_000```.

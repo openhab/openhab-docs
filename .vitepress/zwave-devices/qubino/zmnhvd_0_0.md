@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHVD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHVD Flush Dimmer 0-10V
 This describes the Z-Wave device *ZMNHVD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhvd_00_000```.

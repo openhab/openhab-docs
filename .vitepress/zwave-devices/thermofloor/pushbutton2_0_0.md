@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit Z-Push Button 2 - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit Z-Push Button 2 Wall Mounted Switch
 This describes the Z-Wave device *Heatit Z-Push Button 2*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_pushbutton2_00_000```.

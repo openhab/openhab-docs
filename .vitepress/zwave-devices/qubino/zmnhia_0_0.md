@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHIA - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHIA Flush on/off thermostat
 This describes the Z-Wave device *ZMNHIA*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhia_00_000```.

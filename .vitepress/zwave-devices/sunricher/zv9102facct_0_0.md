@@ -3,7 +3,6 @@ layout: documentation
 title: ZV9102FA-CCT - ZWave
 ---
 
-{% include base.html %}
 
 # ZV9102FA-CCT Z-wave CCT LED controller
 This describes the Z-Wave device *ZV9102FA-CCT*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_zv9102facct_00_000```.

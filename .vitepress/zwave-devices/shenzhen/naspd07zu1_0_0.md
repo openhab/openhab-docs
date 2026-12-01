@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-PD07Z1U - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-PD07Z1U NEO Coolcam PIR 5 in 1
 This describes the Z-Wave device *NAS-PD07Z1U*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_naspd07zu1_00_000```.

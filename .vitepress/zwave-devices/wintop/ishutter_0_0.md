@@ -3,7 +3,6 @@ layout: documentation
 title: iShutter - ZWave
 ---
 
-{% include base.html %}
 
 # iShutter iShutter
 This describes the Z-Wave device *iShutter*, manufactured by *Wintop* with the thing type UID of ```wintop_ishutter_00_000```.

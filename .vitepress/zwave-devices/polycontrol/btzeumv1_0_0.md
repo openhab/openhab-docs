@@ -3,7 +3,6 @@ layout: documentation
 title: BTZEUMV1 - ZWave
 ---
 
-{% include base.html %}
 
 # BTZEUMV1 Danalock Universal Module V1
 This describes the Z-Wave device *BTZEUMV1*, manufactured by *[Poly-control](https://www.danalock.com/)* with the thing type UID of ```polycontrol_btzeumv1_00_000```.

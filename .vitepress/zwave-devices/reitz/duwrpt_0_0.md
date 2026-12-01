@@ -3,7 +3,6 @@ layout: documentation
 title: DUW_RPT - ZWave
 ---
 
-{% include base.html %}
 
 # DUW_RPT Düwi Repeater
 This describes the Z-Wave device *DUW_RPT*, manufactured by *Reitz-Group.de* with the thing type UID of ```reitz_duwrpt_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNKID - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNKID Flush OnOff Thermostat 2
 This describes the Z-Wave device *ZMNKID*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_onoffthermo2_00_000```.

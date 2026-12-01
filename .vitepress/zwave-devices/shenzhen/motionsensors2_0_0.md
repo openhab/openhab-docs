@@ -3,7 +3,6 @@ layout: documentation
 title: Motion sensor S2 - ZWave
 ---
 
-{% include base.html %}
 
 # Motion sensor S2 Motion, Temperature & Light Sensor NAS_PD02Z
 This describes the Z-Wave device *Motion sensor S2*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_motionsensors2_00_000```.

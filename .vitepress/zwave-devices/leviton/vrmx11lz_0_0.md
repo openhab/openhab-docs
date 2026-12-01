@@ -3,7 +3,6 @@ layout: documentation
 title: VRMX1 - ZWave
 ---
 
-{% include base.html %}
 
 # VRMX1 Scene Capable Push On/Off Dimmer
 This describes the Z-Wave device *VRMX1*, manufactured by *Leviton* with the thing type UID of ```leviton_vrmx11lz_00_000```.

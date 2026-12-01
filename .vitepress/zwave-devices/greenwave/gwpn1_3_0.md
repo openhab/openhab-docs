@@ -3,7 +3,6 @@ layout: documentation
 title: GWPN1 - ZWave
 ---
 
-{% include base.html %}
 
 # GWPN1 Single-socket PowerNode
 This describes the Z-Wave device *GWPN1*, manufactured by *GreenWave Reality Inc.* with the thing type UID of ```greenwave_gwpn1_03_000```.

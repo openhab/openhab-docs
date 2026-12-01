@@ -3,7 +3,6 @@ layout: documentation
 title: VRCS1 - ZWave
 ---
 
-{% include base.html %}
 
 # VRCS1 1-Scene Controller
 This describes the Z-Wave device *VRCS1*, manufactured by *Leviton* with the thing type UID of ```leviton_vrcs1_00_000```.

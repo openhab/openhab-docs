@@ -3,7 +3,6 @@ layout: documentation
 title: HE-HLS01 - ZWave
 ---
 
-{% include base.html %}
 
 # HE-HLS01 High Load Switch
 This describes the Z-Wave device *HE-HLS01*, manufactured by *Heltun* with the thing type UID of ```heltun_he-hls01_00_000```.

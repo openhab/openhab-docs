@@ -3,7 +3,6 @@ layout: documentation
 title: WADWAZ-1 - ZWave
 ---
 
-{% include base.html %}
 
 # WADWAZ-1 Door/Windows Sensor
 This describes the Z-Wave device *WADWAZ-1*, manufactured by *Linear Corp* with the thing type UID of ```linear_wadwaz1_00_000```.

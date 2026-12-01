@@ -3,7 +3,6 @@ layout: documentation
 title: Spirit - ZWave
 ---
 
-{% include base.html %}
 
 # Spirit Thermostatic Valve
 This describes the Z-Wave device *Spirit*, manufactured by *Eurotronics* with the thing type UID of ```eurotronic_spirit_00_000```.

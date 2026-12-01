@@ -3,7 +3,6 @@ layout: documentation
 title: ZDS-UD10 - ZWave
 ---
 
-{% include base.html %}
 
 # ZDS-UD10 Dimming Switch Module
 This describes the Z-Wave device *ZDS-UD10*, manufactured by *Airline Mechanical Co., Ltd.* with the thing type UID of ```amc_zdsud10_00_000```.

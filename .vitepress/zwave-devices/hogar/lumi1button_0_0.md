@@ -3,7 +3,6 @@ layout: documentation
 title: Lumi 1 button ZWave - ZWave
 ---
 
-{% include base.html %}
 
 # Lumi 1 button ZWave Z-Wave Switch with 1 on/off light switches
 This describes the Z-Wave device *Lumi 1 button ZWave*, manufactured by *[Hogar Controls](http://hogarcontrols.com/)* with the thing type UID of ```hogar_lumi1button_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZW4008 / GE39348 - ZWave
 ---
 
-{% include base.html %}
 
 # ZW4008 / GE39348 UltraPro 39348/ZW4008 In Wall Switch
 This describes the Z-Wave device *ZW4008 / GE39348*, manufactured by *Jasco Products* with the thing type UID of ```ge_ultrapro39348_00_000```.

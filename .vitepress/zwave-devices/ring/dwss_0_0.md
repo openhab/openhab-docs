@@ -3,7 +3,6 @@ layout: documentation
 title: DW-SS  - ZWave
 ---
 
-{% include base.html %}
 
 # DW-SS Door/Window Contact
 This describes the Z-Wave device *DW-SS *, manufactured by *Ring* with the thing type UID of ```ring_dwss_00_000```.

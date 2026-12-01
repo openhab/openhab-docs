@@ -3,7 +3,6 @@ layout: documentation
 title: DTLS2-ZWAVE5 - ZWave
 ---
 
-{% include base.html %}
 
 # DTLS2-ZWAVE5 Z-Wave Plus Smart Switch Dual Toggle
 This describes the Z-Wave device *DTLS2-ZWAVE5*, manufactured by *Ecolink* with the thing type UID of ```eco_dtls2-zwave5_00_000```.

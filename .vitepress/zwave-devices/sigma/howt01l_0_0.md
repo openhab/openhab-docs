@@ -3,7 +3,6 @@ layout: documentation
 title: HOWT01L - ZWave
 ---
 
-{% include base.html %}
 
 # HOWT01L Dewenwils Z-wave Smart Timer Box
 This describes the Z-Wave device *HOWT01L*, manufactured by *Sigma Designs (Former Zensys)* with the thing type UID of ```sigma_howt01l_00_000```.

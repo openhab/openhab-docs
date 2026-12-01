@@ -3,7 +3,6 @@ layout: documentation
 title: Wave i4 DC - ZWave
 ---
 
-{% include base.html %}
 
 # Wave i4 DC The Device is a 4-digital inputs module (5 - 24 V DC) that controls other devices within the Z-Wave network.
 This describes the Z-Wave device *Wave i4 DC*, manufactured by *Shelly* with the thing type UID of ```shelly_wavei4dc_00_000```.

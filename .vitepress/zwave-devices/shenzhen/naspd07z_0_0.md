@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-PD07Z - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-PD07Z Neo Cam Five in One
 This describes the Z-Wave device *NAS-PD07Z*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_naspd07z_00_000```.

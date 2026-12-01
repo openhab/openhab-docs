@@ -3,7 +3,6 @@ layout: documentation
 title: Zerodim - ZWave
 ---
 
-{% include base.html %}
 
 # Zerodim Q-light / Q-Light Zerodim
 This describes the Z-Wave device *Zerodim*, manufactured by *AcTEC (Fuzhou) Electronics Co., Ltd.* with the thing type UID of ```actec_zerodim_00_000```.

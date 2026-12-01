@@ -3,7 +3,6 @@ layout: documentation
 title: Z-Weather - ZWave
 ---
 
-{% include base.html %}
 
 # Z-Weather Z-Wave weather interface
 This describes the Z-Wave device *Z-Weather*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_zweather_00_000```.

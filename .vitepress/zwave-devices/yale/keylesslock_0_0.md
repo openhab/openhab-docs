@@ -3,7 +3,6 @@ layout: documentation
 title: Keyless Connected Smart Door Lock - ZWave
 ---
 
-{% include base.html %}
 
 # Keyless Connected Smart Door Lock Smart door lock with z-wave module.
 This describes the Z-Wave device *Keyless Connected Smart Door Lock*, manufactured by *ASSA ABLOY* with the thing type UID of ```yale_keylesslock_00_000```.

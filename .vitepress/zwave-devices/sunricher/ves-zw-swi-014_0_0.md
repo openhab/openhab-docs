@@ -3,7 +3,6 @@ layout: documentation
 title: VES-ZW-SWI-014 - ZWave
 ---
 
-{% include base.html %}
 
 # VES-ZW-SWI-014 Vesternet Z-Wave 2 Channel Switch
 This describes the Z-Wave device *VES-ZW-SWI-014*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_ves-zw-swi-014_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: HA-ZW-5SE - ZWave
 ---
 
-{% include base.html %}
 
 # HA-ZW-5SE Door/Window Sensor
 This describes the Z-Wave device *HA-ZW-5SE*, manufactured by *Ameta International* with the thing type UID of ```ameta_hazw5se_00_000```.

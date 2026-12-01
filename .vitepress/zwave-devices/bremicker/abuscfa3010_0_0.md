@@ -3,7 +3,6 @@ layout: documentation
 title: CFA3010 - ZWave
 ---
 
-{% include base.html %}
 
 # CFA3010 Z-Wave controlled door lock
 This describes the Z-Wave device *CFA3010*, manufactured by *ABUS August Bremicker Söhne KG* with the thing type UID of ```bremicker_abuscfa3010_00_000```.

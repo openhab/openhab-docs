@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit_ZM_dimmer_250W - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit\_ZM\_dimmer\_250W Heatit\_ZM\_dimmer\_250W
 This describes the Z-Wave device *Heatit_ZM_dimmer_250W*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_zmdimInwall_00_000```.

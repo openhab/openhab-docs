@@ -3,7 +3,6 @@ layout: documentation
 title: PRL-1ZW - ZWave
 ---
 
-{% include base.html %}
 
 # PRL-1ZW Z-Wave Relay (PRL-1ZW)
 This describes the Z-Wave device *PRL-1ZW*, manufactured by *Climax Technology, Ltd.* with the thing type UID of ```climax_PRL-1ZW_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: FIBEFGS-213 - ZWave
 ---
 
-{% include base.html %}
 
 # FIBEFGS-213 FIBARO Single Relais Switch
 This describes the Z-Wave device *FIBEFGS-213*, manufactured by *MegaChips* with the thing type UID of ```megachips_fibefgs213mega_00_000```.

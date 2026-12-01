@@ -3,7 +3,6 @@ layout: documentation
 title: GWPN5 - ZWave
 ---
 
-{% include base.html %}
 
 # GWPN5 Multi-socket PowerNode (5-plug)
 This describes the Z-Wave device *GWPN5*, manufactured by *GreenWave Reality Inc.* with the thing type UID of ```greenwave_gwpn5_00_000```.

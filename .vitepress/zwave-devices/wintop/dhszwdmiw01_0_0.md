@@ -3,7 +3,6 @@ layout: documentation
 title: DHSZWDMIW01 - ZWave
 ---
 
-{% include base.html %}
 
 # DHSZWDMIW01 DHS Z-Wave Micro Dimmer
 This describes the Z-Wave device *DHSZWDMIW01*, manufactured by *Wintop* with the thing type UID of ```wintop_dhszwdmiw01_00_000```.

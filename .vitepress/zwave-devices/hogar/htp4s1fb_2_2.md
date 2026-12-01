@@ -3,7 +3,6 @@ layout: documentation
 title: HTP-4S1-FB - ZWave
 ---
 
-{% include base.html %}
 
 # HTP-4S1-FB Four Touch Panel and Power Socket
 This describes the Z-Wave device *HTP-4S1-FB*, manufactured by *[Hogar Controls](http://hogarcontrols.com/)* with the thing type UID of ```hogar_htp4s1fb_02_002```.

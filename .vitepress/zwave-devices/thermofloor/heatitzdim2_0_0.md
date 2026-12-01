@@ -3,7 +3,6 @@ layout: documentation
 title: HEATIT Z-DIM2 250W - ZWave
 ---
 
-{% include base.html %}
 
 # HEATIT Z-DIM2 250W Heatit Z-Dim2 is a Z-Wave rotary dimmer for many different types of light fixtures.
 This describes the Z-Wave device *HEATIT Z-DIM2 250W*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_heatitzdim2_00_000```.

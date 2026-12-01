@@ -3,7 +3,6 @@ layout: documentation
 title: VEGGPLUG - ZWave
 ---
 
-{% include base.html %}
 
 # VEGGPLUG NAMRON Smart Plug
 This describes the Z-Wave device *VEGGPLUG*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_veggplug_00_000```.

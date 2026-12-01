@@ -3,7 +3,6 @@ layout: documentation
 title: HE-ZW-THERM-FL2 - ZWave
 ---
 
-{% include base.html %}
 
 # HE-ZW-THERM-FL2 Wall Heating Thermostat
 This describes the Z-Wave device *HE-ZW-THERM-FL2*, manufactured by *Heltun* with the thing type UID of ```heltun_hezwthermfl2_00_000```.

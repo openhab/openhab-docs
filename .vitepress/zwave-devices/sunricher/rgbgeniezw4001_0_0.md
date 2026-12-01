@@ -3,7 +3,6 @@ layout: documentation
 title: ZW4001 - ZWave
 ---
 
-{% include base.html %}
 
 # ZW4001 In-Wall Dimmer
 This describes the Z-Wave device *ZW4001*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_rgbgeniezw4001_00_000```.

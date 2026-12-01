@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-WR01ZE - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-WR01ZE Wall Plug Switch
 This describes the Z-Wave device *NAS-WR01ZE*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_powerplug_00_000```.

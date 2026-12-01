@@ -3,7 +3,6 @@ layout: documentation
 title: ZWN-RSM2 - ZWave
 ---
 
-{% include base.html %}
 
 # ZWN-RSM2 Smart Dual Relay Switch Module
 This describes the Z-Wave device *ZWN-RSM2*, manufactured by *Wenzhou MTLC Electric Appliances Co.,Ltd.* with the thing type UID of ```enerwave_zwnrsm2_00_000```.

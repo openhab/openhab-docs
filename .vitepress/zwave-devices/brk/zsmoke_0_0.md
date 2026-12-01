@@ -3,7 +3,6 @@ layout: documentation
 title: ZSMOKE - ZWave
 ---
 
-{% include base.html %}
 
 # ZSMOKE Smoke Alarm
 This describes the Z-Wave device *ZSMOKE*, manufactured by *BRK Brands, Inc.* with the thing type UID of ```brk_zsmoke_00_000```.

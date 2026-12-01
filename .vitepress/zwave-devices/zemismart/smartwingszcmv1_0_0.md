@@ -3,7 +3,6 @@ layout: documentation
 title: Z-CM-V01 - ZWave
 ---
 
-{% include base.html %}
 
 # Z-CM-V01 SmartWings Motorized Window Treatments
 This describes the Z-Wave device *Z-CM-V01*, manufactured by *Zemismart* with the thing type UID of ```zemismart_smartwingszcmv1_00_000```.

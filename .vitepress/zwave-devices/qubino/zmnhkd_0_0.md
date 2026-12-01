@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHKD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHKD Flush Heat & Cool Thermostat
 This describes the Z-Wave device *ZMNHKD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhkd_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: DZPA1 - ZWave
 ---
 
-{% include base.html %}
 
 # DZPA1 Plug-in Appliance Module
 This describes the Z-Wave device *DZPA1*, manufactured by *Leviton* with the thing type UID of ```leviton_dzpa1_00_000```.

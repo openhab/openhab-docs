@@ -3,7 +3,6 @@ layout: documentation
 title: ZW39 - ZWave
 ---
 
-{% include base.html %}
 
 # ZW39 Dimmable Smart Plug
 This describes the Z-Wave device *ZW39*, manufactured by *NIE Technology* with the thing type UID of ```nietech_evalogikzw39_00_000```.

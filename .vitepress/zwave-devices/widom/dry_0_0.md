@@ -3,7 +3,6 @@ layout: documentation
 title: DRY - ZWave
 ---
 
-{% include base.html %}
 
 # DRY Widom Smart Dry contact
 This describes the Z-Wave device *DRY*, manufactured by *wiDom* with the thing type UID of ```widom_dry_00_000```.

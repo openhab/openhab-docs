@@ -3,7 +3,6 @@ layout: documentation
 title: SW-ZAP-1 - ZWave
 ---
 
-{% include base.html %}
 
 # SW-ZAP-1 Swiid Plug
 This describes the Z-Wave device *SW-ZAP-1*, manufactured by *CBCC Domotique SAS* with the thing type UID of ```cbcc_swzap1_00_000```.

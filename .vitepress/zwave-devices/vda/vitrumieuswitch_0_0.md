@@ -3,7 +3,6 @@ layout: documentation
 title: Vitrum I EU switch - ZWave
 ---
 
-{% include base.html %}
 
 # Vitrum I EU switch Vitrum touch switch Relay
 This describes the Z-Wave device *Vitrum I EU switch*, manufactured by *VDA* with the thing type UID of ```vda_vitrumieuswitch_00_000```.

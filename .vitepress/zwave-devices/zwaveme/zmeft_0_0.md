@@ -3,7 +3,6 @@ layout: documentation
 title: ZME_FT - ZWave
 ---
 
-{% include base.html %}
 
 # ZME_FT Floor Thermostat
 This describes the Z-Wave device *ZME_FT*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_zmeft_00_000```.

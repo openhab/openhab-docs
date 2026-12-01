@@ -3,7 +3,6 @@ layout: documentation
 title: MH5H-TA - ZWave
 ---
 
-{% include base.html %}
 
 # MH5H-TA Dual Control System Thermostat
 This describes the Z-Wave device *MH5H-TA*, manufactured by *[McoHome Technology Co., Ltd](http://www.mcohome.com/)* with the thing type UID of ```mcohome_mh5hta_00_000```.

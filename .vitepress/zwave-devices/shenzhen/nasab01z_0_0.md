@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-AB01Z - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-AB01Z Siren Alarm
 This describes the Z-Wave device *NAS-AB01Z*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_nasab01z_00_000```.

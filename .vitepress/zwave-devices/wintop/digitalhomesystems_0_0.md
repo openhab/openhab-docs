@@ -3,7 +3,6 @@ layout: documentation
 title: Digital Home Systems - ZWave
 ---
 
-{% include base.html %}
 
 # Digital Home Systems In Wall Switch
 This describes the Z-Wave device *Digital Home Systems*, manufactured by *Wintop* with the thing type UID of ```wintop_digitalhomesystems_00_000```.

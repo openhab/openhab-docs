@@ -3,7 +3,6 @@ layout: documentation
 title: ZME_RC2 - ZWave
 ---
 
-{% include base.html %}
 
 # ZME_RC2 Z-Wave Remote Control+
 This describes the Z-Wave device *ZME_RC2*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_zmerc2_00_000```.

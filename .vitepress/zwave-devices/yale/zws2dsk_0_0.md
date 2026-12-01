@@ -3,7 +3,6 @@ layout: documentation
 title: Yale Zwave S2 Security Module - ZWave
 ---
 
-{% include base.html %}
 
 # Yale Zwave S2 Security Module Supported on Lock models - SYDM3109PLUS and SYDM4109PLUS
 This describes the Z-Wave device *Yale Zwave S2 Security Module*, manufactured by *ASSA ABLOY* with the thing type UID of ```yale_zws2dsk_00_000```.

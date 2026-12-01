@@ -3,7 +3,6 @@ layout: documentation
 title: ROB_100-017-0 - ZWave
 ---
 
-{% include base.html %}
 
 # ROB_100-017-0 ROBB Smart Wallplug 3680Watt
 This describes the Z-Wave device *ROB_100-017-0*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_veggplug2_00_000```.

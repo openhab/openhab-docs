@@ -3,7 +3,6 @@ layout: documentation
 title: ASR-ZW - ZWave
 ---
 
-{% include base.html %}
 
 # ASR-ZW Thermostat Receiver
 This describes the Z-Wave device *ASR-ZW*, manufactured by *Horstmann Controls Limited* with the thing type UID of ```horstmann_asrzw_00_000```.

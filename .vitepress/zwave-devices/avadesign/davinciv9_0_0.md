@@ -3,7 +3,6 @@ layout: documentation
 title: Da Vinci v9 - ZWave
 ---
 
-{% include base.html %}
 
 # Da Vinci v9
 This describes the Z-Wave device *Da Vinci v9*, manufactured by *Avadesign Technology Co.* with the thing type UID of ```avadesign_davinciv9_00_000```.

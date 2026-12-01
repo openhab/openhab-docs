@@ -3,7 +3,6 @@ layout: documentation
 title: Tuxedo Touch - ZWave
 ---
 
-{% include base.html %}
 
 # Tuxedo Touch Tuxedo Touch Keypad and Z-Wave Controller
 This describes the Z-Wave device *Tuxedo Touch*, manufactured by *Honeywell* with the thing type UID of ```honeywell_tuxedotouchwifi_00_000```.

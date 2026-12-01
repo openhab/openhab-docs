@@ -3,7 +3,6 @@ layout: documentation
 title: HKZW_FLD01 - ZWave
 ---
 
-{% include base.html %}
 
 # HKZW_FLD01 Flood Sensor FLD01
 This describes the Z-Wave device *HKZW_FLD01*, manufactured by *[Hank](http://www.hank-tech.com/)* with the thing type UID of ```hank_hkzwfld01_00_000```.

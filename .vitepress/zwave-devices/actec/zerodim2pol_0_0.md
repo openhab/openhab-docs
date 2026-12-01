@@ -3,7 +3,6 @@ layout: documentation
 title: Zerodim 2 phase - ZWave
 ---
 
-{% include base.html %}
 
 # Zerodim 2 phase Q-light / Q-Light Zerodim 2phase
 This describes the Z-Wave device *Zerodim 2 phase*, manufactured by *AcTEC (Fuzhou) Electronics Co., Ltd.* with the thing type UID of ```actec_zerodim2pol_00_000```.

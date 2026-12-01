@@ -3,7 +3,6 @@ layout: documentation
 title: doorSensor - ZWave
 ---
 
-{% include base.html %}
 
 # doorSensor Door Sensor
 This describes the Z-Wave device *doorSensor*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_doorsensor_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: CT100 Plus - ZWave
 ---
 
-{% include base.html %}
 
 # CT100 Plus Z-Wave Thermostat
 This describes the Z-Wave device *CT100 Plus*, manufactured by *Radio Thermostat Company of America (RTC)* with the thing type UID of ```rtc_ct100plus_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: NE-NAS-PD01Z - ZWave
 ---
 
-{% include base.html %}
 
 # NE-NAS-PD01Z PIR motion sensor and light measurement
 This describes the Z-Wave device *NE-NAS-PD01Z*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_nenaspd01z_00_000```.

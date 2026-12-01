@@ -3,7 +3,6 @@ layout: documentation
 title: Energy Switch + - ZWave
 ---
 
-{% include base.html %}
 
 # Energy Switch + Energy Switch +
 This describes the Z-Wave device *Energy Switch +*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_energyswitch_00_000```.

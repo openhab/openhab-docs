@@ -3,7 +3,6 @@ layout: documentation
 title: EZMultiPli - ZWave
 ---
 
-{% include base.html %}
 
 # EZMultiPli Multi Sensor
 This describes the Z-Wave device *EZMultiPli*, manufactured by *Express Controls* with the thing type UID of ```homeseer_ezmultipli_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: RXZ-2C - ZWave
 ---
 
-{% include base.html %}
 
 # RXZ-2C Thermostat
 This describes the Z-Wave device *RXZ-2C*, manufactured by *Danfoss* with the thing type UID of ```danfoss_rxz2c_00_000```.

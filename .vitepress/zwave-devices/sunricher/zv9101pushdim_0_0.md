@@ -3,7 +3,6 @@ layout: documentation
 title: ZV-9101 - ZWave
 ---
 
-{% include base.html %}
 
 # ZV-9101 In-Wall Dimmer Module
 This describes the Z-Wave device *ZV-9101*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_zv9101pushdim_00_000```.

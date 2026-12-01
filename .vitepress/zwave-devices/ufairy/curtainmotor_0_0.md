@@ -3,7 +3,6 @@ layout: documentation
 title: JTB-1007 - ZWave
 ---
 
-{% include base.html %}
 
 # JTB-1007 Curtain motor
 This describes the Z-Wave device *JTB-1007*, manufactured by *UFairy G.R. Tech* with the thing type UID of ```ufairy_curtainmotor_00_000```.

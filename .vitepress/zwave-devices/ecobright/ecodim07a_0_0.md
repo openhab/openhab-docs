@@ -3,7 +3,6 @@ layout: documentation
 title: ECO-DIM.07 - ZWave
 ---
 
-{% include base.html %}
 
 # ECO-DIM.07 LED Smart Dimmer
 This describes the Z-Wave device *ECO-DIM.07*, manufactured by *EcoBright* with the thing type UID of ```ecobright_ecodim07a_00_000```.

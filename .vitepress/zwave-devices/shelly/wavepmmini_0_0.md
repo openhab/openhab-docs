@@ -3,7 +3,6 @@ layout: documentation
 title: Wave PM Mini - ZWave
 ---
 
-{% include base.html %}
 
 # Wave PM Mini Z-Wave smart power meter, 1 channel 16 A
 This describes the Z-Wave device *Wave PM Mini*, manufactured by *Shelly* with the thing type UID of ```shelly_wavepmmini_00_000```.

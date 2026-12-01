@@ -3,7 +3,6 @@ layout: documentation
 title: DZ1KD - ZWave
 ---
 
-{% include base.html %}
 
 # DZ1KD 1000W Dimmer
 This describes the Z-Wave device *DZ1KD*, manufactured by *Leviton* with the thing type UID of ```leviton_dz1kd_00_000```.

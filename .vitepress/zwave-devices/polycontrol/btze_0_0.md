@@ -3,7 +3,6 @@ layout: documentation
 title: Danalock V3-BTZE - ZWave
 ---
 
-{% include base.html %}
 
 # Danalock V3-BTZE Z-Wave controlled door lock with Bluetooth Smart
 This describes the Z-Wave device *Danalock V3-BTZE*, manufactured by *[Poly-control](https://www.danalock.com/)* with the thing type UID of ```polycontrol_btze_00_000```.

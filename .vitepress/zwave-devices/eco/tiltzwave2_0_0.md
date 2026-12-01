@@ -3,7 +3,6 @@ layout: documentation
 title: TILTZWAVE2 - ZWave
 ---
 
-{% include base.html %}
 
 # TILTZWAVE2 Z-Wave Garage Door Sensor
 This describes the Z-Wave device *TILTZWAVE2*, manufactured by *Ecolink* with the thing type UID of ```eco_tiltzwave2_00_000```.

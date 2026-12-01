@@ -3,7 +3,6 @@ layout: documentation
 title: VOC-SENSOR - ZWave
 ---
 
-{% include base.html %}
 
 # VOC-SENSOR Air Quality Sensor
 This describes the Z-Wave device *VOC-SENSOR*, manufactured by *Eurotronics* with the thing type UID of ```eurotronic_vocsensor_00_000```.

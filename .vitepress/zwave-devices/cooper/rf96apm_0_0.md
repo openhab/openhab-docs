@@ -3,7 +3,6 @@ layout: documentation
 title: RF96APM - ZWave
 ---
 
-{% include base.html %}
 
 # RF96APM ON/OFF Plug-In Module
 This describes the Z-Wave device *RF96APM*, manufactured by *Cooper Wiring Devices* with the thing type UID of ```cooper_rf96apm_00_000```.

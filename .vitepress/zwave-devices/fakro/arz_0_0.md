@@ -3,7 +3,6 @@ layout: documentation
 title: ARZ - ZWave
 ---
 
-{% include base.html %}
 
 # ARZ Roller Shutter Module
 This describes the Z-Wave device *ARZ*, manufactured by *Fakro* with the thing type UID of ```fakro_arz_00_000```.

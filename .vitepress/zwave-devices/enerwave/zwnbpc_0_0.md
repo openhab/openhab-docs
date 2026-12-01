@@ -3,7 +3,6 @@ layout: documentation
 title: ZWN-BPC - ZWave
 ---
 
-{% include base.html %}
 
 # ZWN-BPC PIR Sensor
 This describes the Z-Wave device *ZWN-BPC*, manufactured by *Wenzhou MTLC Electric Appliances Co.,Ltd.* with the thing type UID of ```enerwave_zwnbpc_00_000```.

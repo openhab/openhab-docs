@@ -3,7 +3,6 @@ layout: documentation
 title: ADC-S2000-T-RA - ZWave
 ---
 
-{% include base.html %}
 
 # ADC-S2000-T-RA Temperature Sensor
 This describes the Z-Wave device *ADC-S2000-T-RA*, manufactured by *Building 36 Technologies* with the thing type UID of ```building36_adcs2000tra_00_000```.

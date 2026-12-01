@@ -3,7 +3,6 @@ layout: documentation
 title: MH8-FC - ZWave
 ---
 
-{% include base.html %}
 
 # MH8-FC Fan Coil Thermostat
 This describes the Z-Wave device *MH8-FC*, manufactured by *[McoHome Technology Co., Ltd](http://www.mcohome.com/)* with the thing type UID of ```mcohome_mh8fcplus_03_000```.

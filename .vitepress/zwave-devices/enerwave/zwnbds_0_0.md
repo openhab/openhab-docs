@@ -3,7 +3,6 @@ layout: documentation
 title: ZWN-BDS - ZWave
 ---
 
-{% include base.html %}
 
 # ZWN-BDS Magnetic Door/Window Sensor
 This describes the Z-Wave device *ZWN-BDS*, manufactured by *Wenzhou MTLC Electric Appliances Co.,Ltd.* with the thing type UID of ```enerwave_zwnbds_00_000```.

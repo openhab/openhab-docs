@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-DS07Z - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-DS07Z The NEO Coolcam Door/Window Sensor V2
 This describes the Z-Wave device *NAS-DS07Z*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_nas-ds07z_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: Comet Z - ZWave
 ---
 
-{% include base.html %}
 
 # Comet Z HVAC- Radiator Controller
 This describes the Z-Wave device *Comet Z*, manufactured by *Eurotronics* with the thing type UID of ```eurotronic_cometz_11_000```.

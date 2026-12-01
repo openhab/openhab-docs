@@ -3,7 +3,6 @@ layout: documentation
 title: DZ6HD - ZWave
 ---
 
-{% include base.html %}
 
 # DZ6HD 600W Dimmer
 This describes the Z-Wave device *DZ6HD*, manufactured by *Leviton* with the thing type UID of ```leviton_dz6hd_00_000```.

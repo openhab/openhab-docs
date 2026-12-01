@@ -3,7 +3,6 @@ layout: documentation
 title: Sensoair - ZWave
 ---
 
-{% include base.html %}
 
 # Sensoair Air quality sensor for indoor use
 This describes the Z-Wave device *Sensoair*, manufactured by *[SIEGENIA-AUBI KG](https://www.siegenia.com)* with the thing type UID of ```siegeniaaubi_sensoair_00_000```.

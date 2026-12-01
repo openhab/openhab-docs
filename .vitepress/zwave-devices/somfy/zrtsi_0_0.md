@@ -3,7 +3,6 @@ layout: documentation
 title: ZRTSI - ZWave
 ---
 
-{% include base.html %}
 
 # ZRTSI Z-Wave to RTS Interface Controller
 This describes the Z-Wave device *ZRTSI*, manufactured by *[Somfy](http://www.somfy.com/)* with the thing type UID of ```somfy_zrtsi_00_000```.

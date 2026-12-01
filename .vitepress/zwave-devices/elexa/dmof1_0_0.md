@@ -3,7 +3,6 @@ layout: documentation
 title: DMOF1 - ZWave
 ---
 
-{% include base.html %}
 
 # DMOF1 Dome On/Off zwave wall plug for controlling small appliances and lights.
 This describes the Z-Wave device *DMOF1*, manufactured by *Elexa Consumer Products Inc.* with the thing type UID of ```elexa_dmof1_00_000```.

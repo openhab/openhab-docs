@@ -3,7 +3,6 @@ layout: documentation
 title: WALLC-S - ZWave
 ---
 
-{% include base.html %}
 
 # WALLC-S Wall Controller
 This describes the Z-Wave device *WALLC-S*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_wallcs_00_000```.

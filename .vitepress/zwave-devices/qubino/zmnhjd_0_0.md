@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHJD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHJD Flush Pilot
 This describes the Z-Wave device *ZMNHJD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhjd_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: WiDom Universal Relay Switch - ZWave
 ---
 
-{% include base.html %}
 
 # WiDom Universal Relay Switch WiDom Universal Relay Switch
 This describes the Z-Wave device *WiDom Universal Relay Switch*, manufactured by *wiDom* with the thing type UID of ```widom_ubs_01_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: StellaZ - ZWave
 ---
 
-{% include base.html %}
 
 # StellaZ Thermostatic Valve
 This describes the Z-Wave device *StellaZ*, manufactured by *Eurotronics* with the thing type UID of ```eurotronic_stellaz_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: heatapp! floor - ZWave
 ---
 
-{% include base.html %}
 
 # heatapp! floor heatapp! floor is a controller for thermal actuators in underfloor heating installations and is part of the heatapp! system, providing individual circ
 This describes the Z-Wave device *heatapp! floor*, manufactured by *EbV* with the thing type UID of ```ebv_heatappfloor_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: Z5DIMMER - ZWave
 ---
 
-{% include base.html %}
 
 # Z5DIMMER Z-WAVE IN-WALL SMART DIMMER
 This describes the Z-Wave device *Z5DIMMER*, manufactured by *Resideo* with the thing type UID of ```resideo_z5dimmer_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: Remotec Thermostat 700 series TRV - ZWave
 ---
 
-{% include base.html %}
 
 # Remotec Thermostat 700 series TRV Z-Wave Plus Remotec Thermostat 700 series TRV
 This describes the Z-Wave device *Remotec Thermostat 700 series TRV*, manufactured by *Zemismart* with the thing type UID of ```zemismart_remeztrvv01_00_000```.

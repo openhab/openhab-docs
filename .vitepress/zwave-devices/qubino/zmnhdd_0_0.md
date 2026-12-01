@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHDD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHDD Flush Dimmer Plus
 This describes the Z-Wave device *ZMNHDD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhdd_00_000```.

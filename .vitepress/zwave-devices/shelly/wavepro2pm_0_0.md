@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Pro 2PM - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Pro 2PM The Device is a DIN rail mountable 2-channel smart switch with power measurement. It controls the on/off function for two independent electrical devic
 This describes the Z-Wave device *Wave Pro 2PM*, manufactured by *Shelly* with the thing type UID of ```shelly_wavepro2pm_00_000```.

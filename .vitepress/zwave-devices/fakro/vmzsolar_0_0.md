@@ -3,7 +3,6 @@ layout: documentation
 title: VMZ Solar - ZWave
 ---
 
-{% include base.html %}
 
 # VMZ Solar Awning Blind
 This describes the Z-Wave device *VMZ Solar*, manufactured by *Fakro* with the thing type UID of ```fakro_vmzsolar_00_000```.

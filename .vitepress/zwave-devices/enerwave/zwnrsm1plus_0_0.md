@@ -3,7 +3,6 @@ layout: documentation
 title: ZWN-RSM1-PLUS - ZWave
 ---
 
-{% include base.html %}
 
 # ZWN-RSM1-PLUS Smart Relay Switch Module
 This describes the Z-Wave device *ZWN-RSM1-PLUS*, manufactured by *Wenzhou MTLC Electric Appliances Co.,Ltd.* with the thing type UID of ```enerwave_zwnrsm1plus_00_000```.

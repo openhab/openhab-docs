@@ -3,7 +3,6 @@ layout: documentation
 title: RGB bulb - ZWave
 ---
 
-{% include base.html %}
 
 # RGB bulb HKZW-RGB01-V1.0
 This describes the Z-Wave device *RGB bulb*, manufactured by *[Hank](http://www.hank-tech.com/)* with the thing type UID of ```hank_rgbbulb_00_000```.

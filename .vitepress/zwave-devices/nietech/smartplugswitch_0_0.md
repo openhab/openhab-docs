@@ -3,7 +3,6 @@ layout: documentation
 title: ZW36 - ZWave
 ---
 
-{% include base.html %}
 
 # ZW36 1-channel smart plug, ZWave Plus
 This describes the Z-Wave device *ZW36*, manufactured by *NIE Technology* with the thing type UID of ```nietech_smartplugswitch_00_000```.

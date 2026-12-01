@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit Z Water - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit Z Water Relay control
 This describes the Z-Wave device *Heatit Z Water*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_zwater_00_000```.

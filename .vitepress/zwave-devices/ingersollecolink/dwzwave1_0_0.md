@@ -3,7 +3,6 @@ layout: documentation
 title: DWZWAVE1 - ZWave
 ---
 
-{% include base.html %}
 
 # DWZWAVE1 Z-Wave Door/Window Sensor
 This describes the Z-Wave device *DWZWAVE1*, manufactured by *Ingersoll Rand (was Ecolink)* with the thing type UID of ```ingersollecolink_dwzwave1_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-RC03Z     - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-RC03Z SOS/Remote Control 1 Button
 This describes the Z-Wave device *NAS-RC03Z    *, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_nasrc03z_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Pro 1 - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Pro 1 Smart 1-Channel DIN-Rail Z-Wave Switch
 This describes the Z-Wave device *Wave Pro 1*, manufactured by *Shelly* with the thing type UID of ```shelly_wavepro1_00_000```.

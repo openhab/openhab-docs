@@ -3,7 +3,6 @@ layout: documentation
 title: NEO Coolcam Roller Shutter - ZWave
 ---
 
-{% include base.html %}
 
 # NEO Coolcam Roller Shutter NEO Coolcam Roller Shutter - Curtain Switch - NAS-SC03ZE-2-T-V3
 This describes the Z-Wave device *NEO Coolcam Roller Shutter*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_neors_00_000```.

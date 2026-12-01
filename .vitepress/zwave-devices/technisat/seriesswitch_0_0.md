@@ -3,7 +3,6 @@ layout: documentation
 title: Series switch 0300/9498 - ZWave
 ---
 
-{% include base.html %}
 
 # Series switch 0300/9498 Series ON/OFF Switch Relay
 This describes the Z-Wave device *Series switch 0300/9498*, manufactured by *Technisat* with the thing type UID of ```technisat_seriesswitch_00_000```.

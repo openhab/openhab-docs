@@ -3,7 +3,6 @@ layout: documentation
 title: TZEMT400BB32MAA - ZWave
 ---
 
-{% include base.html %}
 
 # TZEMT400BB32MAA Trane Z-Wave Programmable Thermostat
 This describes the Z-Wave device *TZEMT400BB32MAA*, manufactured by *Trane Corporation* with the thing type UID of ```trane_tzemt400bb32maa_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: 10000306-039 - ZWave
 ---
 
-{% include base.html %}
 
 # 10000306-039 IO Master Simon 100
 This describes the Z-Wave device *10000306-039*, manufactured by *SimonTech S.L.U* with the thing type UID of ```simontech_iomastersimon_00_000```.

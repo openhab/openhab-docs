@@ -3,7 +3,6 @@ layout: documentation
 title: DX1WL-Z - ZWave
 ---
 
-{% include base.html %}
 
 # DX1WL-Z Domux Water Leakage Sensor
 This describes the Z-Wave device *DX1WL-Z*, manufactured by *Shenzhen iSurpass Technology Co. ,Ltd* with the thing type UID of ```isurpass_dx1wl_00_000```.

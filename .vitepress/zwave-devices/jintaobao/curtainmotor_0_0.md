@@ -3,7 +3,6 @@ layout: documentation
 title: Curtain Motor - ZWave
 ---
 
-{% include base.html %}
 
 # Curtain Motor Curtain motor
 This describes the Z-Wave device *Curtain Motor*, manufactured by *Jin Tao Bao* with the thing type UID of ```jintaobao_curtainmotor_00_000```.

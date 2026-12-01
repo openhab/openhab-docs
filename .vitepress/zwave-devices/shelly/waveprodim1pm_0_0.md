@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Pro Dimmer 1PM - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Pro Dimmer 1PM The Device is a DIN-rail mountable, one-channel smart dimmer. It can work as a standalone or it can also be operated through Z-WaveÂ® home automation.
 This describes the Z-Wave device *Wave Pro Dimmer 1PM*, manufactured by *Shelly* with the thing type UID of ```shelly_waveprodim1pm_00_000```.

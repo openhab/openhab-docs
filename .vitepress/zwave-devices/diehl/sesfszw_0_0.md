@@ -3,7 +3,6 @@ layout: documentation
 title: SES FS-ZW - ZWave
 ---
 
-{% include base.html %}
 
 # SES FS-ZW Plug Actuator
 This describes the Z-Wave device *SES FS-ZW*, manufactured by *Diehl AKO* with the thing type UID of ```diehl_sesfszw_00_000```.

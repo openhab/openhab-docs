@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Pro Dimmer 2PM - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Pro Dimmer 2PM The Device is a DIN-rail mountable , two-channel smart dimmer. It can work as a standalone or it can also be operated through Z-WaveÂ® home automation
 This describes the Z-Wave device *Wave Pro Dimmer 2PM*, manufactured by *Shelly* with the thing type UID of ```shelly_waveprodim2pm_00_000```.

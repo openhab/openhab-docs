@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHSD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHSD DIN Rail Dimmer
 This describes the Z-Wave device *ZMNHSD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhsd_00_000```.

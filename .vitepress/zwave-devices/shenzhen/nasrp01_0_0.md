@@ -3,7 +3,6 @@ layout: documentation
 title: NAS-RP01 - ZWave
 ---
 
-{% include base.html %}
 
 # NAS-RP01 Neo Coolcam Repeater
 This describes the Z-Wave device *NAS-RP01*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_nasrp01_00_000```.

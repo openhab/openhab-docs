@@ -3,7 +3,6 @@ layout: documentation
 title: Motion Sensor - ZWave
 ---
 
-{% include base.html %}
 
 # Motion Sensor Motion Sensor
 This describes the Z-Wave device *Motion Sensor*, manufactured by *Wink Inc.* with the thing type UID of ```wink_motionsensor_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: VRC0P (v1) - ZWave
 ---
 
-{% include base.html %}
 
 # VRC0P (v1) RS-232 Serial Interface
 This describes the Z-Wave device *VRC0P (v1)*, manufactured by *Leviton* with the thing type UID of ```leviton_vrc0pv1_00_000```.

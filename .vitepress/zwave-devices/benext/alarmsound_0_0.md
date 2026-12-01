@@ -3,7 +3,6 @@ layout: documentation
 title: Alarm Sound - ZWave
 ---
 
-{% include base.html %}
 
 # Alarm Sound Alarm sound
 This describes the Z-Wave device *Alarm Sound*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_alarmsound_00_000```.

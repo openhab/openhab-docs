@@ -3,7 +3,6 @@ layout: documentation
 title: MH9-CO2-WD - ZWave
 ---
 
-{% include base.html %}
 
 # MH9-CO2-WD CO2 Monitor Air quality detector
 This describes the Z-Wave device *MH9-CO2-WD*, manufactured by *[McoHome Technology Co., Ltd](http://www.mcohome.com/)* with the thing type UID of ```mcohome_mh9co2wd_00_000```.

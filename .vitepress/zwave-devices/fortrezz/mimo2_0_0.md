@@ -3,7 +3,6 @@ layout: documentation
 title: MIMO2+ - ZWave
 ---
 
-{% include base.html %}
 
 # MIMO2+ Dual Digital or Analog Voltage input and Dual Contact Relay
 This describes the Z-Wave device *MIMO2+*, manufactured by *FortrezZ LLC* with the thing type UID of ```fortrezz_mimo2_00_000```.

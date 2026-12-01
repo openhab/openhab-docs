@@ -3,7 +3,6 @@ layout: documentation
 title: HS1DS-Z - ZWave
 ---
 
-{% include base.html %}
 
 # HS1DS-Z Smart Door Sensor
 This describes the Z-Wave device *HS1DS-Z*, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_hs1dsz_00_000```.

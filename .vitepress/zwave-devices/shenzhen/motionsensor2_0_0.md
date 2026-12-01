@@ -3,7 +3,6 @@ layout: documentation
 title: Motion Sensor 2 - ZWave
 ---
 
-{% include base.html %}
 
 # Motion Sensor 2 PIR Motion Sensor 2
 This describes the Z-Wave device *Motion Sensor 2*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_motionsensor2_00_000```.

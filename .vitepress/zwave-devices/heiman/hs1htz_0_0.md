@@ -3,7 +3,6 @@ layout: documentation
 title: HS1HT-Z  - ZWave
 ---
 
-{% include base.html %}
 
 # HS1HT-Z Temperature/Humidity Sensor
 This describes the Z-Wave device *HS1HT-Z *, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_hs1htz_00_000```.

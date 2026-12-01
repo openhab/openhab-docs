@@ -3,7 +3,6 @@ layout: documentation
 title: HE-TPS05 - ZWave
 ---
 
-{% include base.html %}
 
 # HE-TPS05 Touch Panel Switch Quinto
 This describes the Z-Wave device *HE-TPS05*, manufactured by *Heltun* with the thing type UID of ```heltun_hetps05_00_000```.

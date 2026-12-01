@@ -3,7 +3,6 @@ layout: documentation
 title: Tag Reader 500 - ZWave
 ---
 
-{% include base.html %}
 
 # Tag Reader 500 WTRFID Mini Keypad
 This describes the Z-Wave device *Tag Reader 500*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_tagreader500_00_000```.

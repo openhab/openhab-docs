@@ -3,7 +3,6 @@ layout: documentation
 title: PS9EP - ZWave
 ---
 
-{% include base.html %}
 
 # PS9EP Z-wave 9 channel_module
 This describes the Z-Wave device *PS9EP*, manufactured by *Sigma Designs (Former Zensys)* with the thing type UID of ```sigma_ps9ep_00_000```.

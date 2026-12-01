@@ -3,7 +3,6 @@ layout: documentation
 title: RS LED D2 Z-Wave - ZWave
 ---
 
-{% include base.html %}
 
 # RS LED D2 Z-Wave Indoor LED-light with motion sensor
 This describes the Z-Wave device *RS LED D2 Z-Wave*, manufactured by *Steinel* with the thing type UID of ```steinel_rsledd2_00_000```.

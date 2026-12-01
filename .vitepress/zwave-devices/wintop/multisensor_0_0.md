@@ -3,7 +3,6 @@ layout: documentation
 title: Multisensor - ZWave
 ---
 
-{% include base.html %}
 
 # Multisensor Multi-sensor
 This describes the Z-Wave device *Multisensor*, manufactured by *Wintop* with the thing type UID of ```wintop_multisensor_00_000```.

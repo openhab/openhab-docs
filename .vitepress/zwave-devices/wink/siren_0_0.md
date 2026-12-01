@@ -3,7 +3,6 @@ layout: documentation
 title: Siren - ZWave
 ---
 
-{% include base.html %}
 
 # Siren Wink Siren
 This describes the Z-Wave device *Siren*, manufactured by *Wink Inc.* with the thing type UID of ```wink_siren_00_000```.

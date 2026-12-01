@@ -3,7 +3,6 @@ layout: documentation
 title: Motion Sensor IN - ZWave
 ---
 
-{% include base.html %}
 
 # Motion Sensor IN Motion Sensor IN
 This describes the Z-Wave device *Motion Sensor IN*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_motionsensorin_00_000```.

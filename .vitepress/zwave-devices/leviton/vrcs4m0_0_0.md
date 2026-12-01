@@ -3,7 +3,6 @@ layout: documentation
 title: VRCS4-M0 - ZWave
 ---
 
-{% include base.html %}
 
 # VRCS4-M0 4-Scene controller with load control
 This describes the Z-Wave device *VRCS4-M0*, manufactured by *Leviton* with the thing type UID of ```leviton_vrcs4m0_00_000```.

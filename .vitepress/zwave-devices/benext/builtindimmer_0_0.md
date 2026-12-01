@@ -3,7 +3,6 @@ layout: documentation
 title: builtInDimmer - ZWave
 ---
 
-{% include base.html %}
 
 # builtInDimmer Built-in Dimmer
 This describes the Z-Wave device *builtInDimmer*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_builtindimmer_00_000```.

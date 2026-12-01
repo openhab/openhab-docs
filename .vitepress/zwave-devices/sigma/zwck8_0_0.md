@@ -3,7 +3,6 @@ layout: documentation
 title: K8 - ZWave
 ---
 
-{% include base.html %}
 
 # K8 Z-Wave Battery Wall Controller
 This describes the Z-Wave device *K8*, manufactured by *Sigma Designs (Former Zensys)* with the thing type UID of ```sigma_zwck8_00_000```.

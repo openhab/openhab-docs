@@ -3,7 +3,6 @@ layout: documentation
 title: DTHERMZ6 - ZWave
 ---
 
-{% include base.html %}
 
 # DTHERMZ6 Living Connect Z Thermostat
 This describes the Z-Wave device *DTHERMZ6*, manufactured by *Danfoss* with the thing type UID of ```danfoss_dthermz6_00_000```.

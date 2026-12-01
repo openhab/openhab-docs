@@ -3,7 +3,6 @@ layout: documentation
 title: swiidplug - ZWave
 ---
 
-{% include base.html %}
 
 # swiidplug SwiidPlug
 This describes the Z-Wave device *swiidplug*, manufactured by *Reitz-Group.de* with the thing type UID of ```reitz_swiidplug_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: plugInDimmer - ZWave
 ---
 
-{% include base.html %}
 
 # plugInDimmer Plug-in Dimmer
 This describes the Z-Wave device *plugInDimmer*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_plugindimmer_00_000```.

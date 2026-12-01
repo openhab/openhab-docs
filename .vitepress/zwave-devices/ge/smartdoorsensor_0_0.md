@@ -3,7 +3,6 @@ layout: documentation
 title: 32563 - ZWave
 ---
 
-{% include base.html %}
 
 # 32563 Smart Door Sensor
 This describes the Z-Wave device *32563*, manufactured by *Jasco Products* with the thing type UID of ```ge_smartdoorsensor_00_000```.

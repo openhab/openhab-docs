@@ -3,7 +3,6 @@ layout: documentation
 title: Heatit Z-TRM 2 - ZWave
 ---
 
-{% include base.html %}
 
 # Heatit Z-TRM 2 Floor thermostat
 This describes the Z-Wave device *Heatit Z-TRM 2*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_ztrm2_02_006```.

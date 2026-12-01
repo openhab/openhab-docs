@@ -3,7 +3,6 @@ layout: documentation
 title: Door/Window Sensor - ZWave
 ---
 
-{% include base.html %}
 
 # Door/Window Sensor Wink D/W Sensor
 This describes the Z-Wave device *Door/Window Sensor*, manufactured by *Wink Inc.* with the thing type UID of ```wink_doorwinsensor_00_000```.

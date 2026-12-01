@@ -3,7 +3,6 @@ layout: documentation
 title: Z-URC 550EU - ZWave
 ---
 
-{% include base.html %}
 
 # Z-URC 550EU Z-Wave Enabled Universal Remote Control
 This describes the Z-Wave device *Z-URC 550EU*, manufactured by *Remotec* with the thing type UID of ```remotec_zurc550eu_00_000```.

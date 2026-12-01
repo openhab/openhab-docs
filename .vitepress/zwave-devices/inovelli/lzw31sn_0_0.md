@@ -3,7 +3,6 @@ layout: documentation
 title: LZW31-SN - ZWave
 ---
 
-{% include base.html %}
 
 # LZW31-SN Red Series Dimmer
 This describes the Z-Wave device *LZW31-SN*, manufactured by *Inovelli* with the thing type UID of ```inovelli_lzw31sn_00_000```.

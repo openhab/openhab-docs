@@ -3,7 +3,6 @@ layout: documentation
 title: ZIP-PAB01 - ZWave
 ---
 
-{% include base.html %}
 
 # ZIP-PAB01 Micro Module Energy Meter
 This describes the Z-Wave device *ZIP-PAB01*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_zippab01_00_000```.

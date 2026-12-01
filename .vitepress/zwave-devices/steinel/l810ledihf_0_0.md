@@ -3,7 +3,6 @@ layout: documentation
 title: L 810 LED iHF - ZWave
 ---
 
-{% include base.html %}
 
 # L 810 LED iHF Sensor-switched outdoor up and downlighting
 This describes the Z-Wave device *L 810 LED iHF*, manufactured by *Steinel* with the thing type UID of ```steinel_l810ledihf_00_000```.

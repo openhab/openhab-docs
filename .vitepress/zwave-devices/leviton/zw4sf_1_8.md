@@ -3,7 +3,6 @@ layout: documentation
 title: ZW4SF - ZWave
 ---
 
-{% include base.html %}
 
 # ZW4SF Fan Speed Controller
 This describes the Z-Wave device *ZW4SF*, manufactured by *Leviton* with the thing type UID of ```leviton_zw4sf_01_008```.

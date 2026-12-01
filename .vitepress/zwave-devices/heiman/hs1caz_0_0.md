@@ -3,7 +3,6 @@ layout: documentation
 title: HS1CA-Z - ZWave
 ---
 
-{% include base.html %}
 
 # HS1CA-Z CO Detector
 This describes the Z-Wave device *HS1CA-Z*, manufactured by *[Heiman Technology Co. Ltd](http://www.heimantech.com/)* with the thing type UID of ```heiman_hs1caz_00_000```.

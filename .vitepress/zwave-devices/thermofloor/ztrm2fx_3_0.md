@@ -3,7 +3,6 @@ layout: documentation
 title: Z-TRM2fx - ZWave
 ---
 
-{% include base.html %}
 
 # Z-TRM2fx Floor thermostat
 This describes the Z-Wave device *Z-TRM2fx*, manufactured by *ThermoFloor* with the thing type UID of ```thermofloor_ztrm2fx_03_000```.

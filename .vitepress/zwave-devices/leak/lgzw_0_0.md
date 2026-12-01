@@ -3,7 +3,6 @@ layout: documentation
 title: LGZW - ZWave
 ---
 
-{% include base.html %}
 
 # LGZW Water Valve Control
 This describes the Z-Wave device *LGZW*, manufactured by *Leak Intelligence, LLC* with the thing type UID of ```leak_lgzw_00_000```.

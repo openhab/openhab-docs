@@ -3,7 +3,6 @@ layout: documentation
 title: EZMotion Express - ZWave
 ---
 
-{% include base.html %}
 
 # EZMotion Express Wireless 3-in-1 Sensor
 This describes the Z-Wave device *EZMotion Express*, manufactured by *Express Controls* with the thing type UID of ```homeseer_ezmotionexpress_00_000```.

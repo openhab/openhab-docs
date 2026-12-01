@@ -3,7 +3,6 @@ layout: documentation
 title: RGBWE2 - ZWave
 ---
 
-{% include base.html %}
 
 # RGBWE2 RGBW Bulb V2
 This describes the Z-Wave device *RGBWE2*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_bulb2rgbw_00_000```.

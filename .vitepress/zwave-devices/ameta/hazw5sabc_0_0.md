@@ -3,7 +3,6 @@ layout: documentation
 title: HA-ZW-5SABC - ZWave
 ---
 
-{% include base.html %}
 
 # HA-ZW-5SABC 4 In 1 Motion Sensor
 This describes the Z-Wave device *HA-ZW-5SABC*, manufactured by *Ameta International* with the thing type UID of ```ameta_hazw5sabc_00_000```.

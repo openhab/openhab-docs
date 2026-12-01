@@ -3,7 +3,6 @@ layout: documentation
 title: Zwave Clamp - ZWave
 ---
 
-{% include base.html %}
 
 # Zwave Clamp Clamp Energy Meter
 This describes the Z-Wave device *Zwave Clamp*, manufactured by *[Seco](http://www.seco.com/)* with the thing type UID of ```seco_clamp_00_000```.

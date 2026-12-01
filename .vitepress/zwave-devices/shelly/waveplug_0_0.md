@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Plug - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Plug Plug On Off with power measurement
 This describes the Z-Wave device *Wave Plug*, manufactured by *Shelly* with the thing type UID of ```shelly_waveplug_00_000```.

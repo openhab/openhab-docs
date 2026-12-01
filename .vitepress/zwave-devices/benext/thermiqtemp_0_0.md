@@ -3,7 +3,6 @@ layout: documentation
 title: ThermIQ Temperature Sensor - ZWave
 ---
 
-{% include base.html %}
 
 # ThermIQ Temperature Sensor Ambient Temperature Sensor
 This describes the Z-Wave device *ThermIQ Temperature Sensor*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_thermiqtemp_00_000```.

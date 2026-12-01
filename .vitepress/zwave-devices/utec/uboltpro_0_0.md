@@ -3,7 +3,6 @@ layout: documentation
 title: U-Bolt Pro Z-wave - ZWave
 ---
 
-{% include base.html %}
 
 # U-Bolt Pro Z-wave Smart Lock
 This describes the Z-Wave device *U-Bolt Pro Z-wave*, manufactured by *U-Tec Group* with the thing type UID of ```utec_uboltpro_00_000```.

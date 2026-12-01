@@ -3,7 +3,6 @@ layout: documentation
 title: DWZWAVE2 - ZWave
 ---
 
-{% include base.html %}
 
 # DWZWAVE2 Z-Wave Door/Window Sensor
 This describes the Z-Wave device *DWZWAVE2*, manufactured by *Ecolink* with the thing type UID of ```eco_dwzwave2_00_000```.

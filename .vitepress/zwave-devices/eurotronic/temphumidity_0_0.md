@@ -3,7 +3,6 @@ layout: documentation
 title: Eurotronic Temperature & Humidity Sensor Z-Wave Plus - ZWave
 ---
 
-{% include base.html %}
 
 # Eurotronic Temperature & Humidity Sensor Z-Wave Plus Temperature & Humidity Sensor Z-Wave Plus
 This describes the Z-Wave device *Eurotronic Temperature & Humidity Sensor Z-Wave Plus*, manufactured by *Eurotronics* with the thing type UID of ```eurotronic_temphumidity_00_000```.

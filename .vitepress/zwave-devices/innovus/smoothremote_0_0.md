@@ -3,7 +3,6 @@ layout: documentation
 title: SmoothRemote - ZWave
 ---
 
-{% include base.html %}
 
 # SmoothRemote SmoothRemote
 This describes the Z-Wave device *SmoothRemote*, manufactured by *INNOVUS* with the thing type UID of ```innovus_smoothremote_00_000```.

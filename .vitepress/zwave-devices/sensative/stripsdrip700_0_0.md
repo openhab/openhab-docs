@@ -3,7 +3,6 @@ layout: documentation
 title: 11 04 021 - ZWave
 ---
 
-{% include base.html %}
 
 # 11 04 021 Strips Drip 700 Water leak & temperature sensor
 This describes the Z-Wave device *11 04 021*, manufactured by *Sensative AB* with the thing type UID of ```sensative_stripsdrip700_00_000```.

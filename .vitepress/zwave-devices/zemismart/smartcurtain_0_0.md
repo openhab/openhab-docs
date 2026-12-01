@@ -3,7 +3,6 @@ layout: documentation
 title: Curtain Motor - ZWave
 ---
 
-{% include base.html %}
 
 # Curtain Motor Zwave controlled motor for curtain operation
 This describes the Z-Wave device *Curtain Motor*, manufactured by *Zemismart* with the thing type UID of ```zemismart_smartcurtain_00_000```.

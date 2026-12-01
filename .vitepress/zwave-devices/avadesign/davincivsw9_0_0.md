@@ -3,7 +3,6 @@ layout: documentation
 title: Da Vinci Switch Default - ZWave
 ---
 
-{% include base.html %}
 
 # Da Vinci Switch Default
 This describes the Z-Wave device *Da Vinci Switch Default*, manufactured by *Avadesign Technology Co.* with the thing type UID of ```avadesign_davincivsw9_00_000```.

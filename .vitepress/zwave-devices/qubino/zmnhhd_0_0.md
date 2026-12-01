@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHHD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHHD Mini Dimmer
 This describes the Z-Wave device *ZMNHHD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhhd_00_000```.

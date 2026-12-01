@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Shutter - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Shutter Z-WaveTM shutter control with power measurement, 10 A per channel
 This describes the Z-Wave device *Wave Shutter*, manufactured by *Shelly* with the thing type UID of ```shelly_waveshutter_00_000```.

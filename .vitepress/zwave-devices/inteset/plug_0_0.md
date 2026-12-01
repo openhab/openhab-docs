@@ -3,7 +3,6 @@ layout: documentation
 title: plug - ZWave
 ---
 
-{% include base.html %}
 
 # plug Inteset Power Plug
 This describes the Z-Wave device *plug*, manufactured by *[Inteset Technologies,](https://intesettech.com/)* with the thing type UID of ```inteset_plug_00_000```.

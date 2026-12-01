@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHZD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHZD Multifunctional Weather Station
 This describes the Z-Wave device *ZMNHZD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhzd_00_000```.

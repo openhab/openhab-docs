@@ -3,7 +3,6 @@ layout: documentation
 title: PH-PSR03 - ZWave
 ---
 
-{% include base.html %}
 
 # PH-PSR03 Z-WAVE Remote
 This describes the Z-Wave device *PH-PSR03*, manufactured by *[Philio Technology Corp](http://www.philio-tech.com/)* with the thing type UID of ```philio_phpsr03_00_000```.

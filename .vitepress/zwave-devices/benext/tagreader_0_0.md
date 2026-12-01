@@ -3,7 +3,6 @@ layout: documentation
 title: Tag Reader - ZWave
 ---
 
-{% include base.html %}
 
 # Tag Reader Tag Reader
 This describes the Z-Wave device *Tag Reader*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_tagreader_00_000```.

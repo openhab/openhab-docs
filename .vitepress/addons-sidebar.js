@@ -148,7 +148,18 @@ module.exports = [
       },
       {
         "text": "BigAssFan",
-        "link": "/addons/bindings/bigassfan/"
+        "link": "/addons/bindings/bigassfan/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Overview",
+            "link": "/addons/bindings/bigassfan/"
+          },
+          {
+            "text": "Fans with Firmware 3.x",
+            "link": "/addons/bindings/bigassfan/doc/firmware-3"
+          }
+        ]
       },
       {
         "text": "Bluelink (Hyundai/Kia/Genesis)",

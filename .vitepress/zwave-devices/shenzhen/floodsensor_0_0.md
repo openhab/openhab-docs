@@ -3,7 +3,6 @@ layout: documentation
 title: Flood sensor - ZWave
 ---
 
-{% include base.html %}
 
 # Flood sensor Flood/water sensor
 This describes the Z-Wave device *Flood sensor*, manufactured by *[Shenzhen Neo Electronics Co., Ltd](http://www.szneo.com/)* with the thing type UID of ```shenzhen_floodsensor_00_000```.

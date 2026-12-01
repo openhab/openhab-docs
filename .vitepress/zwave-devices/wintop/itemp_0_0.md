@@ -3,7 +3,6 @@ layout: documentation
 title: ITEMP - ZWave
 ---
 
-{% include base.html %}
 
 # ITEMP Contact and temperature sensor
 This describes the Z-Wave device *ITEMP*, manufactured by *Wintop* with the thing type UID of ```wintop_itemp_00_000```.

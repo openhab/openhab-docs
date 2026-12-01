@@ -3,7 +3,6 @@ layout: documentation
 title: KONOzw - ZWave
 ---
 
-{% include base.html %}
 
 # KONOzw LUX KONOzw Smart Hub Thermostat
 This describes the Z-Wave device *KONOzw*, manufactured by *Johnson Controls* with the thing type UID of ```johnson_konozw_00_000```.

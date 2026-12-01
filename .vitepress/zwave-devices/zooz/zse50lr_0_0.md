@@ -3,7 +3,6 @@ layout: documentation
 title: ZSE50LR - ZWave
 ---
 
-{% include base.html %}
 
 # ZSE50LR Siren and Chime
 This describes the Z-Wave device *ZSE50LR*, manufactured by *[Zooz](http://www.getzooz.com/)* with the thing type UID of ```zooz_zse50lr_00_000```.

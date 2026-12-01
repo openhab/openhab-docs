@@ -3,7 +3,6 @@ layout: documentation
 title: MWMC7 - ZWave
 ---
 
-{% include base.html %}
 
 # MWMC7 Meta Wired Motor Controller 7
 This describes the Z-Wave device *MWMC7*, manufactured by *wiDom* with the thing type UID of ```widom_mwmc7_00_000```.

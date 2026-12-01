@@ -3,7 +3,6 @@ layout: documentation
 title: TZEMT500B - ZWave
 ---
 
-{% include base.html %}
 
 # TZEMT500B Thermostat
 This describes the Z-Wave device *TZEMT500B*, manufactured by *Trane Corporation* with the thing type UID of ```trane_TZEMT500B_00_000```.

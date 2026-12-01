@@ -3,7 +3,6 @@ layout: documentation
 title: MH6-HP - ZWave
 ---
 
-{% include base.html %}
 
 # MH6-HP Programmable Thermostat
 This describes the Z-Wave device *MH6-HP*, manufactured by *[McoHome Technology Co., Ltd](http://www.mcohome.com/)* with the thing type UID of ```mcohome_mh6hp_00_000```.

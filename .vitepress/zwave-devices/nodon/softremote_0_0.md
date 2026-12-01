@@ -3,7 +3,6 @@ layout: documentation
 title: Soft Remote  - ZWave
 ---
 
-{% include base.html %}
 
 # Soft Remote Remote Control
 This describes the Z-Wave device *Soft Remote *, manufactured by *[ID-RF](http://www.nodon.fr/)* with the thing type UID of ```nodon_softremote_00_000```.

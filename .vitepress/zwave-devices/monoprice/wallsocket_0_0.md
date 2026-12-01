@@ -3,7 +3,6 @@ layout: documentation
 title: PID15654 - ZWave
 ---
 
-{% include base.html %}
 
 # PID15654 Z Wave Wall Socket Plug In Receptical
 This describes the Z-Wave device *PID15654*, manufactured by *Monoprice* with the thing type UID of ```monoprice_wallsocket_00_000```.

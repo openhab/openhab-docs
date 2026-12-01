@@ -3,7 +3,6 @@ layout: documentation
 title: Wave i4 - ZWave
 ---
 
-{% include base.html %}
 
 # Wave i4 Z-Wave 4-digital inputs module (110-240 V AC) that controls other devices within the Z-Wave network.
 This describes the Z-Wave device *Wave i4*, manufactured by *Shelly* with the thing type UID of ```shelly_alrezwewi4_00_000```.

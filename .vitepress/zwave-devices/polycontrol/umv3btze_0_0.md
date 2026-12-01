@@ -3,7 +3,6 @@ layout: documentation
 title: UMV3-BTZ - ZWave
 ---
 
-{% include base.html %}
 
 # UMV3-BTZ Danalock Universal Module V3
 This describes the Z-Wave device *UMV3-BTZ*, manufactured by *[Poly-control](https://www.danalock.com/)* with the thing type UID of ```polycontrol_umv3btze_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZV2400TAC-SL-A - ZWave
 ---
 
-{% include base.html %}
 
 # ZV2400TAC-SL-A Knob Smart Dimmer
 This describes the Z-Wave device *ZV2400TAC-SL-A*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_zv2400tacsla_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHWD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHWD Qubino Flush RGBW Dimmer
 This describes the Z-Wave device *ZMNHWD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhwd_00_000```.

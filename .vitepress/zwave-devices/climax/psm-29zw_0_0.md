@@ -3,7 +3,6 @@ layout: documentation
 title: PSM-29ZW - ZWave
 ---
 
-{% include base.html %}
 
 # PSM-29ZW Power Switch with Meter
 This describes the Z-Wave device *PSM-29ZW*, manufactured by *Climax Technology, Ltd.* with the thing type UID of ```climax_psm-29zw_00_000```.

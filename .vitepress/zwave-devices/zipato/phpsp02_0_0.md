@@ -3,7 +3,6 @@ layout: documentation
 title: PSP02 - ZWave
 ---
 
-{% include base.html %}
 
 # PSP02 Door/temp/illumination/motion sensor
 This describes the Z-Wave device *PSP02*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_phpsp02_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: HRT4-ZW - ZWave
 ---
 
-{% include base.html %}
 
 # HRT4-ZW Battery Powered Wall Thermostat
 This describes the Z-Wave device *HRT4-ZW*, manufactured by *Horstmann Controls Limited* with the thing type UID of ```horstmann_hrt4zw_00_000```.

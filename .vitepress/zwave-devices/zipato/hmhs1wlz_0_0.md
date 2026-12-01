@@ -3,7 +3,6 @@ layout: documentation
 title: HM-HS1WL-Z - ZWave
 ---
 
-{% include base.html %}
 
 # HM-HS1WL-Z Smart Water Leakage Sensor
 This describes the Z-Wave device *HM-HS1WL-Z*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_hmhs1wlz_00_000```.

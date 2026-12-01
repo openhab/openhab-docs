@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHYD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHYD Smart Plug 16A
 This describes the Z-Wave device *ZMNHYD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhyd_00_000```.

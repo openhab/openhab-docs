@@ -3,7 +3,6 @@ layout: documentation
 title: HS-FS100+ Flex - ZWave
 ---
 
-{% include base.html %}
 
 # HS-FS100+ Flex Flex Sensor
 This describes the Z-Wave device *HS-FS100+ Flex*, manufactured by *[HomeSeer Technologies](http://www.homeseer.com/)* with the thing type UID of ```homeseer_hsfs100flex_05_018```.

@@ -3,7 +3,6 @@ layout: documentation
 title: KFOB - ZWave
 ---
 
-{% include base.html %}
 
 # KFOB 4 button keyfob
 This describes the Z-Wave device *KFOB*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_kfob_00_000```.

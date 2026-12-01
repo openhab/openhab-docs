@@ -3,7 +3,6 @@ layout: documentation
 title: Z-BRDG-433 - ZWave
 ---
 
-{% include base.html %}
 
 # Z-BRDG-433 Plug in Z-Wave to 433Mhz bridge plus lamp dimmer
 This describes the Z-Wave device *Z-BRDG-433*, manufactured by *[Vision Security](http://www.visionsecurity.com.tw/)* with the thing type UID of ```vision_2gigzbrdg433_00_000```.

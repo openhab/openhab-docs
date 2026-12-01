@@ -3,7 +3,6 @@ layout: documentation
 title: Heating Control - ZWave
 ---
 
-{% include base.html %}
 
 # Heating Control Thermostat for controlling the opentherm protocol
 This describes the Z-Wave device *Heating Control*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_heatingcontrol_00_000```.

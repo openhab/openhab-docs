@@ -3,7 +3,6 @@ layout: documentation
 title: Wave 1PM - ZWave
 ---
 
-{% include base.html %}
 
 # Wave 1PM Z-WaveTM smart switch with power management
 This describes the Z-Wave device *Wave 1PM*, manufactured by *Shelly* with the thing type UID of ```shelly_alrezwew1pm_00_000```.

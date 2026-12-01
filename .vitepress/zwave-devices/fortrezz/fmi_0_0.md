@@ -3,7 +3,6 @@ layout: documentation
 title: FMI - ZWave
 ---
 
-{% include base.html %}
 
 # FMI Flow Meter
 This describes the Z-Wave device *FMI*, manufactured by *FortrezZ LLC* with the thing type UID of ```fortrezz_fmi_00_000```.

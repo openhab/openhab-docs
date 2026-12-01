@@ -3,7 +3,6 @@ layout: documentation
 title: MCO MH5-WH or MH5-EH - ZWave
 ---
 
-{% include base.html %}
 
 # MCO MH5-WH or MH5-EH MCO MH5-WH or MH5-EH
 This describes the Z-Wave device *MCO MH5-WH or MH5-EH*, manufactured by *[McoHome Technology Co., Ltd](http://www.mcohome.com/)* with the thing type UID of ```mcohome_mcomh5wheh_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: TechniSat Shutter - ZWave
 ---
 
-{% include base.html %}
 
 # TechniSat Shutter Shutter wall switch
 This describes the Z-Wave device *TechniSat Shutter*, manufactured by *Technisat* with the thing type UID of ```technisat_shutter_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: HE-TPS02 - ZWave
 ---
 
-{% include base.html %}
 
 # HE-TPS02 Touch Panel Switch Duo
 This describes the Z-Wave device *HE-TPS02*, manufactured by *Heltun* with the thing type UID of ```heltun_hetps02_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: Keypad 2nd Gen - ZWave
 ---
 
-{% include base.html %}
 
 # Keypad 2nd Gen Alarm Keypad 2nd Gen
 This describes the Z-Wave device *Keypad 2nd Gen*, manufactured by *Ring* with the thing type UID of ```ring_keypad_00_000```.

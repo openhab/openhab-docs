@@ -3,7 +3,6 @@ layout: documentation
 title: NM-CO-10x-INT - ZWave
 ---
 
-{% include base.html %}
 
 # NM-CO-10x-INT Carbon Monoxide Detector
 This describes the Z-Wave device *NM-CO-10x-INT*, manufactured by *Sprue Safety Products Ltd* with the thing type UID of ```fireangle_nmco10xint_00_000```.

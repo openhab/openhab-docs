@@ -3,7 +3,6 @@ layout: documentation
 title: DMWV1 - ZWave
 ---
 
-{% include base.html %}
 
 # DMWV1 Dome Water Main Shut Off
 This describes the Z-Wave device *DMWV1*, manufactured by *Elexa Consumer Products Inc.* with the thing type UID of ```elexa_dmwv1_00_000```.

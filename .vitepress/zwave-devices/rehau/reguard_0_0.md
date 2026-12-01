@@ -3,7 +3,6 @@ layout: documentation
 title: RE.GUARD - ZWave
 ---
 
-{% include base.html %}
 
 # RE.GUARD Water leakage detector and meter
 This describes the Z-Wave device *RE.GUARD*, manufactured by *REHAU AG + Co* with the thing type UID of ```rehau_reguard_00_000```.

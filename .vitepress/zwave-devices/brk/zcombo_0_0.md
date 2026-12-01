@@ -3,7 +3,6 @@ layout: documentation
 title: ZCOMBO - ZWave
 ---
 
-{% include base.html %}
 
 # ZCOMBO Smoke and Carbon Monoxide Alarm
 This describes the Z-Wave device *ZCOMBO*, manufactured by *BRK Brands, Inc.* with the thing type UID of ```brk_zcombo_00_000```.

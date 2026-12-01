@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Plug S EU - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Plug S EU The Device is a smart plug/outlet with power measurement and overheating protection.
 This describes the Z-Wave device *Wave Plug S EU*, manufactured by *Shelly* with the thing type UID of ```shelly_waveplugseu_00_000```.

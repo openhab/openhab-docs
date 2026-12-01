@@ -3,7 +3,6 @@ layout: documentation
 title: WDS - ZWave
 ---
 
-{% include base.html %}
 
 # WDS Universal Double Switch
 This describes the Z-Wave device *WDS*, manufactured by *wiDom* with the thing type UID of ```widom_wds_00_000```.

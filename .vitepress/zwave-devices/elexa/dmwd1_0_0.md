@@ -3,7 +3,6 @@ layout: documentation
 title: DMWD1 - ZWave
 ---
 
-{% include base.html %}
 
 # DMWD1 Dome door & window sensor
 This describes the Z-Wave device *DMWD1*, manufactured by *Elexa Consumer Products Inc.* with the thing type UID of ```elexa_dmwd1_00_000```.

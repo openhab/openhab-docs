@@ -3,7 +3,6 @@ layout: documentation
 title: Wave Pro 1PM - ZWave
 ---
 
-{% include base.html %}
 
 # Wave Pro 1PM The Device is a DIN rail mountable 1-channel smart switch with power measurement. It controls the on/off function for one electrical device
 This describes the Z-Wave device *Wave Pro 1PM*, manufactured by *Shelly* with the thing type UID of ```shelly_wavepro1pm_00_000```.

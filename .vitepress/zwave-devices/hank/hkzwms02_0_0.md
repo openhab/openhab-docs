@@ -3,7 +3,6 @@ layout: documentation
 title: HKZW_MS02 - ZWave
 ---
 
-{% include base.html %}
 
 # HKZW_MS02 Motion Sensor
 This describes the Z-Wave device *HKZW_MS02*, manufactured by *[Hank](http://www.hank-tech.com/)* with the thing type UID of ```hank_hkzwms02_00_000```.

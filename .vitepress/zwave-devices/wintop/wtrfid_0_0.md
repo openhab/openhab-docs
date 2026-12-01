@@ -3,7 +3,6 @@ layout: documentation
 title: WTRFID - ZWave
 ---
 
-{% include base.html %}
 
 # WTRFID Mini Keypad RFID
 This describes the Z-Wave device *WTRFID*, manufactured by *Wintop* with the thing type UID of ```wintop_wtrfid_00_000```.

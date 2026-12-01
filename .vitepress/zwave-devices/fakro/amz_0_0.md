@@ -3,7 +3,6 @@ layout: documentation
 title: AMZ - ZWave
 ---
 
-{% include base.html %}
 
 # AMZ Awning Blinds Controller
 This describes the Z-Wave device *AMZ*, manufactured by *Fakro* with the thing type UID of ```fakro_amz_00_000```.

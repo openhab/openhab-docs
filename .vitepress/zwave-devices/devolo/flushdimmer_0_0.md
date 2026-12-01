@@ -3,7 +3,6 @@ layout: documentation
 title: Flush Dimmer - ZWave
 ---
 
-{% include base.html %}
 
 # Flush Dimmer Flush Dimmer
 This describes the Z-Wave device *Flush Dimmer*, manufactured by *Devolo* with the thing type UID of ```devolo_flushdimmer_00_000```.

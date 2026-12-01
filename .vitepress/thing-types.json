@@ -535,6 +535,11 @@
     "label": "Controller"
   },
   {
+    "bindingId": "bigassfan",
+    "id": "bigassfan:fan-v3",
+    "label": "Big Ass Fan (Firmware 3.x)"
+  },
+  {
     "bindingId": "bluelink",
     "id": "bluelink:account",
     "label": "Bluelink Account"

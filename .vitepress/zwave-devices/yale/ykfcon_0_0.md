@@ -3,7 +3,6 @@ layout: documentation
 title: YKFCON - ZWave
 ---
 
-{% include base.html %}
 
 # YKFCON Smart Living Keyfree Smart Lock
 This describes the Z-Wave device *YKFCON*, manufactured by *ASSA ABLOY* with the thing type UID of ```yale_ykfcon_00_000```.

@@ -3,7 +3,6 @@ layout: documentation
 title: RFLDM - ZWave
 ---
 
-{% include base.html %}
 
 # RFLDM ASPIRE RF Plug-In Z-Wave Lamp Dimmer
 This describes the Z-Wave device *RFLDM*, manufactured by *Cooper Wiring Devices* with the thing type UID of ```cooper_rfldmdimmer_00_000```.

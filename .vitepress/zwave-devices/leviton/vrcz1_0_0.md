@@ -3,7 +3,6 @@ layout: documentation
 title: VRCZ1 - ZWave
 ---
 
-{% include base.html %}
 
 # VRCZ1 1-Zone Dimming Controller/ Virtual Matching Dimmer Remote
 This describes the Z-Wave device *VRCZ1*, manufactured by *Leviton* with the thing type UID of ```leviton_vrcz1_00_000```.

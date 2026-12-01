@@ -3,7 +3,6 @@ layout: documentation
 title: 4512725 - ZWave
 ---
 
-{% include base.html %}
 
 # 4512725 Smart plug with thermostat
 This describes the Z-Wave device *4512725*, manufactured by *Namron* with the thing type UID of ```namron_veggplugg_termo_00_000```.

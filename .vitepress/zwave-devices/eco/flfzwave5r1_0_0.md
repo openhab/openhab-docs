@@ -3,7 +3,6 @@ layout: documentation
 title: FLF-ZWAVE5 R1 - ZWave
 ---
 
-{% include base.html %}
 
 # FLF-ZWAVE5 R1 Z-Wave Wireless Flood/Freeze Sensor
 This describes the Z-Wave device *FLF-ZWAVE5 R1*, manufactured by *Ecolink* with the thing type UID of ```eco_flfzwave5r1_00_000```.

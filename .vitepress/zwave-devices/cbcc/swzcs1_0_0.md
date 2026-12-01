@@ -3,7 +3,6 @@ layout: documentation
 title: SW-ZCS-1 - ZWave
 ---
 
-{% include base.html %}
 
 # SW-ZCS-1 Cord Switch
 This describes the Z-Wave device *SW-ZCS-1*, manufactured by *CBCC Domotique SAS* with the thing type UID of ```cbcc_swzcs1_00_000```.

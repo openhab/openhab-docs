@@ -3,7 +3,6 @@ layout: documentation
 title: HS1DS - ZWave
 ---
 
-{% include base.html %}
 
 # HS1DS Window / Door Sensor
 This describes the Z-Wave device *HS1DS*, manufactured by *Z-Wave.Me* with the thing type UID of ```zwaveme_hs1ds_00_000```.

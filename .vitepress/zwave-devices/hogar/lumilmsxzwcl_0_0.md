@@ -3,7 +3,6 @@ layout: documentation
 title: Lumi LM-SxZW (C-L) - ZWave
 ---
 
-{% include base.html %}
 
 # Lumi LM-SxZW (C-L) Z-Wave Switch with 4 on/off light switches
 This describes the Z-Wave device *Lumi LM-SxZW (C-L)*, manufactured by *[Hogar Controls](http://hogarcontrols.com/)* with the thing type UID of ```hogar_lumilmsxzwcl_00_000```.

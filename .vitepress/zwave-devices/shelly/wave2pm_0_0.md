@@ -3,7 +3,6 @@ layout: documentation
 title: Wave 2PM - ZWave
 ---
 
-{% include base.html %}
 
 # Wave 2PM Z-Wave™ smart switch, 2 channels 16 A total current (18 A peak), with power metering
 This describes the Z-Wave device *Wave 2PM*, manufactured by *Shelly* with the thing type UID of ```shelly_wave2pm_00_000```.

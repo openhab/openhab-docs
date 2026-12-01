@@ -3,7 +3,6 @@ layout: documentation
 title: AMZ Solar - ZWave
 ---
 
-{% include base.html %}
 
 # AMZ Solar Solar Awning
 This describes the Z-Wave device *AMZ Solar*, manufactured by *Fakro* with the thing type UID of ```fakro_amzsolar_00_000```.

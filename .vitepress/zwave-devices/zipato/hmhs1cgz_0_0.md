@@ -3,7 +3,6 @@ layout: documentation
 title: HM-HS1CG-Z - ZWave
 ---
 
-{% include base.html %}
 
 # HM-HS1CG-Z Combustible Gas Sensor
 This describes the Z-Wave device *HM-HS1CG-Z*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_hmhs1cgz_00_000```.

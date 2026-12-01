@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHID - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHID Flush on/off thermostat
 This describes the Z-Wave device *ZMNHID*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhid_00_000```.

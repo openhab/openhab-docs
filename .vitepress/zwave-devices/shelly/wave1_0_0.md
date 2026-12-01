@@ -3,7 +3,6 @@ layout: documentation
 title: Wave 1 - ZWave
 ---
 
-{% include base.html %}
 
 # Wave 1 Z-Wave smart switch, potential-free output contact (dry contact)
 This describes the Z-Wave device *Wave 1*, manufactured by *Shelly* with the thing type UID of ```shelly_wave1_00_000```.

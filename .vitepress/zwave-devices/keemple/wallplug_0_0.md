@@ -3,7 +3,6 @@ layout: documentation
 title: KP-SO-02 - ZWave
 ---
 
-{% include base.html %}
 
 # KP-SO-02 Wall Plug Switch
 This describes the Z-Wave device *KP-SO-02*, manufactured by *Keemplecom Limited* with the thing type UID of ```keemple_wallplug_00_000```.

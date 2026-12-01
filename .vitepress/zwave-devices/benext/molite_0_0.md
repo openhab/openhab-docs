@@ -3,7 +3,6 @@ layout: documentation
 title: Molite - ZWave
 ---
 
-{% include base.html %}
 
 # Molite Movement sensor with temperature and light sensor
 This describes the Z-Wave device *Molite*, manufactured by *[BeNext](http://www.benext.eu/)* with the thing type UID of ```benext_molite_00_000```.

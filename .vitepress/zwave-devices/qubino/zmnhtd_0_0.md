@@ -3,7 +3,6 @@ layout: documentation
 title: ZMNHTD - ZWave
 ---
 
-{% include base.html %}
 
 # ZMNHTD Smart Meter
 This describes the Z-Wave device *ZMNHTD*, manufactured by *[Goap](http://www.qubino.com/)* with the thing type UID of ```qubino_zmnhtd_00_000```.

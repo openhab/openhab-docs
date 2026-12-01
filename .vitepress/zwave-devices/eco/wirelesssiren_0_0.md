@@ -3,7 +3,6 @@ layout: documentation
 title: Wireless Siren - ZWave
 ---
 
-{% include base.html %}
 
 # Wireless Siren Z-Wave plus plug in siren
 This describes the Z-Wave device *Wireless Siren*, manufactured by *Ecolink* with the thing type UID of ```eco_wirelesssiren_00_000```.

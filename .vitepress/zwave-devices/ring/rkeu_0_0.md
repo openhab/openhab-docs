@@ -3,7 +3,6 @@ layout: documentation
 title: Keypad - ZWave
 ---
 
-{% include base.html %}
 
 # Keypad Alarm Keypad
 This describes the Z-Wave device *Keypad*, manufactured by *Ring* with the thing type UID of ```ring_rkeu_00_000```.

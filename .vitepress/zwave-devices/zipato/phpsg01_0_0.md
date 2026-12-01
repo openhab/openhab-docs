@@ -3,7 +3,6 @@ layout: documentation
 title: PH-PSG01 - ZWave
 ---
 
-{% include base.html %}
 
 # PH-PSG01 Smoke Sensor
 This describes the Z-Wave device *PH-PSG01*, manufactured by *[Zipato](http://www.zipato.com/)* with the thing type UID of ```zipato_phpsg01_00_000```.

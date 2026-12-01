@@ -3,7 +3,6 @@ layout: documentation
 title: High load switch - ZWave
 ---
 
-{% include base.html %}
 
 # High load switch In wall micromodule single switch
 This describes the Z-Wave device *High load switch*, manufactured by *[Sunricher](www.sunricher.com)* with the thing type UID of ```sunricher_highloadswitch_00_000```.

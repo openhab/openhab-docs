@@ -3,7 +3,6 @@ layout: documentation
 title: CometZ - ZWave
 ---
 
-{% include base.html %}
 
 # CometZ Thermostatic Valve
 This describes the Z-Wave device *CometZ*, manufactured by *Eurotronics* with the thing type UID of ```eurotronic_cometz_00_000```.
