@@ -878,6 +878,8 @@ The app distinguishes between **temporary**, **critical**, and **fatal** errors:
 - **Critical errors** display a full-screen error view, but the app keeps requesting data in the background and returns to the sitemap automatically once it receives a valid response.
 - **Fatal errors** are also shown in a full-screen error view, but the app stops requesting data and cannot recover by itself. Close and reopen the app. This applies to fatal user interface errors and to a settings change while the app is running.
 
+If the required settings (URL and sitemap name) are missing, or the app's stored settings are unavailable — for example after the app's settings storage was cleared — the app shows the configuration error view instead of starting, rather than failing with an internal error.
+
 #### Temporary errors (toast notification)
 
 - Most communication-related issues when requesting the sitemap.
