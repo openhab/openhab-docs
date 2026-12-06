@@ -1,0 +1,6 @@
+<svg width="600px" height="600px" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1" stroke="none" stroke-width="1">
+    <text x="560" y="232" text-anchor="end" dominant-baseline="central" fill="rgb(230, 74, 25)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="184" font-weight="900" letter-spacing="-5">YAML:</text>
+    <text x="560" y="376" text-anchor="end" dominant-baseline="central" fill="rgb(33, 150, 243)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="102" font-weight="800" letter-spacing="-1">composer</text>
+  </g>
+</svg>
