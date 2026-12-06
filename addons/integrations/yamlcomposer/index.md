@@ -5,6 +5,7 @@ title: YAML Composer - System Integrations
 type: io
 description: YAML Composer introduces extended YAML features that make openHAB configuration more modular, reusable, and maintainable. These features let you structure configuration as composable building blocks rather than large, repetitive files.
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.io.yamlcomposer/README.md
+logo: "/logos/yamlcomposer.svg"
 install: manual
 children:
 - - doc/basics
@@ -42,6 +43,8 @@ head:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # YAML Composer
+
+<AddonLogo />
 
 YAML Composer introduces extended YAML features that make openHAB configuration more modular, reusable, and maintainable. These features let you structure configuration as composable building blocks rather than large, repetitive files.
 
