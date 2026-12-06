@@ -2215,6 +2215,11 @@
     "label": "Energi Data Service"
   },
   {
+    "bindingId": "energycharts",
+    "id": "energycharts:prices",
+    "label": "Energy-Charts Prices"
+  },
+  {
     "bindingId": "energyforecast",
     "id": "energyforecast:price-forecast",
     "label": "Price Forecast"
@@ -9313,6 +9318,11 @@
     "bindingId": "tado",
     "id": "tado:mobiledevice",
     "label": "Mobile Device"
+  },
+  {
+    "bindingId": "tailwind",
+    "id": "tailwind:iq3",
+    "label": "TailWind iQ3"
   },
   {
     "bindingId": "tankerkoenig",

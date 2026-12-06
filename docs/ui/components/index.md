@@ -106,7 +106,16 @@ Refer to the [`oh-card` Style](./oh-card.html#style) documentation to learn abou
 | [`oh-grid-col`](./oh-grid-col.html) |  [Layout Grid Column](./oh-grid-col.html) | A column in a grid layout |
 | [`oh-grid-layout`](./oh-grid-layout.html) |  [Fixed Grid Layout](./oh-grid-layout.html) | Arranges widgets on a grid of squares with user-defined sizes |
 | [`oh-grid-row`](./oh-grid-row.html) |  [Layout Grid Row](./oh-grid-row.html) | A row in a grid layout |
+| [`oh-layout-page`](./oh-layout-page.html) |  [Layout Page](./oh-layout-page.html) | Root component for responsive and fixed layout pages |
 | [`oh-masonry`](./oh-masonry.html) |  [Masonry Layout](./oh-masonry.html) | Arranges widgets automatically depending on the screen size |
+
+
+## Tabbed Pages & Tabs
+
+| Component | Name | Description |
+|--------|------|-------------|
+| [`oh-tabs-page`](./oh-tabs-page.html) |  [Tabbed page](./oh-tabs-page.html) | Displays pages in a tabbed layout |
+| [`oh-tab`](./oh-tab.html) |  [Tab](./oh-tab.html) | Displays a widget in a tab |
 
 
 ## Map Page & Markers

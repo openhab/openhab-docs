@@ -464,6 +464,10 @@ module.exports = [
         "link": "/addons/bindings/energyforecast/"
       },
       {
+        "text": "Energy-Charts",
+        "link": "/addons/bindings/energycharts/"
+      },
+      {
         "text": "Enigma2",
         "link": "/addons/bindings/enigma2/"
       },
@@ -1782,6 +1786,10 @@ module.exports = [
       {
         "text": "tado°",
         "link": "/addons/bindings/tado/"
+      },
+      {
+        "text": "TailWind",
+        "link": "/addons/bindings/tailwind/"
       },
       {
         "text": "Tankerkönig",
