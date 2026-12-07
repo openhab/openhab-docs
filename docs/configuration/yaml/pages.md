@@ -63,14 +63,14 @@ pages:
 
 YAML pages support the following component names for the page type you are defining:
 
-| Component        | Description                                                                                                                                                         |
-|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `oh-home-page`   | The Home Page is a unique page that configures how the default page is displayed when the main openHAB URL is accessed.                                             |
-| `oh-layout-page` | [Layout Pages](/docs/ui/layout-pages.html) are used in the main web user interface to display widgets in an organized manner (responsive or fixed-grid layouts). |
-| `oh-tabs-page`   | [Tabbed Pages](/docs/ui/tabbed-pages.html) to create composite pages that display other Pages in tabs.                                                           |
-| `oh-map-page`    | [Map Pages](/docs/ui/map-pages.html) displays fixed markers or Location items on a map; supports markers and circle markers.                                     |
-| `oh-plan-page`   | [Floorplan Pages](/docs/ui/floorplan-pages.html) displays markers or elements over a custom image background with zoom and pan.                                  |
-| `oh-chart-page`  | [Chart Pages](/docs/ui/chart-pages.html) display historical values in a full-screen chart.                                                                       |
+| Component Reference                                       | Concept                                          | Description                                                                                                             |
+|-----------------------------------------------------------|--------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| [oh-home-page](/docs/ui/components/oh-home-page.html)     | [Home Page](/docs/ui/#the-home-page)             | The Home Page is a unique page that configures how the default page is displayed when the main openHAB URL is accessed. |
+| [oh-layout-page](/docs/ui/components/oh-layout-page.html) | [Layout Pages](/docs/ui/layout-pages.html)       | Used in the main web user interface to display widgets in an organized manner (responsive or fixed-grid layouts).       |
+| [oh-tabs-page](/docs/ui/components/oh-tabs-page.html)     | [Tabbed Pages](/docs/ui/tabbed-pages.html)       | Create composite pages that display other Pages in tabs.                                                                |
+| [oh-map-page](/docs/ui/components/oh-map-page.html)       | [Map Pages](/docs/ui/map-pages.html)             | Display fixed markers or Location items on a map; supports markers and circle markers.                                  |
+| [oh-plan-page](/docs/ui/components/oh-plan-page.html)     | [Floorplan Pages](/docs/ui/floorplan-pages.html) | Display markers or elements over a custom image background with zoom and pan.                                           |
+| [oh-chart-page](/docs/ui/components/oh-chart-page.html)        | [Chart Pages](/docs/ui/chart-pages.html)         | Display historical values in a full-screen chart.                                                                       |
 
 ### Example
 
