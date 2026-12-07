@@ -158,10 +158,11 @@ Refer to the [`oh-card` Style](./oh-card.html#style) documentation to learn abou
 | [`oh-chart-toolbox`](./oh-chart-toolbox.html) |  [Toolbox](./oh-chart-toolbox.html) |  |
 
 
-## Home Page Cards
+## Home Page Components
 
 | Component | Name | Description |
 |--------|------|-------------|
+| [`oh-home-page`](./oh-home-page.html) |  [Home page](./oh-home-page.html) | The root component for the openHAB home page |
 | [`oh-location-card`](./oh-location-card.html) |  [Location Card](./oh-location-card.html) | A card showing model items in a certain location |
 | [`oh-equipment-card`](./oh-equipment-card.html) |  [Equipment Card](./oh-equipment-card.html) | A card showing model items belonging to a certain equipment class |
 | [`oh-property-card`](./oh-property-card.html) |  [Property Card](./oh-property-card.html) | A card showing model items related to a certain property |
