@@ -25,7 +25,7 @@ head:
 
 This add-on allows you to use your older ECMAScript 5.1 code on newer Java versions until the code is migrated to ECMAScript 2021+.
 It should only be installed for providing backwards compatibility.
-When writing new code it is preferred to do this using ECMAScript 2021+ for which support is provided by installing the [JavaScript Scripting](https://www.openhab.org/addons/automation/jsscripting/) add-on.
+When writing new code it is preferred to do this using ECMAScript 2021+ for which support is provided by installing the [JavaScript Scripting](/addons/automation/jsscripting/) add-on.
 
 This add-on uses a standalone [Nashorn Engine](https://github.com/openjdk/nashorn) to run ECMAScript 5.1 code.
 The Nashorn Engine was pre-installed in openHAB 2 and openHAB 3 because it was part of Java.

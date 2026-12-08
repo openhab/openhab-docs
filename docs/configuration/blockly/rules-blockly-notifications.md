@@ -18,7 +18,7 @@ head:
 
 ## Introduction
 
-By using your [openHAB Cloud](https://www.openhab.org/addons/integrations/openhabcloud/) account, these blocks can be used to send notifications to relevant connected mobile devices.
+By using your [openHAB Cloud](/addons/integrations/openhabcloud/) account, these blocks can be used to send notifications to relevant connected mobile devices.
 Notifications can be used as push message to devices running the openHAB client.
 The reason why this is done via the openHAB cloud is that it allows to send notifications via Apple's and Google's push notification services, which is the only way to reliably send notifications to mobile devices as openHAB's cloud is a trusted source for both.
 

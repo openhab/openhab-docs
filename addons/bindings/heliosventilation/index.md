@@ -31,7 +31,7 @@ Setup the device as described in </docs/administration/serial.html>.
 
 The binding will use the remote control address 15 for communication, so make sure that this is not assigned to a physically present remote control.
 
-For Helios ventilation devices supporting the easyControls web interface, the separate [Helios easyControls binding](https://www.openhab.org/addons/bindings/modbus.helioseasycontrols/) can be used.
+For Helios ventilation devices supporting the easyControls web interface, the separate [Helios easyControls binding](/addons/bindings/modbus.helioseasycontrols/) can be used.
 
 ## Supported Things
 

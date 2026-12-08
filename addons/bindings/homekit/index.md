@@ -24,7 +24,7 @@ head:
 <AddonLogo />
 
 This binding allows pairing with HomeKit accessories and **imports** their services as channel groups and their respective service- characteristics as channels.
-Do not confuse this with the [HomeKit system integration](https://www.openhab.org/addons/integrations/homekit/) which **exports** openHAB Items to a HomeKit controller.
+Do not confuse this with the [HomeKit system integration](/addons/integrations/homekit/) which **exports** openHAB Items to a HomeKit controller.
 
 ## Supported Things
 

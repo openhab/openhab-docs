@@ -74,7 +74,7 @@ If in doubt, you can use the [Event Monitor in the Developer Sidebar](/docs/tuto
 
 ## Using the Stream URL
 
-You can send the `stream` channel that holds a URL for a stream to the `playuri` channel of the [Chromecast Binding](https://www.openhab.org/addons/bindings/chromecast/#channels) or the `stream` channel of the [Squeezebox Binding](https://www.openhab.org/addons/bindings/squeezebox/#player-channels).
+You can send the `stream` channel that holds a URL for a stream to the `playuri` channel of the [Chromecast Binding](/addons/bindings/chromecast/#channels) or the `stream` channel of the [Squeezebox Binding](/addons/bindings/squeezebox/#player-channels).
 To make this easier without needing to setup a rule to forward the stream, you can use this [widget found in the marketplace](https://community.openhab.org/t/radio-browser-basic-widget-for-finding-internet-radio-streams-with-the-ui/153783) without needing to create any rules.
 The widget is probably the easiest way to get started and have a play with what is possible.
 

@@ -259,7 +259,7 @@ It then performs all the same steps that the upgrade script and which are perfor
 
 ### Universal Plug and Play (UPnP)
 
-Some bindings, like e.g. [SONOS](https://www.openhab.org/addons/bindings/sonos/), depend on the common [UPnP](https://en.wikipedia.org/wiki/Universal_Plug_and_Play) communication infrastructure installed with openHAB.
+Some bindings, like e.g. [SONOS](/addons/bindings/sonos/), depend on the common [UPnP](https://en.wikipedia.org/wiki/Universal_Plug_and_Play) communication infrastructure installed with openHAB.
 The protocol is based on IP multicast messages, which are limited to a local subnet.
 In case you have multiple network adapters in your system (which is the case if you use docker), it is necessary to inform openHAB what interface shall be used for UPnP discovery and communication.
 If more than one IP address is assigend to the interface, the address to use must be specified as well.

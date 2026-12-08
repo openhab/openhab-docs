@@ -505,7 +505,7 @@ Create the file `/usr/lib/systemd/system/openhab.service` with the following con
 ```ini
 [Unit]
 Description=openHAB - empowering the smart home
-Documentation=/docs/
+Documentation=https://www.openhab.org/docs/
 Documentation=https://community.openhab.org
 Wants=network-online.target
 After=network-online.target
@@ -544,7 +544,7 @@ The output of `status` after a successful execution should be similar to:
  openhab.service - openHAB - empowering the smart home
    Loaded: loaded (/usr/lib/systemd/system/openhab.service; enabled)
    Active: active (running) since Thu 2016-08-14 01:16:00 GMT; 18h ago
-     Docs: /docs/
+     Docs: https://www.openhab.org/docs/
            https://community.openhab.org
 ```
 

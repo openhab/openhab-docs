@@ -46,17 +46,17 @@ In general, the code that Blockly generates is JavaScript (aka ECMAScript).
 
 ::: tip
 
-Important: For Blockly to work, you need to have the [Javascript Scripting Addon](https://www.openhab.org/addons/automation/jsscripting/) (aka GraalJS) installed.
+Important: For Blockly to work, you need to have the [Javascript Scripting Addon](/addons/automation/jsscripting/) (aka GraalJS) installed.
 
 :::
 
 ### openHAB 3 / openHAB 4  to openHAB 4.3 or Later - Migration
 
-From openHAB 4 onwards, the script engine is GraalJS provided by the [JS Scripting Addon](https://www.openhab.org/addons/automation/jsscripting/), **ECMAScript 2022**, when Blockly creates new scripts.
+From openHAB 4 onwards, the script engine is GraalJS provided by the [JS Scripting Addon](/addons/automation/jsscripting/), **ECMAScript 2022**, when Blockly creates new scripts.
 openHAB versions before 4.3 could use **ECMAScript 2022** or **NashornJS** with **ECMAScript 5.1**, either installed by default or installed through an Addon.
 **NashornJS** is no longer an option with openHAB 4.3 or later. Therefore the generated Blockly code needs to be converted to **ECMAScript 2022**.
 
-Converting is as easy as making sure the [JS Scripting Addon](https://www.openhab.org/addons/automation/jsscripting/) is installed, and opening your Blockly script.
+Converting is as easy as making sure the [JS Scripting Addon](/addons/automation/jsscripting/) is installed, and opening your Blockly script.
 The UI will indicate your script has been generated with an older version and needs to be saved again.
 From that point onwards, things should work as before.
 
@@ -236,7 +236,7 @@ See [Ephemeris](rules-blockly-ephemeris.html) section.
 
 ### Notifications
 
-For use with your [openHAB cloud](https://www.openhab.org/addons/integrations/openhabcloud/) account, these blocks can be used to send notifications to relevant connected devices.
+For use with your [openHAB cloud](/addons/integrations/openhabcloud/) account, these blocks can be used to send notifications to relevant connected devices.
 Notifications can be used as push message to devices running the openHAB client.
 
 [![Notifications](../images/blockly/blockly-notifications-small.png "Notifications")

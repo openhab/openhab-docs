@@ -44,7 +44,7 @@ UDP events are captured to reflect changes for:
 - Total Time
 - MusicCast Link
 
-If your Yamaha model doesn't support the MusicCast protocol, try the [Yamaha Receiver Binding](https://www.openhab.org/addons/bindings/yamahareceiver/#yamaha-receiver-binding) instead.
+If your Yamaha model doesn't support the MusicCast protocol, try the [Yamaha Receiver Binding](/addons/bindings/yamahareceiver/#yamaha-receiver-binding) instead.
 
 The Yamaha Receiver will send update messages to UDP port 41100.
 

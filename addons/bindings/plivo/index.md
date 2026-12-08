@@ -201,7 +201,7 @@ This eliminates the need for port forwarding, reverse proxies, or a public IP ad
 
 **Requirements:**
 
-- The [openHAB Cloud Connector](https://www.openhab.org/addons/integrations/openhabcloud/) add-on must be installed and connected
+- The [openHAB Cloud Connector](/addons/integrations/openhabcloud/) add-on must be installed and connected
 
 **Setup:**
 

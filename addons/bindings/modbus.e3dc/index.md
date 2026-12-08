@@ -366,7 +366,7 @@ In the above picture there are two graphs
 
 With the above setup you have now a great visualization and overview regarding your electric production and consumption.
 Now use the Power of openHAB and cross connect your data.
-For example you can use the [OpenweatherMap API Binding](https://www.openhab.org/addons/bindings/openweathermap/)
+For example you can use the [OpenweatherMap API Binding](/addons/bindings/openweathermap/)
 the cloudiness in Percent.
 With a modified *.persist file I store the cloudiness forecast also in the database
 

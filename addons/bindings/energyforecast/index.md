@@ -49,14 +49,14 @@ Check in beforehand if your [price zone](https://www.energyforecast.de/api-docs/
 #### Calculate Gross Price
 
 `fixCost` shall be net costs which will be added to the net energy price.
-If you've already one or more items holding fix cost values consider to [calculate the future prices in a rule](https://www.openhab.org/addons/bindings/energidataservice/#time-series).
-Use [VAT Transformation Service](https://www.openhab.org/addons/transformations/vat/) to calculate the gross price.
+If you've already one or more items holding fix cost values consider to [calculate the future prices in a rule](/addons/bindings/energidataservice/#time-series).
+Use [VAT Transformation Service](/addons/transformations/vat/) to calculate the gross price.
 
 ## Channels
 
 All channels delivering `timeseries` information.
 Attaching items which are bound only to `rrd4j` persistence will not work.
-If you don't have a database installed [InMemory persistence](https://www.openhab.org/addons/persistence/inmemory/) can be used.
+If you don't have a database installed [InMemory persistence](/addons/persistence/inmemory/) can be used.
 
 ### Group `price`
 

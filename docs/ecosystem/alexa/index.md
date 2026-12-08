@@ -571,7 +571,7 @@ It is important to note that not all the attributes listed below are [available]
 
 Items that represent the feed from a security camera.
 
-It requires installing the [IP Camera binding](https://www.openhab.org/addons/bindings/ipcamera/) to create a [HLS live stream](https://www.openhab.org/addons/bindings/ipcamera/#hls-http-live-streaming), and running your [openHAB server behind a reverse proxy](/docs/installation/security.html#running-openhab-behind-a-reverse-proxy) that can be accessed over HTTPS on your local network and port 443 using a valid SSL certificate.
+It requires installing the [IP Camera binding](/addons/bindings/ipcamera/) to create a [HLS live stream](/addons/bindings/ipcamera/#hls-http-live-streaming), and running your [openHAB server behind a reverse proxy](/docs/installation/security.html#running-openhab-behind-a-reverse-proxy) that can be accessed over HTTPS on your local network and port 443 using a valid SSL certificate.
 
 Once setup, configure the item linked to the binding `hlsUrl` channel and set the metadata parameter `proxyBaseUrl="https://openhab.myserver.tld"` pointing to your openHAB subdomain proxy base URL. This will cause the skill to provide a stream URL to your Echo device, when requested, that should be accessible at `https://openhab.myserver.tld/ipcamera/camera1/ipcamera.m3u8` along with a static image URL, replacing the extension with `.jpg`. If your server requires basic authentication, set the `username` and `password` parameters.
 
@@ -1106,12 +1106,12 @@ Items that represents a color temperature. It is important to note that temperat
   * Dimmer (Colder `0%` to warmer `100%` based on defined temperature range for bindings integration)
   * Number(:Temperature) (Color temperature value in Kelvin for custom integration)
 * Supported binding presets:
-  * [hue](https://www.openhab.org/addons/bindings/hue/) [color=`2000:6500`, white=`2200:6500`]
-  * [lifx](https://www.openhab.org/addons/bindings/lifx/) [color=`2500:9000`, white=`2700:6500`]
-  * [milight](https://www.openhab.org/addons/bindings/milight/) [color=`2700:6500`, white=`2700:6500`]
-  * [tradfri](https://www.openhab.org/addons/bindings/tradfri/) [color=`1780:6000`, white=`2200:4000`]
-  * [tplinksmarthome](https://www.openhab.org/addons/bindings/tplinksmarthome/) [color=`2500:9000`, white=`2700:6500`]
-  * [yeelight](https://www.openhab.org/addons/bindings/yeelight/) [color=`1700:6500`, white=`2700:6500`]
+  * [hue](/addons/bindings/hue/) [color=`2000:6500`, white=`2200:6500`]
+  * [lifx](/addons/bindings/lifx/) [color=`2500:9000`, white=`2700:6500`]
+  * [milight](/addons/bindings/milight/) [color=`2700:6500`, white=`2700:6500`]
+  * [tradfri](/addons/bindings/tradfri/) [color=`1780:6000`, white=`2200:4000`]
+  * [tplinksmarthome](/addons/bindings/tplinksmarthome/) [color=`2500:9000`, white=`2700:6500`]
+  * [yeelight](/addons/bindings/yeelight/) [color=`1700:6500`, white=`2700:6500`]
 * Supported metadata parameters:
   * binding=`<id>`
     * id formatted as:
@@ -1561,15 +1561,15 @@ Items that represent the heating/cooling mode of a thermostat.
   * String [OFF="off", HEAT="heat", COOL="cool", AUTO="auto", ECO="eco"]
   * Switch [OFF="OFF", HEAT="ON"]
 * Supported binding presets:
-  * [broadlinkthermostat](https://www.openhab.org/addons/bindings/broadlinkthermostat/) [HEAT="manual", AUTO="auto"]
-  * [daikin](https://www.openhab.org/addons/bindings/daikin/) [HEAT="HEAT", COOL="COLD", AUTO="AUTO"]
-  * [ecobee](https://www.openhab.org/addons/bindings/ecobee/) [OFF="off", HEAT="heat", COOL="cool", AUTO="auto"]
-  * [insteon](https://www.openhab.org/addons/bindings/insteon/) [OFF=0, HEAT=1, COOL=2, AUTO=3]
-  * [max](https://www.openhab.org/addons/bindings/max/) [HEAT="MANUAL", AUTO="AUTOMATIC", ECO="VACATION"]
-  * [nest](https://www.openhab.org/addons/bindings/nest/) [OFF="OFF", HEAT="HEAT", COOL="COOL", AUTO="HEAT_COOL", ECO="ECO"]
-  * [radiothermostat](https://www.openhab.org/addons/bindings/radiothermostat/) [OFF=0, HEAT=1, COOL=2, AUTO=3]
-  * [venstarthermostat](https://www.openhab.org/addons/bindings/venstarthermostat/) [OFF="off", HEAT="heat", COOL="cool", AUTO="auto"]
-  * [zwave](https://www.openhab.org/addons/bindings/zwave/) [OFF=0, HEAT=1, COOL=2, AUTO=3]
+  * [broadlinkthermostat](/addons/bindings/broadlinkthermostat/) [HEAT="manual", AUTO="auto"]
+  * [daikin](/addons/bindings/daikin/) [HEAT="HEAT", COOL="COLD", AUTO="AUTO"]
+  * [ecobee](/addons/bindings/ecobee/) [OFF="off", HEAT="heat", COOL="cool", AUTO="auto"]
+  * [insteon](/addons/bindings/insteon/) [OFF=0, HEAT=1, COOL=2, AUTO=3]
+  * [max](/addons/bindings/max/) [HEAT="MANUAL", AUTO="AUTOMATIC", ECO="VACATION"]
+  * [nest](/addons/bindings/nest/) [OFF="OFF", HEAT="HEAT", COOL="COOL", AUTO="HEAT_COOL", ECO="ECO"]
+  * [radiothermostat](/addons/bindings/radiothermostat/) [OFF=0, HEAT=1, COOL=2, AUTO=3]
+  * [venstarthermostat](/addons/bindings/venstarthermostat/) [OFF="off", HEAT="heat", COOL="cool", AUTO="auto"]
+  * [zwave](/addons/bindings/zwave/) [OFF=0, HEAT=1, COOL=2, AUTO=3]
 * Supported metadata parameters:
   * OFF=`<state>`
   * HEAT=`<state>`
@@ -1927,7 +1927,7 @@ Items that represent components of a device that can be toggled on or off. Multi
 * Alexa will respond with "Sorry the hub that *device* is connected to is not responding, please check its network connection and power supply".
 * It indicates that your openHAB server is not accessible through [myopenHAB](https://myopenhab.org) cloud service.
 * To resolve this error, make sure that your server is running, your openHAB cloud service is configured with mode set to "Notifications & Remote Access", and showing online under your myopenHAB account. For users that have setup their own custom skill, make sure that the proper server base URL was configured in `ask-resources.json`.
-* For users running openHAB 2.4, there is a known issue when running the [Amazon Echo Control](https://www.openhab.org/addons/bindings/amazonechocontrol/) binding, associated to that release, that affects the server accessibility. In this instance, make sure to upgrade your server to 2.5 or above.
+* For users running openHAB 2.4, there is a known issue when running the [Amazon Echo Control](/addons/bindings/amazonechocontrol/) binding, associated to that release, that affects the server accessibility. In this instance, make sure to upgrade your server to 2.5 or above.
 
 ### Temperature Out Of Range
 
@@ -2197,10 +2197,10 @@ openHAB has two other integrations for Amazon Alexa that can be used in conjunct
 
 ### Amazon Echo Control Binding
 
-Control Amazon Echo devices from your openHAB.  This allows openHAB to send commands to a echo device and control its ability to play music, set alarms, change the volume and use it a Text-To-Speech output device. See the [Amazon Echo Control Binding](https://www.openhab.org/addons/bindings/amazonechocontrol/) for more information..
+Control Amazon Echo devices from your openHAB.  This allows openHAB to send commands to a echo device and control its ability to play music, set alarms, change the volume and use it a Text-To-Speech output device. See the [Amazon Echo Control Binding](/addons/bindings/amazonechocontrol/) for more information..
 
 ### Hue Emulation Service
 
-Hue Emulation exposes openHAB items as Hue devices to other Hue HTTP API compatible applications like an Amazon Echo, Google Home or any Hue compatible application. This is done on the local network and does not require the cloud service. See the [Hue Emulation Service](https://www.openhab.org/addons/integrations/hueemulation/) for more information.
+Hue Emulation exposes openHAB items as Hue devices to other Hue HTTP API compatible applications like an Amazon Echo, Google Home or any Hue compatible application. This is done on the local network and does not require the cloud service. See the [Hue Emulation Service](/addons/integrations/hueemulation/) for more information.
 
 <EditPageLink/>

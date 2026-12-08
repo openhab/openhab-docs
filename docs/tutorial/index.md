@@ -30,7 +30,7 @@ If this does not make sense at the moment, don't worry, just continue on with th
 When using the UI method you will notice that most configuration screens will have a "Code" tab.
 If you run into problems or want to share something that you've created through the UI, click on the "Code" tab and post that YAML to the forum ( [using code fences](https://community.openhab.org/t/how-to-use-code-fences/38383) ) instead of, or in addition to using screen shots.
 
-You can review the reference documentation for details on the text based approach here </docs/configuration/>.
+You can review the reference documentation for details on the text based approach here [https://www.openhab.org/docs/configuration/](/docs/configuration/).
 Whilst it is possible to mix the two, for example use the UI for things and files for items, doing this is not recommended as it increases complexity.
 
 To help you choose between the two approaches, the following is a summary of the pros & cons for each:

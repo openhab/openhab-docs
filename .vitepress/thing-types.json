@@ -5530,6 +5530,51 @@
     "label": "myVAILLANT Zone"
   },
   {
+    "bindingId": "nadavr",
+    "id": "nadavr:avr",
+    "label": "NAD AV Receiver"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:t187",
+    "label": "NAD T 187 Preamp Processor"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:t765",
+    "label": "NAD T 765 Receiver"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:t775",
+    "label": "NAD T 775 Receiver"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:t777",
+    "label": "NAD T 777 Receiver"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:t778",
+    "label": "NAD T 778 Receiver"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:t785",
+    "label": "NAD T 785 Receiver"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:t787",
+    "label": "NAD T 787 Receiver"
+  },
+  {
+    "bindingId": "nadavr",
+    "id": "nadavr:c427",
+    "label": "NAD C 427 Tuner"
+  },
+  {
     "bindingId": "nanoleaf",
     "id": "nanoleaf:controller",
     "label": "@text/thing-type.nanoleaf.controller.name"

@@ -27,7 +27,7 @@ This binding connects openHAB with Yamaha receivers of product lines CX-A5000, R
 
 If your hardware is on the list but still does not work, please file a bug report!
 
-If your Yamaha receiver is not on the list, it likely is a newer model that supports MusicCast; try the [MusicCast Binding](https://www.openhab.org/addons/bindings/yamahamusiccast/) instead.
+If your Yamaha receiver is not on the list, it likely is a newer model that supports MusicCast; try the [MusicCast Binding](/addons/bindings/yamahamusiccast/) instead.
 
 ## Supported Things
 

@@ -145,7 +145,7 @@ Replace "dnf" with "yum" for older Red Hat based OSes.
 
 ### Manual Installations
 
-Note that openHAB (since version 5) now requires a 64-bit Java 21 runtime, so please make sure to [install such a JVM](https://next.openhab.org/docs/installation/#prerequisites) before continuing.
+Note that openHAB (since version 5) now requires a 64-bit Java 21 runtime, so please make sure to [install such a JVM](/docs/installation/#prerequisites) before continuing.
 
 Official update scripts are available that let you update your 2.x installation to version 3.0:
 

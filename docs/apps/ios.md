@@ -236,7 +236,7 @@ Clicking this when the Main UI is already visible will force a reload of the Mai
 
 ## Push Notifications
 
-The [openHAB Cloud Connector](https://next.openhab.org/addons/integrations/openhabcloud/)  allows users to send push notifications mobile devices registered with an [openHAB Cloud instance](https://github.com/openhab/openhab-cloud) such as [myopenHAB.org](https://www.myopenhab.org).
+The [openHAB Cloud Connector](/addons/integrations/openhabcloud/)  allows users to send push notifications mobile devices registered with an [openHAB Cloud instance](https://github.com/openhab/openhab-cloud) such as [myopenHAB.org](https://www.myopenhab.org).
 
 <p float="left">
 <img alt="Notifications" src="./images/notifications.png" width="500">
@@ -250,7 +250,7 @@ Push Notifications on iOS support:
 - Collapsible / updated notifications
 - Removing notifications
 
-See [Cloud Push Notifications](https://www.openhab.org/addons/integrations/openhabcloud/#cloud-notification-actions) for more information on sending push notifications from rules.
+See [Cloud Push Notifications](/addons/integrations/openhabcloud/#cloud-notification-actions) for more information on sending push notifications from rules.
 
 Also see [Action Syntax](#action-syntax) for more information on actions that can be included in push notifications.
 

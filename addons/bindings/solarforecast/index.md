@@ -102,7 +102,7 @@ This gives the user the possibility to define an own update strategy in rules.
 See [manual update rule example](#solcast-manual-update) to update Solcast forecast data
 
 - after startup
-- every 2 hours only during daytime using [Astro Binding](https://www.openhab.org/addons/bindings/astro/)
+- every 2 hours only during daytime using [Astro Binding](/addons/bindings/astro/)
 
 With boolean configuration `guessActuals = true`, the binding will take the previous forecast data and use them as _actual values_.
 This will save one API call.
@@ -152,7 +152,7 @@ The `api-count` channel delivers a JSON object with 3 different counters:
 
 <img src="doc/APICountTransformation.png" alt="API Count Transformation Example" width="320" height="300"/>
 
-You can connect a Number item to this channel using a [JSONPATH transformation](https://www.openhab.org/addons/transformations/jsonpath/), referring to the desired JSON key, e.g., `$.200`.
+You can connect a Number item to this channel using a [JSONPATH transformation](/addons/transformations/jsonpath/), referring to the desired JSON key, e.g., `$.200`.
 
 ## ForecastSolar Configuration
 

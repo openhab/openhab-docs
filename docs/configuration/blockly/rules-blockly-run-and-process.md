@@ -90,7 +90,7 @@ _Function:_ Retrieve event context related information of the rule
 A rule carries contextual information when triggered - this block can retrieve that information.
 
 - The rule trigger type defines which of the attributes are available to the rule - the types available depend on the trigger type of the rule.
-- For more detailed information see [UI Event Object](https://next.openhab.org/addons/automation/jsscripting/#ui-event-object) or [openHAB Events](/docs/developer/utils/events.html).
+- For more detailed information see [UI Event Object](/addons/automation/jsscripting/#ui-event-object) or [openHAB Events](/docs/developer/utils/events.html).
 
 Here is a list of possible values that can be retrieved.
 
@@ -115,15 +115,15 @@ The block adds a selection drop down in case a state or command is returned:
 
 openHAB provides many [transformations](/docs/configuration/transformations.html):
 
-- [Map](https://www.openhab.org/addons/transformations/map/)
-- [Regex](https://www.openhab.org/addons/transformations/regex/)
-- [JsonPath](https://www.openhab.org/addons/transformations/jsonpath/)
-- [Binary to Json](https://www.openhab.org/addons/transformations/bin2json/)
-- [Exec](https://www.openhab.org/addons/transformations/exec/)
-- [Jinja](https://www.openhab.org/addons/transformations/jinja/)
-- [Scale](https://www.openhab.org/addons/transformations/scale/)
-- [XPath](https://www.openhab.org/addons/transformations/xpath/)
-- [XSLT](https://www.openhab.org/addons/transformations/xslt/)
+- [Map](/addons/transformations/map/)
+- [Regex](/addons/transformations/regex/)
+- [JsonPath](/addons/transformations/jsonpath/)
+- [Binary to Json](/addons/transformations/bin2json/)
+- [Exec](/addons/transformations/exec/)
+- [Jinja](/addons/transformations/jinja/)
+- [Scale](/addons/transformations/scale/)
+- [XPath](/addons/transformations/xpath/)
+- [XSLT](/addons/transformations/xslt/)
 
 The following describes examples for Map, Regex, and JsonPath
 

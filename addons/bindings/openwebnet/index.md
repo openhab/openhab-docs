@@ -467,7 +467,7 @@ Bridge openwebnet:zb_gateway:myZBgateway  [ serialPort="COM3" ] {
 Example items linked to MyHOME - BUS/SCS devices:
 
 NOTE: lights, blinds and zones (thermostat) can be handled from personal assistants (Google Home, Alexa).
-In the following example some `Google Assistant` (`ga="..."`) and `HomeKit` (`homekit="..."`) metadata were added as examples according to the [documentation for Google Assistant integration on openHAB](/docs/ecosystem/google-assistant) and [the openHAB HomeKit Add-on documentation](https://www.openhab.org/addons/integrations/homekit/): see the specific openHAB documentation for updated configurations and more metadata options.
+In the following example some `Google Assistant` (`ga="..."`) and `HomeKit` (`homekit="..."`) metadata were added as examples according to the [documentation for Google Assistant integration on openHAB](/docs/ecosystem/google-assistant) and [the openHAB HomeKit Add-on documentation](/addons/integrations/homekit/): see the specific openHAB documentation for updated configurations and more metadata options.
 
 ```java
 Switch              iALL_lights                 "All Lights"                                    { channel="openwebnet:bus_light_group:mybridge:ALL_lights:switch", ga="Light", homekit="Lighting" }

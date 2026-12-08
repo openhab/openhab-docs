@@ -178,7 +178,7 @@ While this ensures correct prices, it's important to note that the currency info
 #### Value-Added Tax
 
 VAT is not included in any of the prices.
-To include VAT for items linked to the `Number` channels, the [VAT profile](https://www.openhab.org/addons/transformations/vat/) can be used.
+To include VAT for items linked to the `Number` channels, the [VAT profile](/addons/transformations/vat/) can be used.
 This must be installed separately.
 Once installed, simply select "Value-Added Tax" as Profile when linking an item.
 
@@ -200,7 +200,7 @@ Example:
 energidataservice update spotprice 2024-04-12 2024-04-14
 ```
 
-This can also be useful for retrospectively changing the [VAT profile](https://www.openhab.org/addons/transformations/vat/).
+This can also be useful for retrospectively changing the [VAT profile](/addons/transformations/vat/).
 
 #### Grid Tariff
 
@@ -907,7 +907,7 @@ Items {
 }
 ```
 
-In case persistence is only needed for charts and/or accessing prices from rules, [InMemory Persistence](https://www.openhab.org/addons/persistence/inmemory/) can be used.
+In case persistence is only needed for charts and/or accessing prices from rules, [InMemory Persistence](/addons/persistence/inmemory/) can be used.
 
 ### Thing Actions Example
 

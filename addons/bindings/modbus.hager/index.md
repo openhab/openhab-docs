@@ -28,7 +28,7 @@ Integrates the Hager Flow energy management system into openHAB over Modbus.
 The Hager Flow XEM470 exposes several logical devices on one connection, each of them addressed by its own Modbus unit id: the energy manager itself, up to eight charging stations (EVSE), a battery storage, up to eight power meters and up to ten SG-Ready devices.
 Every one of them is available as a Thing of this binding.
 
-Communication is handled by the [Modbus binding](https://www.openhab.org/addons/bindings/modbus/), so a Modbus TCP or Modbus serial bridge is required as the root of the Thing hierarchy.
+Communication is handled by the [Modbus binding](/addons/bindings/modbus/), so a Modbus TCP or Modbus serial bridge is required as the root of the Thing hierarchy.
 
 ## Supported Things
 

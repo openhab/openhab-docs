@@ -26,7 +26,7 @@ No account or API key is needed.
 The prices are provided as time series with the resolution the market uses, e.g. 15 minutes.
 The channel states always show the price of the current interval.
 
-To run devices during the cheapest period, combine this binding with the [Optimal Window automation add-on](https://www.openhab.org/addons/automation/optimalwindow/).
+To run devices during the cheapest period, combine this binding with the [Optimal Window automation add-on](/addons/automation/optimalwindow/).
 
 ## Supported Things
 
@@ -64,7 +64,7 @@ To keep future prices, e.g. for charts or the Optimal Window add-on, persist the
 ### Value-Added Tax and Other Charges
 
 The binding provides the plain market price.
-For gross prices, link the Item with the [VAT profile](https://www.openhab.org/addons/transformations/vat/).
+For gross prices, link the Item with the [VAT profile](/addons/transformations/vat/).
 A fixed charge per kWh, e.g. the markup of your supplier, can be added with the `system:offset` profile.
 Both profiles also apply to the time series.
 

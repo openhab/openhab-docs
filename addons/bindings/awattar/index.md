@@ -42,7 +42,7 @@ The `prices` Thing provides todays and (after 14:00) tomorrows net and gross pri
 The `bestprice` Thing identifies the hours with the cheapest prices based on the given parameters.
 
 **Deprecated:** the `bestprice` Thing will be removed in a future version.
-Use the [Optimal Window automation add-on](https://www.openhab.org/addons/automation/optimalwindow/) together with the bridge time-series channels instead, see [Migrating from the bestprice Thing](#migrating-from-the-bestprice-thing).
+Use the [Optimal Window automation add-on](/addons/automation/optimalwindow/) together with the bridge time-series channels instead, see [Migrating from the bestprice Thing](#migrating-from-the-bestprice-thing).
 
 Note: The Thing will schedule updates of the aWATTar API at 15:00, 18:00 and 21:00.
 If late updates occur, e.g. after 21:00, there is a chance that consecutive best prices will be rescheduled.
@@ -96,7 +96,7 @@ The bridge has two channels which support a time-series:
 | market-net   | Number:EnergyPrice | This net market price per kWh. This is directly taken from the price the aWATTar API delivers.                                          |
 | total-net    | Number:EnergyPrice | Sum of net market price and configured base price                                                                                       |
 
-If you need gross prices, please use the [VAT profile](https://www.openhab.org/addons/transformations/vat/).
+If you need gross prices, please use the [VAT profile](/addons/transformations/vat/).
 Use these channels to show or evaluate prices for today and tomorrow.
 
 ### Prices Thing
@@ -217,7 +217,7 @@ So if you know your dishwasher needs less than 3 hour for one run and you want i
 
 ## Migrating from the bestprice Thing
 
-The best price logic moved to the [Optimal Window automation add-on](https://www.openhab.org/addons/automation/optimalwindow/).
+The best price logic moved to the [Optimal Window automation add-on](/addons/automation/optimalwindow/).
 It works on any Number Item that receives a price time series, so link an Item to the bridge's `market-net` or `total-net` channel and persist it with the `forecast` strategy, see [Persistence](#persistence).
 
 | bestprice Thing               | Optimal Window trigger                                 |

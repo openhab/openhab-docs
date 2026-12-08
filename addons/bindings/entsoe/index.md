@@ -27,7 +27,7 @@ This binding fetches day-ahead energy spot prices from ENTSO-E, the European Net
 
 Users can select a [specific area](https://transparency.entsoe.eu/) to retrieve the relevant energy prices.
 This binding helps users monitor and manage their energy consumption based on real-time pricing data.
-It is recommended to use this binding together with a currency provider (e.g. [Freecurrency binding](https://www.openhab.org/addons/bindings/freecurrency/)) for exchanging euro spot prices to local currency.
+It is recommended to use this binding together with a currency provider (e.g. [Freecurrency binding](/addons/bindings/freecurrency/)) for exchanging euro spot prices to local currency.
 
 ## Supported Things
 
@@ -77,7 +77,7 @@ Number:EnergyPrice energySpotPrice "Current Spot Price" <price> { channel="entso
 #### Value-Added Tax
 
 VAT is not included in any of the prices.
-To include VAT for items linked to the `Number:EnergyPrice` channel, the [VAT profile](https://www.openhab.org/addons/transformations/vat/) can be used.
+To include VAT for items linked to the `Number:EnergyPrice` channel, the [VAT profile](/addons/transformations/vat/) can be used.
 This must be installed separately.
 Once installed, simply select "Value-Added Tax" as Profile when linking an item.
 
@@ -85,7 +85,7 @@ Once installed, simply select "Value-Added Tax" as Profile when linking an item.
 
 _Please note:_ There is no channel providing the total price.
 Instead, create a group item with `SUM` as aggregate function and add the individual price items as children.
-Read more about how to in this similar binding [Energi Data Service](https://www.openhab.org/addons/bindings/energidataservice/#total-price)
+Read more about how to in this similar binding [Energi Data Service](/addons/bindings/energidataservice/#total-price)
 
 ### Trigger Channels
 

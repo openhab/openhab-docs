@@ -24,9 +24,9 @@ head:
 <AddonLogo />
 
 This binding supports VELUX ACTIVE with NETATMO accounts, gateways, indoor climate sensors, departure switches and connected windows/covers.
-For KLF 200 gateways, use the [Velux binding](https://www.openhab.org/addons/bindings/velux/).
+For KLF 200 gateways, use the [Velux binding](/addons/bindings/velux/).
 The KIG 300 gateway supports HomeKit, although only for a subset of the available features.
-For local integration, use the [HomeKit binding](https://www.openhab.org/addons/bindings/homekit/)
+For local integration, use the [HomeKit binding](/addons/bindings/homekit/)
 
 ## Supported Things
 

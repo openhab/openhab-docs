@@ -40,7 +40,7 @@ More about that topic can be viewed at ![youtube](../images/blockly/youtube-logo
   - Audio devices are automatically added by their bindings as _sinks_ in openHAB
   - [Reference on how to setup Audio and Audio Sinks](/docs/configuration/multimedia.html)
 - Text-To-Speech
-  - In order to use text-to-speech, you need to install at least one [TTS service](https://www.openhab.org/addons/#voice).
+  - In order to use text-to-speech, you need to install at least one [TTS service](/addons/#voice).
   - see [openHAB Voice](/docs/configuration/multimedia.html#voice) for more information
   - in case you only have one TTS service, this becomes your default TTS services.
   In case you have several TTS services installed, you have to configure one of them as the default which can be done in your [services.cfg](https://github.com/openhab/openhab-distro/blob/master/distributions/distribution-resources/src/main/resources/runtime/etc/services.cfg#L20).

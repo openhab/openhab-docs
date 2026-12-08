@@ -27,7 +27,7 @@ head:
 Helios Heat-Recovery Ventilation devices use a Modbus protocol to communicate with different sensors, switches, etc. Some devices come with an integrated web interface (easyControls) as well as a Modbus TCP/IP Gateway.
 See the corresponding [specification](https://www.easycontrols.net/de/service/downloads/send/4-software/16-modbus-dokumentation-f%C3%BCr-kwl-easycontrols-ger%C3%A4te).
 
-For Helios ventilation devices supporting integration only via RS485, the separate [Helios Ventilation binding](https://www.openhab.org/addons/bindings/heliosventilation/) can be used.
+For Helios ventilation devices supporting integration only via RS485, the separate [Helios Ventilation binding](/addons/bindings/heliosventilation/) can be used.
 
 ## Supported Things
 
@@ -37,7 +37,7 @@ For Helios ventilation devices supporting integration only via RS485, the separa
 
 ## Configuration
 
-You first need to set up a Modbus bridge according to the [Modbus documentation](https://www.openhab.org/addons/bindings/modbus/).
+You first need to set up a Modbus bridge according to the [Modbus documentation](/addons/bindings/modbus/).
 Things in this extension will use the selected bridge to connect to the device.
 The configuration of a Helios Ventilation device via a `.things` file would look like the following code sample.
 It's required to provide the device's IP address, port and unit ID (port and unit ID cannot be changed and always have to be 502 and 180; in fact the values provided here are ignored by the binding and the fixed values 502 and 180 are used):

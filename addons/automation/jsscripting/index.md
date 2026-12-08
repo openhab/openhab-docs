@@ -365,7 +365,7 @@ require('@runtime').lifecycleTracker.addDisposeHook(() => {
 
 ## `JS` Transformation
 
-openHAB provides several [data transformation services](https://www.openhab.org/addons/#transform) as well as the script transformations, that are available from the framework and need no additional installation.
+openHAB provides several [data transformation services](/addons/#transform) as well as the script transformations, that are available from the framework and need no additional installation.
 It allows transforming values using any of the available scripting languages, which means JavaScript Scripting is supported as well.
 See the [transformation docs](/docs/configuration/transformations.html#script-transformation) for more general information on the usage of script transformations.
 
@@ -905,7 +905,7 @@ See [openhab-js : actions.ScriptExecution](https://openhab.github.io/openhab-js/
 
 #### Transformation Actions
 
-openHAB provides various [data transformation services](https://www.openhab.org/addons/#transform) which can translate between technical and human-readable values.
+openHAB provides various [data transformation services](/addons/#transform) which can translate between technical and human-readable values.
 Usually, they are used directly on Items, but it is also possible to access them from scripts.
 
 ```javascript
@@ -921,7 +921,7 @@ See [openhab-js : actions.Voice](https://openhab.github.io/openhab-js/actions.ht
 
 #### Cloud Notification Actions
 
-Requires the [openHAB Cloud Connector](https://www.openhab.org/addons/integrations/openhabcloud/) to be installed.
+Requires the [openHAB Cloud Connector](/addons/integrations/openhabcloud/) to be installed.
 
 Notification actions may be placed in rules to send alerts to mobile devices registered with an [openHAB Cloud instance](https://github.com/openhab/openhab-cloud) such as [myopenHAB.org](https://myopenhab.org/).
 
@@ -951,9 +951,9 @@ It returns a new `NotificationBuilder` object, which by default sends a broadcas
 - `.addActionButton(label, action)`: Adds an action button to the notification. Please note that due to Android and iOS limitations, only three action buttons are supported.
 - `.send()` ⇒ `string|null`: Sends the notification and returns the reference ID or `null` for log notifications and when hiding notifications.
 
-The syntax for the `action` parameter is described in [openHAB Cloud Connector: Action Syntax](https://www.openhab.org/addons/integrations/openhabcloud/#action-syntax).
+The syntax for the `action` parameter is described in [openHAB Cloud Connector: Action Syntax](/addons/integrations/openhabcloud/#action-syntax).
 
-The syntax for the `mediaAttachmentUrl` parameter is described in [openHAB Cloud Connector](https://www.openhab.org/addons/integrations/openhabcloud/).
+The syntax for the `mediaAttachmentUrl` parameter is described in [openHAB Cloud Connector](/addons/integrations/openhabcloud/).
 
 ```javascript
 // Send a simple broadcast notification

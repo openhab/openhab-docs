@@ -1227,7 +1227,7 @@ slots:
               text: Documentation (same window)
               fill: true
               action: url
-              actionUrl: /docs/
+              actionUrl: https://www.openhab.org/docs/
               actionUrlSameWindow: treu
               style:
                 width: 300px

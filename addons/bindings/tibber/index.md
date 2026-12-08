@@ -111,8 +111,8 @@ The `average` values are not delivered by the Tibber API.
 They are calculated by the binding to provide a trend line for the last 24 hours.
 After the initial setup, the average values will remain NULL until the next day because the previous 24 h prices cannot be obtained by the Tibber API.
 
-Please note that time series are not supported by the default [rrd4j](https://www.openhab.org/addons/persistence/rrd4j/) persistence.
-The items connected to the above channels need to be stored in, e.g., [InfluxDB](https://www.openhab.org/addons/persistence/influxdb/) or [InMemory](https://www.openhab.org/addons/persistence/inmemory/).
+Please note that time series are not supported by the default [rrd4j](/addons/persistence/rrd4j/) persistence.
+The items connected to the above channels need to be stored in, e.g., [InfluxDB](/addons/persistence/influxdb/) or [InMemory](/addons/persistence/inmemory/).
 
 #### Trigger Channels
 
@@ -186,8 +186,8 @@ These synthetic entries are transient and will be replaced by real API data once
 
 #### Persistence Requirement
 
-History channels deliver data as time series, which is not supported by the default [rrd4j](https://www.openhab.org/addons/persistence/rrd4j/) persistence.
-Items linked to history channels **must** be configured with a persistence service that supports time series, such as [InfluxDB](https://www.openhab.org/addons/persistence/influxdb/) or [InMemory](https://www.openhab.org/addons/persistence/inmemory/).
+History channels deliver data as time series, which is not supported by the default [rrd4j](/addons/persistence/rrd4j/) persistence.
+Items linked to history channels **must** be configured with a persistence service that supports time series, such as [InfluxDB](/addons/persistence/influxdb/) or [InMemory](/addons/persistence/inmemory/).
 Without a compatible persistence service, history data will not be stored correctly.
 
 #### Initial Fetch on Item Link
@@ -617,7 +617,7 @@ The bridge sends a new reading about every 3 seconds, and the Binding publishes 
 ### Related Bindings
 
 - Use the cloud Thing `tibberapi` of this Binding, see [Thing Configuration](#thing-configuration), if you need prices, consumption history, or the cloud-based Pulse live data.
-- Use the [`smartmeter`](https://www.openhab.org/addons/bindings/smartmeter/) Binding if you read your meter directly through a serial or USB optical head, without the bridge.
+- Use the [`smartmeter`](/addons/bindings/smartmeter/) Binding if you read your meter directly through a serial or USB optical head, without the bridge.
 
 ### Pulse Things
 

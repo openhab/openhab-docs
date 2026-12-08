@@ -164,7 +164,7 @@ Adjust the bridge details as needed, where:
 Adjust the details for each device as needed as well, where:
 
 * The first value (e.g. `aeon_zw100_01_008`) specifies the device's thing type UID.
-You can find this value in the [documentation page for all supported Z-Wave devices](https://www.openhab.org/addons/bindings/zwave/doc/things.html).
+You can find this value in the [documentation page for all supported Z-Wave devices](/addons/bindings/zwave/doc/things.html).
 Note that the thing type UID has a firmware version appended (e.g. `01_008`).
 Some devices use different thing type UIDs for different firmware versions. 
 You need to make sure to pick the thing type UID that supports your device's firmware. 
@@ -172,7 +172,7 @@ If you don't know your device's firmware version discover the device dynamically
 * The second value (e.g. `sensor1`) defines the thing name
 * `node_id` is the device's Z-Wwave node id
 
-Define items via a `.items` file leveraging the [channel details documented for your device](https://www.openhab.org/addons/bindings/zwave/doc/things.html), for example:
+Define items via a `.items` file leveraging the [channel details documented for your device](/addons/bindings/zwave/doc/things.html), for example:
 
 ```
 Switch Sensor1 "Motion Sensor" {channel="zwave:aeon_zw100_01_008:controller:sensor1:alarm_motion"}

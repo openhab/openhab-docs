@@ -1170,6 +1170,10 @@ module.exports = [
         "link": "/addons/bindings/myvaillant/"
       },
       {
+        "text": "NAD",
+        "link": "/addons/bindings/nadavr/"
+      },
+      {
         "text": "Nanoleaf",
         "link": "/addons/bindings/nanoleaf/"
       },

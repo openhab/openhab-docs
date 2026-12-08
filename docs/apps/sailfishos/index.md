@@ -33,9 +33,12 @@ The app follows the basic principles of the other openHAB UIs, like Basic UI, an
 - Display your Main UI Webview
 - Display your sitemaps and widgets and control your devices from your mobile device
 - Supported widgets/element-types within sitemap: Frame, Text, Group, Switch, Switches with Button-Mappings, Selections, Slider, Rollershutter, Colorpicker, Setpoint, Image, Mapview, Input, Webview, Video, Colortemperaturepicker, Buttongrid, Chart
+- Confirmation dialog before a command is sent (`confirmCmd`, openHAB 5.3 or later)
 - Customizable CoverAction-Buttons (incl. selectable icons) via Settings
 - Customizable CoverPage (display of max. 2 item states) via Settings
 - Notifications when a CoverAction or NFC command fails
+- Remote access via openHAB Cloud, with automatic switching between local and remote server
+- Notifications from openHAB rules via openHAB Cloud while the app is running, with a notification history
 - NFC Tag support: Write item commands or sitemap pages to NFC tags and trigger them by laying the tag on your phone - compatible with tags written by the openHAB Android app (see [Supported tags](#supported-tags))
 
 <div class="row">
@@ -49,6 +52,8 @@ The app follows the basic principles of the other openHAB UIs, like Basic UI, an
 <p float="left">
 <img src="./images/settings-1.png" alt="Settings" width="200">
 </p>
+
+The settings are grouped in sections. Tap a section header to expand or collapse it.
 
 ### Connection Settings
 
@@ -69,6 +74,48 @@ Example:
 - Username: The username of your openHAB user (if authentication is enabled on your openHAB server).
 - Password: The password of your openHAB user (if authentication is enabled on your openHAB server). Your password will be saved obfuscated on your device and is not shared with anyone.
 
+#### Remote Server (openHAB Cloud)
+
+Access your openHAB instance from outside your home network via [openHAB Cloud](/addons/integrations/openhabcloud/) (eg. myopenhab.org or a self-hosted openHAB Cloud).
+
+- Use remote server: Enables the remote connection.
+- URL: The address of your openHAB Cloud, eg. `https://myopenhab.org`.
+- Username: The e-mail address of your openHAB Cloud account.
+- Password: The password of your openHAB Cloud account. It is saved obfuscated on your device.
+
+The app prefers the local server: if it is reachable, it is used; otherwise the app switches to the remote server.
+The choice is checked again when the network changes and when the app comes to the foreground.
+The connection in use is shown in the settings and at the top of the navigation page.
+In Demo Mode, the remote server is not used.
+
+#### Connection test
+
+"Test connection" checks the local and the remote server and shows the result for each of them, eg. whether the server is reachable or the login failed.
+
+### Notifications
+
+Shows messages from your openHAB rules as Sailfish OS notifications.
+
+- Source: Where the notifications come from. Currently "Off" or "openHAB Cloud".
+
+With "openHAB Cloud", the app fetches the messages sent with `sendNotification("<your cloud e-mail>", ...)` and `sendBroadcastNotification(...)` from your openHAB Cloud account.
+This needs the remote server (see above) to be set up, also if you are at home.
+
+Things to know:
+
+- The app checks for new messages every 60 seconds while it is running - also if it is only shown as cover in the background and the display is off.
+  When the battery is below 20% and not charging, or power saving mode is on, it checks every 5 minutes.
+  If the app is closed, there are no notifications.
+- Important messages (tag or severity `critical` or `alarm`) are shown with higher priority.
+- `hideNotificationByReferenceId` / `hideNotificationByTag` close the matching notification. A new message with the same reference ID replaces the shown one.
+- Tapping a notification opens its target (`onClickAction`):
+  - `ui:/basicui/app?sitemap=<name>&w=<page>`: the sitemap page
+  - `ui:navigate:/page/<id>` or `ui:/<path>`: the Main UI at this page
+  - `https://...`: the web browser
+  - without a target, the app is brought to the front.
+- Example rule (DSL):
+  `sendNotification("you@example.com", "Window open", "window", "warning", "Living room", "window-lr", "ui:/basicui/app?sitemap=home", null, null, null, null)`
+
 ### NFC
 
 #### Detect NFC Actions
@@ -87,8 +134,7 @@ Allows you to set custom App-Cover-Quick-Actions for the cover widget when you v
 
 <div class="row">
   <img src="./images/cover-with-coveractions.png" alt="Cover with coveractions" width="200">
-  <img src="./images/settings-1.png" alt="Settings" width="200">
-  <img src="./images/settings-2.png" alt="Settings" width="200">
+  <img src="./images/settings-2.png" alt="Settings - cover actions and cover items" width="200">
 </div>
 
 - Left button - Item-ID: The [Name](/docs/configuration/items.html#name) (Item-ID -- **not** the label) of the item you want to send a command to when the left button is pressed.
@@ -108,8 +154,7 @@ Allows you to set two items for app cover display. The state of these items will
 
 <div class="row">
   <img src="./images/cover-with-coveractions.png" alt="Cover with coveractions" width="200">
-  <img src="./images/settings-1.png" alt="Settings" width="200">
-  <img src="./images/settings-2.png" alt="Settings" width="200">
+  <img src="./images/settings-2.png" alt="Settings - cover actions and cover items" width="200">
 </div>
 
 - Item-ID: The [Name](/docs/configuration/items.html#name) (Item-ID -- **not** the label) of the item you want display on the app cover.
@@ -121,7 +166,7 @@ You can also use one item only, just leave the other item configuration empty.
 
 ## Navigation, Main UI and Sitemap Usage
 
-Tap the hamburger menu at the top right to open the menu and navigate to the Main UI, sitemaps, "Write NFC Tag" or settings.
+Tap the hamburger menu at the top right (Main UI) or use "Navigation" in the pull-down menu (sitemaps) to navigate to the Main UI, sitemaps, "Write NFC Tag", notifications or settings.
 
 <div class="row">
   <img src="./images/main-ui.png" alt="Main UI" width="200">
@@ -140,6 +185,41 @@ Pull-Down: Use the native [Pulley Menu](https://docs.sailfishos.org/Develop/Apps
 Long press on an item: Opens the context menu of the item (Switch, Switches with Button-Mappings, Selections, Rollershutter, Setpoint, Input, Buttongrid):
 
 - Write Command to NFC Tag: Writes a command of this item to an NFC tag (see [NFC Tags](#nfc-tags)).
+
+### Confirm commands
+
+With openHAB 5.3 or later, a sitemap element can ask for confirmation before its command is sent, using the `confirmCmd` parameter:
+
+```text
+Switch item=GarageDoor confirmCmd=true
+Switch item=Alarm label="Alarm" confirmCmd=[!= ON]
+Switch item=Heating confirmCmd=[Window == OPEN="Window is open - switch heating anyway?"]
+```
+
+`confirmCmd=true` always asks, a rule (same syntax as `visibility`) only asks when the condition is met; text after `=` replaces the default question. The app then shows a dialog with the question and the command, and sends it only after "Send". Cancelling a slider or the color temperature picker moves it back to the item's state. On a Colorpicker element with `confirmCmd`, colors are not sent while picking; use "Send color" instead.
+
+Supported elements: Switch (also with mappings and Rollershutter buttons), Selection, Input, Slider, Setpoint, Colorpicker, Colortemperaturepicker and Buttongrid (inline buttons and nested `Button` elements).
+
+The app loads the page again about one second after each command, so rules that depend on the item's own state are up to date. Rules that depend on items changed elsewhere are only re-evaluated when the page is loaded again ("Refresh Sitemap" or opening the page).
+
+## Notification History
+
+"Notifications" in the navigation lists the last 50 notifications, newest first - also offline.
+The number next to the entry shows how many are unread; opening the page marks them as read.
+
+<div class="row">
+  <img src="./images/navigation-page.png" alt="Navigation with unread notifications" width="200">
+  <img src="./images/notifications.png" alt="Notification history" width="200">
+</div>
+
+- Tap an entry: Opens its target (see [Notifications](#notifications)); without a target, the full text is shown.
+- Long press: "Show full text" and "Remove" (only on this device).
+- Entries closed by `hideNotification` stay in the list, greyed out.
+
+Pull-Down:
+
+- Refresh: Loads the last 50 notifications from openHAB Cloud.
+- Clear history: Removes all entries on this device. They do not come back with "Refresh".
 
 ## NFC Tags
 
