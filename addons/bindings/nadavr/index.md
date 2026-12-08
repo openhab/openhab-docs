@@ -5,6 +5,7 @@ title: NAD - Bindings
 type: binding
 description: This binding controls NAD surround sound receivers and the NAD C 427 tuner.
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.nadavr/README.md
+logo: "/logos/nadavr.png"
 install: manual
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.nadavr/README.md
 head:
@@ -19,6 +20,8 @@ head:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # NAD Binding
+
+<AddonLogo />
 
 This binding controls NAD surround sound receivers and the NAD C 427 tuner.
 It connects over the network with the NAD control protocol, which NAD documents for its Ethernet and RS-232 ports.
