@@ -34,11 +34,6 @@ Set page options in `config`. `layoutType` selects a responsive layout (the defa
 ### General
 <div class="props">
 <PropGroup label="General">
-<PropBlock type="TEXT" name="label" label="Label">
-  <PropDescription>
-    The user-facing page title
-  </PropDescription>
-</PropBlock>
 <PropBlock type="TEXT" name="layoutType" label="Layout Type">
   <PropDescription>
     Choose between a responsive layout and a fixed layout

@@ -33,6 +33,7 @@ head:
 | [`oh-repeater`](./oh-repeater.html) |  [Repeater](./oh-repeater.html) | Iterate over an array and repeat the children components in the default slot |
 | [`oh-rollershutter`](./oh-rollershutter.html) |  [Rollershutter](./oh-rollershutter.html) | Rollershutter control, with up/down/stop buttons |
 | [`oh-sipclient`](./oh-sipclient.html) |  [SIP Client](./oh-sipclient.html) | SIP Client to start and answer SIP calls |
+| [`oh-svg-element`](./oh-svg-element.html) |  [SVG Element Settings for ${id}](./oh-svg-element.html) | Control an element within an embedded SVG |
 | [`oh-slider`](./oh-slider.html) |  [Slider](./oh-slider.html) | Slider control, allows to pick a number value on a scale |
 | [`oh-stepper`](./oh-stepper.html) |  [Stepper](./oh-stepper.html) | Stepper control, allows to input a number or decrement/increment it using buttons |
 | [`oh-swiper`](./oh-swiper.html) |  [Swiper](./oh-swiper.html) | Swiper control, allows to display multiple swipeable slides |
@@ -114,8 +115,8 @@ Refer to the [`oh-card` Style](./oh-card.html#style) documentation to learn abou
 
 | Component | Name | Description |
 |--------|------|-------------|
-| [`oh-tabs-page`](./oh-tabs-page.html) |  [Tabbed page](./oh-tabs-page.html) | Displays pages in a tabbed layout |
 | [`oh-tab`](./oh-tab.html) |  [Tab](./oh-tab.html) | Displays a widget in a tab |
+| [`oh-tabs-page`](./oh-tabs-page.html) |  [Tabbed page](./oh-tabs-page.html) | Displays pages in a tabbed layout |
 
 
 ## Map Page & Markers
