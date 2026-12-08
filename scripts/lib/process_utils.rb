@@ -48,10 +48,24 @@ def first_heading(lines)
   nil
 end
 
+# Matches the origin of absolute URLs to the docs and add-ons of the openHAB website, e.g. "https://next.openhab.org"
+OPENHAB_SITE_ORIGIN = %r{https?://(?:(?:www|next)\.)?openhab\.org(?=/(?:docs|addons)(?![\w-]))}
+
+# Rewrites links to the docs and add-ons of the openHAB website to site-relative links,
+# so they point to the version of the website the page is built for (e.g. next.openhab.org)
+# Only link targets are rewritten, so URLs that are text (e.g. in config examples) are kept.
+def relativize_openhab_links(line)
+  # Autolinks: <https://www.openhab.org/docs/> -> [https://www.openhab.org/docs/](/docs/)
+  line = line.gsub(/<(#{OPENHAB_SITE_ORIGIN}[^\s>]*)>/) { "[#{$1}](#{$1.sub(OPENHAB_SITE_ORIGIN, '')})" }
+  # Inline links, reference definitions and HTML links
+  line.gsub(/(\]\(\s*<?|^\s*\[[^\]]+\]:\s*<?|href=["'])#{OPENHAB_SITE_ORIGIN}/, '\1')
+end
+
 # This function converts a "source" file to something looking good in VitePress
 def process_markdown(indir, file, outdir, source, outfile = nil)
   in_frontmatter = false
   frontmatter_processed = false
+  fence = nil
   has_source = false
   existing_source = nil
   og_title = "openHAB"
@@ -86,6 +100,15 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
       next if line =~ /\{::options/
       next if line =~ /TOC/
       next if line =~ /no_toc/
+
+      # Track code blocks, as their content must not be rewritten
+      if (match = line.match(/\A\s*(`{3,}|~{3,})/))
+        if fence.nil?
+          fence = match[1]
+        elsif match[1].start_with?(fence)
+          fence = nil
+        end
+      end
 
       if in_frontmatter && line =~ /^source:/
         has_source = true
@@ -167,7 +190,7 @@ def process_markdown(indir, file, outdir, source, outfile = nil)
       line.gsub!("<BR>", "<BR/>")
       line.gsub!("(diagrams/", "(./diagrams/")
       line.gsub!("./docs/", "/docs/")
-      line.gsub!(%r{https?://(?:www\.)?openhab\.org/docs/}, "/docs/")
+      line = relativize_openhab_links(line) if fence.nil?
 
       # Log these replacements as they indicate issues in the source that should be fixed
       log_replace.call(%r{https?://docs\.openhab\.org/addons/uis/habpanel/readme\.html}, "/docs/ui/habpanel/habpanel.html")
