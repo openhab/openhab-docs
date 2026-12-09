@@ -44,6 +44,8 @@ You can also open it from the Thing's page in **Settings → Things** with the <
 - **Dismiss** and **Silence** buttons.
 - **Outages**: when each outage started and ended, with the status detail and description that caused it.
 - **Status changes**: all recorded status changes with their status detail and description.
+  A change of only the description, e.g. a binding counting its reconnection attempts, is not a status change of its own: the first description, which usually tells the cause, is kept together with the latest one and how often it changed.
+  Descriptions are stored in the language of the server.
   Changes that happen within two seconds of each other are shown with milliseconds.
   **Duration** is the time the Thing spent in the new status.
 
@@ -74,7 +76,7 @@ The totals since tracking started only skip outages that start in a maintenance 
 The status history is configured in **Settings → System Services → Thing Status History**:
 
 - **Retention Period**: the number of days status changes are kept (default 30).
-- **Maximum Changes per Thing**: the maximum number of status changes kept for each Thing (default 500); the oldest changes are removed first.
+- **Maximum Changes per Thing**: the maximum number of status changes kept for each Thing (default 100); the oldest changes are removed first, but the start of an outage is kept as long as later changes within it are kept.
 <!-- END MAINUI SIDEBAR DOC - DO NOT REMOVE -->
 
 ![Thing Status, unstable Things grouped by Bridge](../images/health-thing-status.png)
@@ -91,9 +93,9 @@ The status history is also available through the REST API for administrators, e.
 
 | Endpoint                                          | Description                                                           |
 |---------------------------------------------------|-----------------------------------------------------------------------|
-| `GET /rest/health/things`                         | Statistics of all Things and the number of Things that need attention |
-| `GET /rest/health/things/{thingUID}`              | Statistics, outages and status changes of a Thing                     |
-| `POST /rest/health/things/{thingUID}/dismiss`     | Dismiss the outages of a Thing up to now                              |
-| `PUT /rest/health/things/{thingUID}/silenced`     | Silence (`true`) or unsilence (`false`) a Thing                       |
-| `GET/POST /rest/health/things/maintenance`        | List or add maintenance windows                                       |
-| `PUT/DELETE /rest/health/things/maintenance/{id}` | Change or remove a maintenance window                                 |
+| `GET /rest/things/health`                         | Statistics of all Things and the number of Things that need attention |
+| `GET /rest/things/health/{thingUID}`              | Statistics, outages and status changes of a Thing                     |
+| `POST /rest/things/health/{thingUID}/dismiss`     | Dismiss the outages of a Thing up to now                              |
+| `PUT /rest/things/health/{thingUID}/silenced`     | Silence (`true`) or unsilence (`false`) a Thing                       |
+| `GET/POST /rest/things/health/maintenance`        | List or add maintenance windows                                       |
+| `PUT/DELETE /rest/things/health/maintenance/{id}` | Change or remove a maintenance window                                 |
