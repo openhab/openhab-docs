@@ -66,7 +66,10 @@ After installing Homebrew, you need to add the [openHAB _tap_](https://github.co
 A _tap_ is a third-party repository of formulae for the Homebrew package manager.
 Packages in Homebrew are also called _formulae_.
 
-<div><pre class="language-shell"><code>brew <span class="token function">tap</span> openhab/openhab</code></pre></div>
+```shell
+brew tap openhab/openhab
+brew trust openhab/openhab
+```
 
 Choose between the latest stable or milestone release:
 
