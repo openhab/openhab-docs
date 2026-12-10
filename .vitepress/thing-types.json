@@ -10005,6 +10005,11 @@
     "label": "RE370K"
   },
   {
+    "bindingId": "tplinksmarthome",
+    "id": "tplinksmarthome:account",
+    "label": "TP-Link Account"
+  },
+  {
     "bindingId": "tr064",
     "id": "tr064:generic",
     "label": "Generic CPE"
