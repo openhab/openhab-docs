@@ -2104,6 +2104,10 @@ module.exports = [
     "collapsed": true,
     "items": [
       {
+        "text": "EEBus Add-on",
+        "link": "/addons/integrations/eebus/"
+      },
+      {
         "text": "HomeKit Add-on",
         "link": "/addons/integrations/homekit/"
       },
