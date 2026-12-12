@@ -400,6 +400,10 @@ module.exports = [
         "link": "/addons/bindings/dwdunwetter/"
       },
       {
+        "text": "E3/DC",
+        "link": "/addons/bindings/e3dc/"
+      },
+      {
         "text": "Easee",
         "link": "/addons/bindings/easee/"
       },
@@ -720,21 +724,21 @@ module.exports = [
         "link": "/addons/bindings/homeassistant/"
       },
       {
-        "text": "Home Assistant Link",
-        "link": "/addons/bindings/hasslink/",
+        "text": "Home Assistant Bridge",
+        "link": "/addons/bindings/hassbridge/",
         "collapsed": true,
         "items": [
           {
             "text": "Overview",
-            "link": "/addons/bindings/hasslink/"
+            "link": "/addons/bindings/hassbridge/"
           },
           {
             "text": "Device & Entity Filtering",
-            "link": "/addons/bindings/hasslink/doc/filtering"
+            "link": "/addons/bindings/hassbridge/doc/filtering"
           },
           {
             "text": "Supported Entity Mappings",
-            "link": "/addons/bindings/hasslink/doc/entities"
+            "link": "/addons/bindings/hassbridge/doc/entities"
           }
         ]
       },

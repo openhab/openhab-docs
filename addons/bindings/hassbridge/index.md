@@ -1,34 +1,31 @@
 ---
-id: hasslink
-label: Home Assistant Link
-title: Home Assistant Link - Bindings
+id: hassbridge
+label: Home Assistant Bridge
+title: Home Assistant Bridge - Bindings
 type: binding
-description: The Home Assistant Link binding (`hasslink`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
-source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hasslink/README.md
-logo: "/logos/hasslink.svg"
+description: The Home Assistant Bridge binding (`hassbridge`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
+source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hassbridge/README.md
 install: manual
 children:
 - - doc/filtering
   - Device & Entity Filtering
 - - doc/entities
   - Supported Entity Mappings
-edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hasslink/README.md
+edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.hassbridge/README.md
 head:
   - - meta
     - property: og:title
-      content: "Home Assistant Link - Bindings"
+      content: "Home Assistant Bridge - Bindings"
   - - meta
     - property: og:description
-      content: "The Home Assistant Link binding (`hasslink`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization."
+      content: "The Home Assistant Bridge binding (`hassbridge`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization."
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
-# Home Assistant Link Binding
+# Home Assistant Bridge Binding
 
-<AddonLogo />
-
-The Home Assistant Link binding (`hasslink`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
+The Home Assistant Bridge binding (`hassbridge`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
 
 While openHAB offers robust scripting, flexible rule engines, and tailored UIs, Home Assistant's massive contributor base rapidly adds support for new smart home hardware and niche integrations.
 This binding bridges that gap—allowing you to use Home Assistant as an integration backend for hard-to-integrate devices while keeping openHAB as your primary home automation platform.
@@ -80,8 +77,8 @@ openHAB authenticates with Home Assistant using a token:
 1. Click your user profile icon (bottom-left corner).
 1. Select the **Security** tab at the top of the profile page.
 1. Scroll down to the **Long-Lived Access Tokens** section.
-1. Select **Create Token**, enter a name (e.g., `openHAB Link`), and copy the generated token string.
-1. Store this token securely. You will provide it when configuring the `hasslink:server` Thing in openHAB.
+1. Select **Create Token**, enter a name (e.g., `openHAB Bridge`), and copy the generated token string.
+1. Store this token securely. You will provide it when configuring the `hassbridge:server` Thing in openHAB.
 
 ## Discovery
 
@@ -100,7 +97,7 @@ If Home Assistant is running on your local network with mDNS enabled, openHAB wi
 Once the `server` Bridge is online, device discovery runs automatically:
 
 1. The binding queries the Home Assistant WebSocket API and device/entity registries.
-1. Discovered physical and logical hardware devices appear in your openHAB **Inbox** as Things (e.g., `hasslink:device:XXXXX:XXXXX`).
+1. Discovered physical and logical hardware devices appear in your openHAB **Inbox** as Things (e.g., `hassbridge:device:XXXXX:XXXXX`).
 1. Adding a Thing from the Inbox automatically generates its primary channel and any mapped attribute channels.
 1. **Real-Time Additions:** Devices added to Home Assistant while openHAB is running are automatically detected and added to the Inbox without requiring a restart.
 
@@ -109,7 +106,7 @@ Once the `server` Bridge is online, device discovery runs automatically:
 > To prevent cluttering your openHAB Inbox with hundreds of virtual helpers, automations, scripts, persons, and system domains that are typically of lower direct interest, auto-discovery focuses exclusively on physical and logical devices by default.
 > Skipped entities and independent items can still be added manually or configured via discovery filter options on the Bridge.
 >
-> If you add or rename entities in Home Assistant and want to refresh the Inbox immediately, go to **Settings → Things → + (Add)**, select **Home Assistant Link Binding**, and trigger a manual scan.
+> If you add or rename entities in Home Assistant and want to refresh the Inbox immediately, go to **Settings → Things → + (Add)**, select **Home Assistant Bridge Binding**, and trigger a manual scan.
 
 ## Thing Configuration
 
@@ -191,7 +188,7 @@ The binding utilizes standard openHAB channel types mapped dynamically across en
 
 For Home Assistant `event` entities, `event` acts purely as an openHAB **Trigger channel**:
 
-- **Rule Triggers:** Incoming Home Assistant events fire openHAB channel trigger events directly (e.g., `channel "hasslink:..." triggered`).
+- **Rule Triggers:** Incoming Home Assistant events fire openHAB channel trigger events directly (e.g., `channel "hassbridge:..." triggered`).
 - **Item Linking:** If you wish to post commands or update Item states from incoming events, link the channel to an Item using standard openHAB Profiles or rules.
 
 ## Channel Naming Conventions
@@ -231,8 +228,8 @@ For full details on domain-specific channel structures, command syntax (e.g., al
 
 ## Rule Actions
 
-The binding exposes actions scoped to the `server` Bridge (`hasslink:server`).
-Actions can be retrieved in openHAB automation rules using the action identifier `"hasslink"` and the bridge UID.
+The binding exposes actions scoped to the `server` Bridge (`hassbridge:server`).
+Actions can be retrieved in openHAB automation rules using the action identifier `"hassbridge"` and the bridge UID.
 
 ### Action Summary
 
@@ -302,9 +299,9 @@ rule "Trigger Home Assistant Script & Actions"
 when
     Item LivingRoom_SceneSwitch received command ON
 then
-    val actions = getActions("hasslink", "hasslink:server:homeassistant")
+    val actions = getActions("hassbridge", "hassbridge:server:homeassistant")
     if (actions === null) {
-        logWarn("rules", "HassLink actions not available")
+        logWarn("rules", "HassBridge actions not available")
         return;
     }
 
@@ -330,7 +327,7 @@ end
 ::: tab JS
 
 ```javascript
-const actions = actions.get("hasslink", "hasslink:server:homeassistant");
+const actions = actions.get("hassbridge", "hassbridge:server:homeassistant");
 
 if (actions) {
   // Activate a scene
@@ -352,7 +349,7 @@ if (actions) {
 ::: tab JRuby
 
 ```ruby
-thing = things["hasslink:server:homeassistant"]
+thing = things["hassbridge:server:homeassistant"]
 
 # Activate scene
 thing.activate_scene("movie_night")
@@ -376,7 +373,7 @@ thing.call_service("climate", "set_temperature", "climate.hallway", { "temperatu
 ### `things/homeassistant.things`
 
 ```java
-Bridge hasslink:server:homeassistant "Home Assistant Core" [
+Bridge hassbridge:server:homeassistant "Home Assistant Core" [
     host="192.168.1.100",
     port=8123,
     token="eyJhbGciOiJIUzI1NiIsInR...",
@@ -409,16 +406,16 @@ Bridge hasslink:server:homeassistant "Home Assistant Core" [
 
 ```java
 // Light Controls
-Switch DeskLamp_Power "Desk Lamp Power" <light> { channel="hasslink:device:homeassistant:desk_light:light-desk_lamp" }
-Dimmer DeskLamp_Brightness "Desk Lamp Brightness" <light> { channel="hasslink:device:homeassistant:desk_light:light-desk_lamp#brightness" }
+Switch DeskLamp_Power "Desk Lamp Power" <light> { channel="hassbridge:device:homeassistant:desk_light:light-desk_lamp" }
+Dimmer DeskLamp_Brightness "Desk Lamp Brightness" <light> { channel="hassbridge:device:homeassistant:desk_light:light-desk_lamp#brightness" }
 
 // Environment Sensors (Automated QuantityType)
-Number:Temperature Office_Temp "Office Temperature [%.1f %unit%]" <temperature> { channel="hasslink:device:homeassistant:office_environment:sensor-office_temperature" }
-Number:Dimensionless Office_Humidity "Office Humidity [%.0f %%]" <humidity> { channel="hasslink:device:homeassistant:office_environment:sensor-office_humidity" }
+Number:Temperature Office_Temp "Office Temperature [%.1f %unit%]" <temperature> { channel="hassbridge:device:homeassistant:office_environment:sensor-office_temperature" }
+Number:Dimensionless Office_Humidity "Office Humidity [%.0f %%]" <humidity> { channel="hassbridge:device:homeassistant:office_environment:sensor-office_humidity" }
 
 // Climate Controls
-String AC_Mode "AC Mode" <climate> { channel="hasslink:device:homeassistant:living_room_ac:climate-living_room_ac" }
-Number:Temperature AC_TargetTemp "Target Temperature [%.1f %unit%]" <temperature> { channel="hasslink:device:homeassistant:living_room_ac:climate-living_room_ac#target_temperature" }
+String AC_Mode "AC Mode" <climate> { channel="hassbridge:device:homeassistant:living_room_ac:climate-living_room_ac" }
+Number:Temperature AC_TargetTemp "Target Temperature [%.1f %unit%]" <temperature> { channel="hassbridge:device:homeassistant:living_room_ac:climate-living_room_ac#target_temperature" }
 ```
 
 

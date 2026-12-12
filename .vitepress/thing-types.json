@@ -1985,6 +1985,36 @@
     "label": "Weather Warnings"
   },
   {
+    "bindingId": "e3dc",
+    "id": "e3dc:battery-module",
+    "label": "E3/DC Battery Module"
+  },
+  {
+    "bindingId": "e3dc",
+    "id": "e3dc:battery",
+    "label": "E3/DC Battery"
+  },
+  {
+    "bindingId": "e3dc",
+    "id": "e3dc:device",
+    "label": "E3/DC Connection"
+  },
+  {
+    "bindingId": "e3dc",
+    "id": "e3dc:power-meter",
+    "label": "E3/DC Power Meter"
+  },
+  {
+    "bindingId": "e3dc",
+    "id": "e3dc:power-plant",
+    "label": "E3/DC Power Plant"
+  },
+  {
+    "bindingId": "e3dc",
+    "id": "e3dc:wallbox",
+    "label": "E3/DC Wallbox"
+  },
+  {
     "bindingId": "easee",
     "id": "easee:site",
     "label": "Easee Site"
@@ -2970,13 +3000,13 @@
     "label": "Harmony Device"
   },
   {
-    "bindingId": "hasslink",
-    "id": "hasslink:server",
+    "bindingId": "hassbridge",
+    "id": "hassbridge:server",
     "label": "Home Assistant Server"
   },
   {
-    "bindingId": "hasslink",
-    "id": "hasslink:device",
+    "bindingId": "hassbridge",
+    "id": "hassbridge:device",
     "label": "Home Assistant Device / Entity"
   },
   {

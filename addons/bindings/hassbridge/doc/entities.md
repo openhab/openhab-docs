@@ -1,6 +1,6 @@
 # Home Assistant Entity Mapping Guide
 
-This document details the domain-specific mapping rules, channel structures, and command handling for Home Assistant entities integrated into openHAB via the `hasslink` binding.
+This document details the domain-specific mapping rules, channel structures, and command handling for Home Assistant entities integrated into openHAB via the `hassbridge` binding.
 
 While simple entities (like basic switches, numeric sensors, and dropdown selects) map state values and commands 1:1, many Home Assistant domains feature domain-specific complexities—such as asymmetric state-to-command models (e.g., vacuum state `cleaning` vs. command `start`), inverted percentage scales, or inline parameters (e.g., alarm security PINs).
 The entity handlers described below translate these domain behaviors into standard, native openHAB channels and item types.
@@ -49,7 +49,7 @@ Binary sensors represent two-state read-only telemetry inputs.
 
 ::: tip
 
-To force `hasslink` to create a `Contact` channel (`OPEN`/`CLOSED`), set the entity's `device_class` to `door`, `garage_door`, `window`, or `opening`.
+To force `hassbridge` to create a `Contact` channel (`OPEN`/`CLOSED`), set the entity's `device_class` to `door`, `garage_door`, `window`, or `opening`.
 
 For ESPHome devices, set `device_class: garage_door` directly in your ESPHome YAML. If the HA UI does not allow changing the device class, override it via Home Assistant's `customize.yaml`.
 
@@ -79,7 +79,7 @@ See also: [pressButton action](../README.md#pressbutton)
 _Home Assistant Documentation:_ [`input_button`](https://www.home-assistant.io/integrations/input_button/)
 
 Home Assistant input buttons expose the time of their last press as state.
-HassLink exposes each input button as a trigger channel.
+HassBridge exposes each input button as a trigger channel.
 
 | Channel     | Item Type | R   | Description                                                      |
 |:------------|:----------|:----|:-----------------------------------------------------------------|

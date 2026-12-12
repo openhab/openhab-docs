@@ -1,10 +1,10 @@
-# HassLink Entity & Device Filtering Specification
+# HassBridge Entity & Device Filtering Specification
 
-This document defines the configuration parameters, evaluation model, and execution rules for entity and device filtering within the `hasslink` openHAB binding.
+This document defines the configuration parameters, evaluation model, and execution rules for entity and device filtering within the `hassbridge` openHAB binding.
 
 ## 1. Architectural Model & Filter Logic
 
-Filtering in `hasslink` operates as a **Sequential Pipeline** using **Composite AND** logic across criteria levels, with a top-priority override for explicitly linked entities.
+Filtering in `hassbridge` operates as a **Sequential Pipeline** using **Composite AND** logic across criteria levels, with a top-priority override for explicitly linked entities.
 
 ### 1.1 The Composite AND Logic
 
