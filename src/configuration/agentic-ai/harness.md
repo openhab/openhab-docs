@@ -79,7 +79,8 @@ The command runs again on every reconnect, so a rotated token is picked up autom
 If your client cannot run a command, reference an environment variable instead, for example `"Authorization": "Bearer ${OPENHAB_API_TOKEN}"`.
 Check that your client expands the variable rather than sending the literal text, and remember that a client started from the Dock or Start menu may not have the variable set.
 
-Clients that support OAuth can also sign in through the browser, so no token is stored in the client at all; see the add-on's documentation.
+Clients that support OAuth can also sign in through the browser, so no token is stored in the client at all.
+This usually needs the add-on's openHAB Cloud option; see the add-on's documentation.
 
 ## Keep the token out of the transcript
 

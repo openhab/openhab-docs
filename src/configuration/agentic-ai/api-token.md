@@ -26,7 +26,7 @@ Use the `user` role instead of `administrator` if the agent only needs to read s
 1. Sign in to the Main UI as the user who will own the token (for example `agent`).
 1. Click the user name at the bottom of the left sidebar to open the **Profile** page.
 1. Click **Create new API token**.
-1. Re-enter the username and password, give the token a descriptive name (for example `claude-code-laptop`), and leave the scope empty unless you have a reason to set one.
+1. Re-enter the username and password, give the token a descriptive name using only letters and digits (for example `claudeLaptop`), and leave the scope empty unless you have a reason to set one.
 1. Click **Create API Token** and copy the token, which starts with `oh.`.
 
 [API Token Generation](../apitokens.md) shows each of these screens.
@@ -37,7 +37,7 @@ Store it immediately, as described in [Storing the openHAB API Token Securely](s
 ## Option 2: create the token in the console
 
 ```text
-openhab> openhab:users addApiToken agent claude-code-laptop ""
+openhab> openhab:users addApiToken agent claudeLaptop ""
 ```
 
 The command prints the token once.
@@ -46,7 +46,7 @@ Other useful commands (see [Runtime Commands](../../administration/runtime.md) f
 ```text
 openhab> openhab:users list
 openhab> openhab:users listApiTokens
-openhab> openhab:users rmApiToken agent claude-code-laptop
+openhab> openhab:users rmApiToken agent claudeLaptop
 ```
 
 ## Testing the token
