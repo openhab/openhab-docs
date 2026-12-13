@@ -178,6 +178,14 @@ module.exports = [
           { text: 'Schedule', link: '/docs/mainui/settings/schedule' }
         ]
       },
+      {
+        text: 'Health',
+        link: '/docs/mainui/health/',
+        collapsed: true,
+        items: [
+          { text: 'Thing Status', link: '/docs/mainui/health/things' }
+        ]
+      },
       { text: 'Add-on Store', link: '/docs/mainui/addons' },
       {
         text: 'Developer Tools',
