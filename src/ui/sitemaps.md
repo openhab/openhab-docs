@@ -778,6 +778,10 @@ Conditions can also be combined with a custom message:
 Switch item=DemoSwitch confirmCmd=[!= ON="Should I turn it on?"]
 ```
 
+Command confirmation dialogs are not compatible with `Switch` or `Button` widgets with a `release` parameter.
+Specific UIs may react differently when both `confirmCmd` and a `release` mapping are set.
+BasicUI will show the widget but the widget will be unresponsive.
+
 ## Dynamic Sitemaps
 
 All Sitemap elements can be configured to be hidden, color highlighted or to have a [dynamic icon](/docs/configuration/items.html#dynamic-icons), depending on certain Item states.
