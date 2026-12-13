@@ -130,7 +130,7 @@ All keys are optional.
 - `format`: The state format, without the enclosing square brackets.
   Use an empty string (`format: ""`) to hide the state.
   A value starting with `%` must be quoted.
-  See [State Presentation]({{base}}/configuration/items.html#state-presentation) for the supported patterns and transformations.
+  See [State Presentation](/docs/configuration/items.html#state-presentation) for the supported patterns and transformations.
 - `labelColor`: The color of the label text.
 - `valueColor`: The color of the state.
 
@@ -140,7 +140,7 @@ All keys are optional.
 - a single [rule](#conditional-rules), with the color as `value`
 - a list of rules, evaluated in order; the first matching rule determines the color
 
-See [Label, Value and Icon Colors]({{base}}/ui/sitemaps.html#label-value-and-icon-colors) for the available colors.
+See [Label, Value and Icon Colors](/docs/ui/sitemaps.html#label-value-and-icon-colors) for the available colors.
 A color defined as a hex code must be quoted, as `#` starts a comment in YAML: `valueColor: "#334455"`.
 
 ```yaml
@@ -171,7 +171,7 @@ icon: <icon>
 ```
 
 The short form sets an icon name.
-For openHAB icons, the icon will be dynamic, i.e. it will change with the state of the linked Item (see [Icons]({{base}}/configuration/items.html#icons)).
+For openHAB icons, the icon will be dynamic, i.e. it will change with the state of the linked Item (see [Icons](/docs/configuration/items.html#icons)).
 This corresponds to the DSL `icon` parameter.
 
 ```yaml
@@ -227,7 +227,7 @@ icon:
 ### Conditional Rules
 
 The `labelColor`, `valueColor`, icon `name`, icon `color`, `visibility` and `confirmCmd` keys can contain conditional rules.
-These are the YAML representation of the rules described in [Dynamic Sitemaps]({{base}}/ui/sitemaps.html#dynamic-sitemaps).
+These are the YAML representation of the rules described in [Dynamic Sitemaps](/docs/ui/sitemaps.html#dynamic-sitemaps).
 
 A rule with a single condition is a map:
 
@@ -306,7 +306,7 @@ confirmCmd: true | <message> | <rule or list of rules>
 ```
 
 `confirmCmd` is supported for widget types that can send a command: `Switch`, `Slider`, `Selection`, `Setpoint`, `Colorpicker`, `Colortemperaturepicker`, `Button`, `Input` and `Default`.
-See [Command Confirmation Dialog]({{base}}/ui/sitemaps.html#command-confirmation-dialog) for the behavior.
+See [Command Confirmation Dialog](/docs/ui/sitemaps.html#command-confirmation-dialog) for the behavior.
 
 ```yaml
 # Always confirm with the default message, DSL: confirmCmd=true
@@ -337,7 +337,7 @@ mappings:
     icon: <icon>              # optional
 ```
 
-`mappings` is supported for `Switch` and `Selection` widgets, see [Mappings]({{base}}/ui/sitemaps.html#mappings).
+`mappings` is supported for `Switch` and `Selection` widgets, see [Mappings](/docs/ui/sitemaps.html#mappings).
 `releaseCommand` enables press and release behavior and is only applicable to `Switch` widgets.
 
 ```yaml
@@ -360,7 +360,7 @@ mappings:
 ### Widget Specific Keys
 
 Besides the common keys, the following keys are supported per widget type.
-Most keys have the same name and meaning as the corresponding [DSL parameters]({{base}}/ui/sitemaps.html#element-types); the differences are listed below the table.
+Most keys have the same name and meaning as the corresponding [DSL parameters](/docs/ui/sitemaps.html#element-types); the differences are listed below the table.
 
 | Widget Type              | Mandatory Keys                         | Optional Keys                                                                                  |
 |--------------------------|----------------------------------------|------------------------------------------------------------------------------------------------|
