@@ -20,7 +20,7 @@ Top-level entries in the YAML file must be unique key-value maps with the follow
 - [ruleTemplates](ruletemplates): openHAB Rule Templates
 - [pages](pages): Main UI Pages
 - [widgets](widgets): Main UI Widgets
-- [Sitemaps](sitemaps): Sitemaps
+- [sitemaps](sitemaps): Sitemaps
 
 The YAML files in general must follow the standard YAML syntax, with a few openHAB-specific features:
 
@@ -142,7 +142,21 @@ pages:
         - component: widget:custom-clock-card
 
 sitemaps:
-  
+  home:
+    label: Home Sitemap
+    widgets:
+      - type: Frame
+        label: Home Items
+        widgets:
+          - type: Text
+            item: HomeContact
+            label:
+              label: Contact
+              format: MAP(en.map):%s
+              labelColor: green
+              valueColor: blue
+            icon:
+              color: red  
 ```
 
 See the dedicated pages for the supported keys and examples.
