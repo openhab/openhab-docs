@@ -266,6 +266,10 @@ There are two implementations available by default:
 | `rulehli`   | Rule-based Interpreter    | Sends the string as a command to a (configurable, default is "VoiceCommand") item and expects a rule to pick it up and further process it.                    |
 | `system`    | Built-in Interpreter      | This is a simple implementation that understands basic home automation commands like "turn on the light" or "stop the music". Explained in more detail below. |
 
+The length of texts sent to human language interpreters is limited by the **Maximum Text Length** (`maxUserTextLength`) setting under _System Settings_ → _Voice_ (default: 10000 characters, minimum: 1000).
+Longer texts are rejected, e.g. the REST API responds with `400 Bad Request`.
+The limit only applies to texts sent by the user, not to answers of the interpreters or to LLM tool calls and their results.
+
 #### Item Permission Model
 
 You can control which Items are exposed to the voice system and can be accessed by human language interpreters.
@@ -320,6 +324,10 @@ To support back-and-forth discussions and multi-turn interactions, openHAB store
 
 Conversations can optionally be persistent across restarts and sessions.
 The maximum number of messages stored in the conversation history is configurable via the **Conversation History Limit** (`conversationHistoryLimit`) setting under _System Settings_ → _Voice_.
+The maximum number of stored conversations is configurable via the **Conversation Limit** (`conversationLimit`) setting (default: 100, minimum: 1).
+If the limit is exceeded, the least recently updated conversations are removed.
+
+Conversation IDs may only contain letters, digits, `_` and `-`, and must not be longer than 128 characters.
 
 Conversations can be managed through the console:
 
