@@ -328,7 +328,6 @@ The maximum number of stored conversations is configurable via the **Conversatio
 If the limit is exceeded, the least recently updated conversations are removed.
 
 Conversation IDs may only contain letters, digits, `_` and `-`, and must not be longer than 128 characters.
-On startup, openHAB removes stored conversations exceeding the conversation limit, conversations containing a user message longer than the [Maximum Text Length](#human-language-interpreter), and conversations with an ID longer than 128 characters.
 
 Conversations can be managed through the console:
 
