@@ -1405,6 +1405,10 @@ module.exports = [
         "link": "/addons/bindings/plclogo/"
       },
       {
+        "text": "Pleos",
+        "link": "/addons/bindings/pleos/"
+      },
+      {
         "text": "PLEX",
         "link": "/addons/bindings/plex/"
       },

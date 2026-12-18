@@ -6850,6 +6850,16 @@
     "label": "Pulse Block"
   },
   {
+    "bindingId": "pleos",
+    "id": "pleos:account",
+    "label": "Pleos API Account"
+  },
+  {
+    "bindingId": "pleos",
+    "id": "pleos:vehicle",
+    "label": "Pleos Connected Vehicle"
+  },
+  {
     "bindingId": "plex",
     "id": "plex:server",
     "label": "PLEX Server"
