@@ -18,6 +18,7 @@ If you already have Eclipse installed it is recommended to perform a separate Ec
 
    ::: warning Attention
    openHAB development requires **Java JDK version 21**.
+   Java JDK 25 can be used as well, but is not officially supported for building.
    :::
 
 1. Download the "Eclipse Installer": [can be downloaded from the Eclipse web site](https://wiki.eclipse.org/Eclipse_Installer)
