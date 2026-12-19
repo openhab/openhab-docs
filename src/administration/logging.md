@@ -115,12 +115,11 @@ openhab> list -s
 START LEVEL 100 , List Threshold: 50
  ID │ State  │ Lvl │ Version                 │ Symbolic name
 ────┼────────┼─────┼─────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
- 19 │ Active │  80 │ 5.3.1.201602281253      │ com.eclipsesource.jaxrs.publisher
- 20 │ Active │  80 │ 2.8.2.v20180104-1110    │ com.google.gson
- 21 │ Active │  80 │ 18.0.0                  │ com.google.guava
- 22 │ Active │  80 │ 27.1.0.jre              │ com.google.guava
- 23 │ Active │  80 │ 1.0.1                   │ com.google.guava.failureaccess
- 24 │ Active │  80 │ 3.0.0.v201312141243     │ com.google.inject
+ 30 │ Active │  80 │ 2.23.0                  │ com.fasterxml.jackson.core.jackson-annotations
+ 31 │ Active │  80 │ 3.3.0                   │ tools.jackson.core.jackson-core
+ 32 │ Active │  80 │ 3.3.0                   │ tools.jackson.core.jackson-databind
+ 33 │ Active │  80 │ 2.15.0                  │ com.google.gson
+ ...
 
 ```
 

@@ -168,7 +168,9 @@ Data-transfer-objects (DTOs map from JSON/XML to Java classes) do not require Ja
 ## D. Language Levels and Libraries
 
 1. openHAB generally targets the long time supported Java 21 release.
-1. The [OSGi Core Release 8](https://osgi.org/download/r8/osgi.core-8.0.0.pdf) with [OSGi Compendium Release 8](https://osgi.org/download/r8/osgi.cmpn-8.0.0.pdf) is targeted, and newer features should not be used.
+   The runtime also supports Java 25, so add-ons must not rely on behavior specific to one of these versions.
+1. The [OSGi Core Release 8](https://osgi.org/download/r8/osgi.core-8.0.0.pdf) with [OSGi Compendium Release 8.1](https://docs.osgi.org/specification/osgi.cmpn/8.1.0/) is targeted, and newer features should not be used.
+   Compendium Release 8.1 is required for the Jakarta Servlet and Jakarta RESTful Web Services Whiteboard specifications.
 1. [SLF4J](http://slf4j.org) is used for logging.
 
 You might also have the need to use other libraries for specific use cases like XML processing, networking etc.
@@ -391,7 +393,7 @@ Unless there are specific configuration requirements, use the shared instance.
 For HTTP endpoints
 
 - Use the `WebhookService` (`org.openhab.core.io.rest`) to receive callbacks from cloud services.
-- Register servlets, e.g. for an interactive authorization step, through the OSGi HTTP Whiteboard (`org.osgi.service.servlet.whiteboard`).
+- Register servlets, e.g. for an interactive authorization step, through the OSGi Servlet Whiteboard (`org.osgi.service.servlet.whiteboard`).
   Do not use the legacy `HttpService` or start an embedded HTTP server.
 
 For Server-Sent Events (SSE) operations
