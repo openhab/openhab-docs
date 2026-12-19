@@ -45,6 +45,26 @@ Specific attributes to display widgets on a canvas.
     Do not shadow inner elements of standard widgets
   </PropDescription>
 </PropBlock>
+<PropBlock type="INTEGER" name="x" label="X Position">
+  <PropDescription>
+    X position of the widget on the canvas (default 20)
+  </PropDescription>
+</PropBlock>
+<PropBlock type="INTEGER" name="y" label="Y Position">
+  <PropDescription>
+    Y position of the widget on the canvas (default 20)
+  </PropDescription>
+</PropBlock>
+<PropBlock type="INTEGER" name="w" label="Width">
+  <PropDescription>
+    Width of the widget on the canvas (default 100)
+  </PropDescription>
+</PropBlock>
+<PropBlock type="INTEGER" name="h" label="Height">
+  <PropDescription>
+    Height of the widget on the canvas (default 100)
+  </PropDescription>
+</PropBlock>
 </PropGroup>
 </div>
 

@@ -69,7 +69,7 @@ Display a digital clock in a card
 <PropGroup name="clock" label="Clock">
 <PropBlock type="TEXT" name="timeFormat" label="Time Format">
   <PropDescription>
-    Time format, see <a class="external text-color-blue" target="_blank" href="https://day.js.org/docs/en/display/format">dayjs docs</a>
+    Time Format, see <a class="external text-color-theme-alt" target="_blank" href="https://day.js.org/docs/en/display/format">dayjs docs</a>
   </PropDescription>
   <PropOptions>
     <PropOption value="LTS" label="Localized time including seconds ('LTS', e.g. '8:02:18 PM')" />
@@ -502,16 +502,6 @@ Display a digital clock in a card
     <PropOption value="Pacific/Wallis" label="Pacific/Wallis" />
   </PropOptions>
 </PropBlock>
-<PropBlock type="TEXT" name="dateFormat" label="Date Format">
-  <PropDescription>
-    Date format, see <a class="external text-color-blue" target="_blank" href="https://day.js.org/docs/en/display/format">dayjs docs</a>
-  </PropDescription>
-  <PropOptions>
-    <PropOption value="LL" label="Localized long date ('LL', e.g. 'August 16, 2018')" />
-    <PropOption value="L" label="Localized short date ('L', e.g. '08/16/2018')" />
-    <PropOption value="MM/DD/YYYY" label="Current date ('MM/DD/YYYY')" />
-  </PropOptions>
-</PropBlock>
 <PropBlock type="TEXT" name="timeFontSize" label="Time Font Size">
   <PropDescription>
     Time font size (e.g. "34px")
@@ -526,6 +516,16 @@ Display a digital clock in a card
   <PropDescription>
     Show the current date in addition to the time
   </PropDescription>
+</PropBlock>
+<PropBlock type="TEXT" name="dateFormat" label="Date Format">
+  <PropDescription>
+    Date format, see <a class="external text-color-theme-alt" target="_blank" href="https://day.js.org/docs/en/display/format">dayjs docs</a>
+  </PropDescription>
+  <PropOptions>
+    <PropOption value="LL" label="Localized long date ('LL', e.g. 'August 16, 2018')" />
+    <PropOption value="L" label="Localized short date ('L', e.g. '08/16/2018')" />
+    <PropOption value="MM/DD/YYYY" label="Current date ('MM/DD/YYYY')" />
+  </PropOptions>
 </PropBlock>
 <PropBlock type="TEXT" name="datePos" label="Date Position">
   <PropDescription>
@@ -642,7 +642,7 @@ Display a digital clock in a card
 </PropBlock>
 <PropBlock type="TEXT" name="actionPageTransition" label="Transition Effect">
   <PropDescription>
-    Use a specific <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/view.html#custom-page-transitions">page transition animation</a>
+    Use a specific <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/view.html#custom-page-transitions">page transition animation</a>
   </PropDescription>
   <PropOptions>
     <PropOption value="f7-circle" label="Circle" />
@@ -667,12 +667,12 @@ Display a digital clock in a card
 </PropBlock>
 <PropBlock type="TEXT" name="actionPhotos" label="Images to show">
   <PropDescription>
-    Array of URLs or objects representing the images. Auto-refresh is not supported.<br />Edit in YAML, e.g.<br /><code><pre>- item: ImageItem1<br />  caption: Camera</pre></code>or provide a JSON array, e.g.<br /><code>[ "url1", { "item": "ImageItem1", "caption": "Camera" } ]</code><br />Objects are in the <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/photo-browser.html#photos-array">photos array format</a> with an additional <code>item</code> property to specify an item to view.
+    Array of URLs or objects representing the images. Auto-refresh is not supported.<br />Edit in YAML, e.g.<br /><code><pre>- item: ImageItem1<br />  caption: Camera</pre></code>or provide a JSON array, e.g.<br /><code>[ "url1", { "item": "ImageItem1", "caption": "Camera" } ]</code><br />Objects are in the <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/photo-browser.html#photos-array">photos array format</a> with an additional <code>item</code> property to specify an item to view.
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionPhotoBrowserConfig" label="Photo browser configuration">
   <PropDescription>
-    Configuration for the photo browser.<br />Edit in YAML or provide a JSON object, e.g.<br /><code>{ "exposition": false, "type": "popup", "theme": "dark" }</code><br /> See <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/photo-browser.html#photo-browser-parameters">photo browser parameters</a> (not all are supported).
+    Configuration for the photo browser.<br />Edit in YAML or provide a JSON object, e.g.<br /><code>{ "exposition": false, "type": "popup", "theme": "dark" }</code><br /> See <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/photo-browser.html#photo-browser-parameters">photo browser parameters</a> (not all are supported).
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionGroupPopupItem" label="Group Popup Item" context="item">
@@ -729,7 +729,7 @@ Display a digital clock in a card
 </PropBlock>
 <PropBlock type="TEXT" name="actionFeedback" label="Action Feedback">
   <PropDescription>
-    Shows a toast popup when the action has been executed. Can either be a text to show or a JSON object including some of the <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/toast.html#toast-parameters">supported parameters</a>
+    Shows a toast popup when the action has been executed. Can either be a text to show or a JSON object including some of the <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/toast.html#toast-parameters">supported parameters</a>
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionVariable" label="Variable">

@@ -188,7 +188,7 @@ Display an image (URL or Image item ) in a card
 </PropBlock>
 <PropBlock type="TEXT" name="actionPageTransition" label="Transition Effect">
   <PropDescription>
-    Use a specific <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/view.html#custom-page-transitions">page transition animation</a>
+    Use a specific <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/view.html#custom-page-transitions">page transition animation</a>
   </PropDescription>
   <PropOptions>
     <PropOption value="f7-circle" label="Circle" />
@@ -213,12 +213,12 @@ Display an image (URL or Image item ) in a card
 </PropBlock>
 <PropBlock type="TEXT" name="actionPhotos" label="Images to show">
   <PropDescription>
-    Array of URLs or objects representing the images. Auto-refresh is not supported.<br />Edit in YAML, e.g.<br /><code><pre>- item: ImageItem1<br />  caption: Camera</pre></code>or provide a JSON array, e.g.<br /><code>[ "url1", { "item": "ImageItem1", "caption": "Camera" } ]</code><br />Objects are in the <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/photo-browser.html#photos-array">photos array format</a> with an additional <code>item</code> property to specify an item to view.
+    Array of URLs or objects representing the images. Auto-refresh is not supported.<br />Edit in YAML, e.g.<br /><code><pre>- item: ImageItem1<br />  caption: Camera</pre></code>or provide a JSON array, e.g.<br /><code>[ "url1", { "item": "ImageItem1", "caption": "Camera" } ]</code><br />Objects are in the <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/photo-browser.html#photos-array">photos array format</a> with an additional <code>item</code> property to specify an item to view.
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionPhotoBrowserConfig" label="Photo browser configuration">
   <PropDescription>
-    Configuration for the photo browser.<br />Edit in YAML or provide a JSON object, e.g.<br /><code>{ "exposition": false, "type": "popup", "theme": "dark" }</code><br /> See <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/photo-browser.html#photo-browser-parameters">photo browser parameters</a> (not all are supported).
+    Configuration for the photo browser.<br />Edit in YAML or provide a JSON object, e.g.<br /><code>{ "exposition": false, "type": "popup", "theme": "dark" }</code><br /> See <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/photo-browser.html#photo-browser-parameters">photo browser parameters</a> (not all are supported).
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionGroupPopupItem" label="Group Popup Item" context="item">
@@ -275,7 +275,7 @@ Display an image (URL or Image item ) in a card
 </PropBlock>
 <PropBlock type="TEXT" name="actionFeedback" label="Action Feedback">
   <PropDescription>
-    Shows a toast popup when the action has been executed. Can either be a text to show or a JSON object including some of the <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/toast.html#toast-parameters">supported parameters</a>
+    Shows a toast popup when the action has been executed. Can either be a text to show or a JSON object including some of the <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/toast.html#toast-parameters">supported parameters</a>
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionVariable" label="Variable">
@@ -291,6 +291,23 @@ Display an image (URL or Image item ) in a card
 <PropBlock type="TEXT" name="actionVariableKey" label="Variable Key">
   <PropDescription>
     Consider the variable value is an object and set the corresponding deep property within that object using a key syntax. Examples: <code>user.name</code>, <code>user[0].address[1].street</code>, <code>[0]</code>, <code>[0].label</code>. The inner property and its parent hierarchy will be created if missing.
+  </PropDescription>
+</PropBlock>
+</PropGroup>
+</div>
+
+### SVG Embedding
+<div class="props">
+<PropGroup name="svgEmbedding" label="SVG Embedding">
+  When the Image URL points to an SVG file, it can be embedded directly so its elements can reflect Item states and trigger actions. Elements must have an <code>id</code> and an <code>openhab</code> attribute to become interactive. The current Item state is published on each bound element so the SVG can style itself with CSS: <code>data-state</code> holds the raw state (e.g. <code>[data-state='OPEN'] { stroke: red }</code>), <code>data-state-on</code> holds the normalized on/off state so numeric states like dimmer levels can be matched with <code>[data-state-on='true']</code>, and the <code>--oh-state</code> CSS variable holds the numeric value (brightness for color Items), e.g. <code>opacity: calc(var(--oh-state) / 100)</code>.
+<PropBlock type="BOOLEAN" name="embedSvg" label="Embed SVG">
+  <PropDescription>
+    Embed SVG image directly (default false)
+  </PropDescription>
+</PropBlock>
+<PropBlock type="BOOLEAN" name="embedSvgFlashing" label="Embed SVG Flashing in Run-Mode">
+  <PropDescription>
+    Flashes SVG elements on hovering in run-mode as well (default false)
   </PropDescription>
 </PropBlock>
 </PropGroup>

@@ -47,12 +47,12 @@ head:
 <div class="props">
 <PropGroup name="boundariesGroup" label="Boundaries">
   Values considered in range for this visual map (by default [0, 200])<br/><strong>These cannot be determined from the series and have to be defined manually!</strong>
-<PropBlock type="TEXT" name="min" label="Min">
+<PropBlock type="DECIMAL" name="min" label="Min">
   <PropDescription>
     Minimum boundary
   </PropDescription>
 </PropBlock>
-<PropBlock type="TEXT" name="max" label="Max">
+<PropBlock type="DECIMAL" name="max" label="Max">
   <PropDescription>
     Maximum boundary
   </PropDescription>

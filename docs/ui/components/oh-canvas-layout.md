@@ -77,9 +77,10 @@ Position widgets on a canvas layout with arbitrary position and size down to pix
 ### SVG Embedding
 <div class="props">
 <PropGroup name="svgEmbedding" label="SVG Embedding">
+  When the Image URL points to an SVG file, it can be embedded directly so its elements can reflect Item states and trigger actions. Elements must have an <code>id</code> and an <code>openhab</code> attribute to become interactive. The current Item state is published on each bound element so the SVG can style itself with CSS: <code>data-state</code> holds the raw state (e.g. <code>[data-state='OPEN'] { stroke: red }</code>), <code>data-state-on</code> holds the normalized on/off state so numeric states like dimmer levels can be matched with <code>[data-state-on='true']</code>, and the <code>--oh-state</code> CSS variable holds the numeric value (brightness for color Items), e.g. <code>opacity: calc(var(--oh-state) / 100)</code>.
 <PropBlock type="BOOLEAN" name="embedSvg" label="Embed SVG">
   <PropDescription>
-    Embed SVG image directly into the page (default false)
+    Embed SVG image directly (default false)
   </PropDescription>
 </PropBlock>
 <PropBlock type="BOOLEAN" name="embedSvgFlashing" label="Embed SVG Flashing in Run-Mode">
@@ -106,6 +107,16 @@ Position widgets on a canvas layout with arbitrary position and size down to pix
 <PropBlock type="BOOLEAN" name="showFullscreenIcon" label="Show Fullscreen Icon">
   <PropDescription>
     Show a fullscreen icon on the top right corner (default false)
+  </PropDescription>
+</PropBlock>
+<PropBlock type="BOOLEAN" name="gridEnable" label="Enable Grid">
+  <PropDescription>
+    Show grid on canvas (default false)
+  </PropDescription>
+</PropBlock>
+<PropBlock type="INTEGER" name="activeIdx" label="Active Layer Index">
+  <PropDescription>
+    Index of the active layer (default 0)
   </PropDescription>
 </PropBlock>
 </PropGroup>

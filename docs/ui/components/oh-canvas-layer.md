@@ -45,6 +45,11 @@ Layer for grouping widgets in canvas
     Pre-load layer contents so that switching layer visibility is faster and dynamic widgets are immediately displayed in their current state. Initial page load might be longer (default false)
   </PropDescription>
 </PropBlock>
+<PropBlock type="BOOLEAN" name="editVisible" label="Edit Mode Visible">
+  <PropDescription>
+    Layer is visible in edit mode (default true)
+  </PropDescription>
+</PropBlock>
 </PropGroup>
 </div>
 

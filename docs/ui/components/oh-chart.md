@@ -108,6 +108,16 @@ Visualize series of data
     The maximum number of decimal places to show for values.
   </PropDescription>
 </PropBlock>
+<PropBlock type="BOOLEAN" name="periodVisible" label="Period Visible">
+  <PropDescription>
+    Whether the period selector should be visible
+  </PropDescription>
+</PropBlock>
+<PropBlock type="TEXT" name="height" label="Height">
+  <PropDescription>
+    The height of the chart in pixels or CSS units.
+  </PropDescription>
+</PropBlock>
 </PropGroup>
 </div>
 

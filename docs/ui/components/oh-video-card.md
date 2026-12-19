@@ -131,6 +131,16 @@ Display a video (URL or URL from String item) in a card
     Send audio to the WebRTC connection if supported (requires WebRTC player type)
   </PropDescription>
 </PropBlock>
+<PropBlock type="BOOLEAN" name="micActive" label="External Mic Control">
+  <PropDescription>
+    Control microphone activation externally (e.g. via an expression); hides the built-in mic button when set (requires WebRTC player type with sendAudio)
+  </PropDescription>
+</PropBlock>
+<PropBlock type="BOOLEAN" name="muteActive" label="External Mute Control">
+  <PropDescription>
+    Control stream mute state externally (e.g. via an expression); keeps audio output muted when true (requires WebRTC player type)
+  </PropDescription>
+</PropBlock>
 </PropGroup>
 </div>
 

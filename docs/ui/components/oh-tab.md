@@ -31,7 +31,6 @@ This component is used as a child of [`oh-tabs-page`](./oh-tabs-page.md). It def
 <!-- DO NOT REMOVE the following comments -->
 <!-- GENERATED props -->
 ### General
-
 <div class="props">
 <PropGroup label="General">
 <PropBlock type="TEXT" name="title" label="Title">
@@ -66,6 +65,8 @@ This component is used as a child of [`oh-tabs-page`](./oh-tabs-page.md). It def
 </PropBlock>
 </PropGroup>
 </div>
+
+
 <!-- GENERATED /props -->
 
 The `page` value is a page reference in the form `page:uid`. `pageConfig` is optional and supplies parameters to the selected page.

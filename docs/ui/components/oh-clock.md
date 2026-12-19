@@ -35,9 +35,9 @@ Display a digital clock
 ### General
 <div class="props">
 <PropGroup label="General">
-<PropBlock type="TEXT" name="timeFormat" label="Time Format">
+<PropBlock type="TEXT" name="format" label="Format">
   <PropDescription>
-    Time format, see <a class="external text-color-blue" target="_blank" href="https://day.js.org/docs/en/display/format">dayjs docs</a>
+    Format, see <a class="external text-color-theme-alt" target="_blank" href="https://day.js.org/docs/en/display/format">dayjs docs</a>
   </PropDescription>
   <PropOptions>
     <PropOption value="LTS" label="Localized time including seconds ('LTS', e.g. '8:02:18 PM')" />
@@ -468,16 +468,6 @@ Display a digital clock
     <PropOption value="Pacific/Truk" label="Pacific/Truk" />
     <PropOption value="Pacific/Wake" label="Pacific/Wake" />
     <PropOption value="Pacific/Wallis" label="Pacific/Wallis" />
-  </PropOptions>
-</PropBlock>
-<PropBlock type="TEXT" name="dateFormat" label="Date Format">
-  <PropDescription>
-    Date format, see <a class="external text-color-blue" target="_blank" href="https://day.js.org/docs/en/display/format">dayjs docs</a>
-  </PropDescription>
-  <PropOptions>
-    <PropOption value="LL" label="Localized long date ('LL', e.g. 'August 16, 2018')" />
-    <PropOption value="L" label="Localized short date ('L', e.g. '08/16/2018')" />
-    <PropOption value="MM/DD/YYYY" label="Current date ('MM/DD/YYYY')" />
   </PropOptions>
 </PropBlock>
 </PropGroup>

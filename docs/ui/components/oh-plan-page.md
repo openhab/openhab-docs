@@ -35,9 +35,9 @@ Displays markers on an image overlay
 ### General
 <div class="props">
 <PropGroup label="General">
-<PropBlock type="TEXT" name="imageUrl" label="Image URL" context="url">
+<PropBlock type="TEXT" name="imageUrl" label="Image URL">
   <PropDescription>
-    The URL of the image to display as background
+    The URL or path of the image to display as background
   </PropDescription>
 </PropBlock>
 <PropBlock type="INTEGER" name="imageWidth" label="Image Width">
@@ -94,15 +94,15 @@ Displays markers on an image overlay
 ### SVG Embedding
 <div class="props">
 <PropGroup name="svgEmbedding" label="SVG Embedding">
-  When the Image URL points to an SVG file, it can be embedded directly into the plan so its elements can reflect Item states and trigger actions. Elements must have an <code>id</code> and an <code>openhab</code> attribute to become interactive.
+  When the Image URL points to an SVG file, it can be embedded directly so its elements can reflect Item states and trigger actions. Elements must have an <code>id</code> and an <code>openhab</code> attribute to become interactive. The current Item state is published on each bound element so the SVG can style itself with CSS: <code>data-state</code> holds the raw state (e.g. <code>[data-state='OPEN'] { stroke: red }</code>), <code>data-state-on</code> holds the normalized on/off state so numeric states like dimmer levels can be matched with <code>[data-state-on='true']</code>, and the <code>--oh-state</code> CSS variable holds the numeric value (brightness for color Items), e.g. <code>opacity: calc(var(--oh-state) / 100)</code>.
 <PropBlock type="BOOLEAN" name="embedSvg" label="Embed SVG">
   <PropDescription>
-    Embed the SVG image (from Image URL) directly into the plan so its elements can reflect Item states and trigger actions (default false)
+    Embed SVG image directly (default false)
   </PropDescription>
 </PropBlock>
 <PropBlock type="BOOLEAN" name="embedSvgFlashing" label="Embed SVG Flashing in Run-Mode">
   <PropDescription>
-    Flash SVG elements on hover in run-mode as well (default false)
+    Flashes SVG elements on hovering in run-mode as well (default false)
   </PropDescription>
 </PropBlock>
 </PropGroup>

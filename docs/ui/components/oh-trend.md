@@ -52,7 +52,7 @@ Trend line to display the overall recent evolution of an item
 </PropBlock>
 <PropBlock type="TEXT" name="trendGradient" label="Trend Line Gradient">
   <PropDescription>
-    Colors of the trend line (see <a target="_blank" class="external text-color-blue" href="https://github.com/QingWei-Li/vue-trend#props">vue-trend</a>)
+    Colors of the trend line (see <a target="_blank" class="external text-color-theme-alt" href="https://github.com/QingWei-Li/vue-trend#props">vue-trend</a>)
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="trendGradientDirection" label="Trend Line Gradient Direction">

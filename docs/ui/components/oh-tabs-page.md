@@ -50,6 +50,8 @@ Add one [`oh-tab`](./oh-tab.md) to the page's default slot for each tab, and sel
 </PropBlock>
 </PropGroup>
 </div>
+
+
 <!-- GENERATED /props -->
 
 ## Tabs

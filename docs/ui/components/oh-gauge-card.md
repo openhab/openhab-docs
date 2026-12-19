@@ -67,7 +67,7 @@ Display a read-only gauge in a card to visualize a quantifiable item
 ### Gauge
 <div class="props">
 <PropGroup name="gauge" label="Gauge">
-  Parameters are passed to the underlying <a target="_blank" class="external text-color-blue" href="https://framework7.io/vue/gauge.html#gauge-properties">gauge</a>
+  Parameters are passed to the underlying <a target="_blank" class="external text-color-theme-alt" href="https://framework7.io/vue/gauge.html#gauge-properties">gauge</a>
 <PropBlock type="TEXT" name="item" label="Item" context="item">
   <PropDescription>
     Item to control
@@ -258,7 +258,7 @@ Display a read-only gauge in a card to visualize a quantifiable item
 </PropBlock>
 <PropBlock type="TEXT" name="actionPageTransition" label="Transition Effect">
   <PropDescription>
-    Use a specific <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/view.html#custom-page-transitions">page transition animation</a>
+    Use a specific <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/view.html#custom-page-transitions">page transition animation</a>
   </PropDescription>
   <PropOptions>
     <PropOption value="f7-circle" label="Circle" />
@@ -283,12 +283,12 @@ Display a read-only gauge in a card to visualize a quantifiable item
 </PropBlock>
 <PropBlock type="TEXT" name="actionPhotos" label="Images to show">
   <PropDescription>
-    Array of URLs or objects representing the images. Auto-refresh is not supported.<br />Edit in YAML, e.g.<br /><code><pre>- item: ImageItem1<br />  caption: Camera</pre></code>or provide a JSON array, e.g.<br /><code>[ "url1", { "item": "ImageItem1", "caption": "Camera" } ]</code><br />Objects are in the <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/photo-browser.html#photos-array">photos array format</a> with an additional <code>item</code> property to specify an item to view.
+    Array of URLs or objects representing the images. Auto-refresh is not supported.<br />Edit in YAML, e.g.<br /><code><pre>- item: ImageItem1<br />  caption: Camera</pre></code>or provide a JSON array, e.g.<br /><code>[ "url1", { "item": "ImageItem1", "caption": "Camera" } ]</code><br />Objects are in the <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/photo-browser.html#photos-array">photos array format</a> with an additional <code>item</code> property to specify an item to view.
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionPhotoBrowserConfig" label="Photo browser configuration">
   <PropDescription>
-    Configuration for the photo browser.<br />Edit in YAML or provide a JSON object, e.g.<br /><code>{ "exposition": false, "type": "popup", "theme": "dark" }</code><br /> See <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/photo-browser.html#photo-browser-parameters">photo browser parameters</a> (not all are supported).
+    Configuration for the photo browser.<br />Edit in YAML or provide a JSON object, e.g.<br /><code>{ "exposition": false, "type": "popup", "theme": "dark" }</code><br /> See <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/photo-browser.html#photo-browser-parameters">photo browser parameters</a> (not all are supported).
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionGroupPopupItem" label="Group Popup Item" context="item">
@@ -345,7 +345,7 @@ Display a read-only gauge in a card to visualize a quantifiable item
 </PropBlock>
 <PropBlock type="TEXT" name="actionFeedback" label="Action Feedback">
   <PropDescription>
-    Shows a toast popup when the action has been executed. Can either be a text to show or a JSON object including some of the <a class="external text-color-blue" target="_blank" href="https://framework7.io/docs/toast.html#toast-parameters">supported parameters</a>
+    Shows a toast popup when the action has been executed. Can either be a text to show or a JSON object including some of the <a class="external text-color-theme-alt" target="_blank" href="https://framework7.io/docs/toast.html#toast-parameters">supported parameters</a>
   </PropDescription>
 </PropBlock>
 <PropBlock type="TEXT" name="actionVariable" label="Variable">
