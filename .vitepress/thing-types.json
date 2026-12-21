@@ -3135,6 +3135,11 @@
     "label": "Herzborg Curtain Motor"
   },
   {
+    "bindingId": "mqtt",
+    "id": "mqtt:homeassistant",
+    "label": "HomeAssistant MQTT Component (legacy)"
+  },
+  {
     "bindingId": "homeassistant",
     "id": "homeassistant:device",
     "label": "Home Assistant Device"
@@ -3313,6 +3318,11 @@
     "bindingId": "homewizard",
     "id": "homewizard:watermeter",
     "label": "HomeWizard Wi-Fi Watermeter"
+  },
+  {
+    "bindingId": "mqtt",
+    "id": "mqtt:homie300",
+    "label": "Homie MQTT Device (legacy)"
   },
   {
     "bindingId": "homie",
