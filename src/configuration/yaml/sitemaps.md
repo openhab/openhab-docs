@@ -39,27 +39,27 @@ sitemaps:
 
 YAML sitemaps support the following widget types:
 
-| Widget Types             | Description                                                                               |
-|--------------------------|-------------------------------------------------------------------------------------------|
-| `Buttongrid`             | Renders a grid containing buttons.                                                        |
-| `Button`                 | Renders a button inside a Buttongrid that is used to send commands to a given Item.       |
-| `Chart`                  | Adds a time-series chart object for [persisted](persistence.html) data.                   |
-| `Colorpicker`            | Allows the user to choose a color from a color wheel.                                     |
-| `Colortemperaturepicker` | Allows the user to choose a color temperature from a white color gradient.                |
-| `Default`                | Renders an Item in the default UI representation specified by the type of the given Item. |
-| `Frame`                  | Establishes an area containing various other Sitemap elements.                            |
-| `Group`                  | Concentrates all elements of a given group in a nested block.                             |
-| `Image`                  | Renders an image given by an URL.                                                         |
-| `Input`                  | Renders an input field for text or numbers.                                               |
-| `Mapview`                | Displays an OSM map based on a given Location Item.                                       |
-| `Selection`              | Provides a dropdown or modal popup presenting values to choose from for an Item.          |
-| `Setpoint`               | Renders a value between an increase and a decrease buttons.                               |
-| `Slider`                 | Presents a value in a progress-bar-like slider.                                           |
-| `Switch`                 | Renders an Item as an ON/OFF or multi-button switch.                                      |
-| `Text`                   | Renders an Item as text.                                                                  |
-| `Video`                  | Displays a video stream, given a direct URL.                                              |
-| `Webview`                | Displays the content of a webpage.                                                        |
-| `Sitemap`                | Renders a referenced sitemap nested into the current sitemap.                             |
+| Widget Types             | Description                                                                                 |
+|--------------------------|---------------------------------------------------------------------------------------------|
+| `Buttongrid`             | Renders a grid containing buttons.                                                          |
+| `Button`                 | Renders a button inside a Buttongrid that is used to send commands to a given Item.         |
+| `Chart`                  | Adds a time-series chart object for [persisted](/docs/configuration/persistence.html) data. |
+| `Colorpicker`            | Allows the user to choose a color from a color wheel.                                       |
+| `Colortemperaturepicker` | Allows the user to choose a color temperature from a white color gradient.                  |
+| `Default`                | Renders an Item in the default UI representation specified by the type of the given Item.   |
+| `Frame`                  | Establishes an area containing various other Sitemap elements.                              |
+| `Group`                  | Concentrates all elements of a given group in a nested block.                               |
+| `Image`                  | Renders an image given by an URL.                                                           |
+| `Input`                  | Renders an input field for text or numbers.                                                 |
+| `Mapview`                | Displays an OSM map based on a given Location Item.                                         |
+| `Selection`              | Provides a dropdown or modal popup presenting values to choose from for an Item.            |
+| `Setpoint`               | Renders a value between an increase and a decrease buttons.                                 |
+| `Slider`                 | Presents a value in a progress-bar-like slider.                                             |
+| `Switch`                 | Renders an Item as an ON/OFF or multi-button switch.                                        |
+| `Text`                   | Renders an Item as text.                                                                    |
+| `Video`                  | Displays a video stream, given a direct URL.                                                |
+| `Webview`                | Displays the content of a webpage.                                                          |
+| `Sitemap`                | Renders a referenced sitemap nested into the current sitemap.                               |
 
 ## Widgets
 

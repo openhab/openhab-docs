@@ -150,27 +150,27 @@ Xtext Domain Specific Language and the sitemap file model can be found [here](ht
 
 The following element types may be used in a Sitemap definition file.
 
-| Element                                  | Description                                                                               |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [Buttongrid](#element-type-buttongrid)   | Renders a grid containing buttons.                                                        |
-| [Button](#element-type-button)           | Renders a button inside a Buttongrid that is used to send commands to a given Item.       |
-| [Chart](#element-type-chart)             | Adds a time-series chart object for [persisted](persistence.html) data.                   |
-| [Colorpicker](#element-type-colorpicker) | Allows the user to choose a color from a color wheel.                                     |
-| [Colortemperaturepicker](#element-type-colortemperaturepicker) | Allows the user to choose a color temperature from a white color gradient. |
-| [Default](#element-type-default)         | Renders an Item in the default UI representation specified by the type of the given Item. |
-| [Frame](#element-type-frame)             | Establishes an area containing various other Sitemap elements.                            |
-| [Group](#element-type-group)             | Concentrates all elements of a given group in a nested block.                             |
-| [Image](#element-type-image)             | Renders an image given by an URL.                                                         |
-| [Input](#element-type-input)             | Renders an input field for text or numbers.                                               |
-| [Mapview](#element-type-mapview)         | Displays an OSM map based on a given Location Item.                                       |
-| [Selection](#element-type-selection)     | Provides a dropdown or modal popup presenting values to choose from for an Item.          |
-| [Setpoint](#element-type-setpoint)       | Renders a value between an increase and a decrease buttons.                               |
-| [Slider](#element-type-slider)           | Presents a value in a progress-bar-like slider.                                           |
-| [Switch](#element-type-switch)           | Renders an Item as an ON/OFF or multi-button switch.                                      |
-| [Text](#element-type-text)               | Renders an Item as text.                                                                  |
-| [Video](#element-type-video)             | Displays a video stream, given a direct URL.                                              |
-| [Webview](#element-type-webview)         | Displays the content of a webpage.                                                        |
-| [Sitemap](#element-type-sitemap)         | Renders a referenced sitemap nested into the current sitemap.                             |
+| Element                                                        | Description                                                                                 |
+|-----------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| [Buttongrid](#element-type-buttongrid)                         | Renders a grid containing buttons.                                                          |
+| [Button](#element-type-button)                                 | Renders a button inside a Buttongrid that is used to send commands to a given Item.         |
+| [Chart](#element-type-chart)                                   | Adds a time-series chart object for [persisted](/docs/configuration/persistence.html) data. |
+| [Colorpicker](#element-type-colorpicker)                       | Allows the user to choose a color from a color wheel.                                       |
+| [Colortemperaturepicker](#element-type-colortemperaturepicker) | Allows the user to choose a color temperature from a white color gradient.                  |
+| [Default](#element-type-default)                               | Renders an Item in the default UI representation specified by the type of the given Item.   |
+| [Frame](#element-type-frame)                                   | Establishes an area containing various other Sitemap elements.                              |
+| [Group](#element-type-group)                                   | Concentrates all elements of a given group in a nested block.                               |
+| [Image](#element-type-image)                                   | Renders an image given by an URL.                                                           |
+| [Input](#element-type-input)                                   | Renders an input field for text or numbers.                                                 |
+| [Mapview](#element-type-mapview)                               | Displays an OSM map based on a given Location Item.                                         |
+| [Selection](#element-type-selection)                           | Provides a dropdown or modal popup presenting values to choose from for an Item.            |
+| [Setpoint](#element-type-setpoint)                             | Renders a value between an increase and a decrease buttons.                                 |
+| [Slider](#element-type-slider)                                 | Presents a value in a progress-bar-like slider.                                             |
+| [Switch](#element-type-switch)                                 | Renders an Item as an ON/OFF or multi-button switch.                                        |
+| [Text](#element-type-text)                                     | Renders an Item as text.                                                                    |
+| [Video](#element-type-video)                                   | Displays a video stream, given a direct URL.                                                |
+| [Webview](#element-type-webview)                               | Displays the content of a webpage.                                                          |
+| [Sitemap](#element-type-sitemap)                               | Renders a referenced sitemap nested into the current sitemap.                               |
 
 **Choosing the right element type:**
 Data presented by Sitemap elements will almost always originate from a referenced [Item](/docs/configuration/items.html).
