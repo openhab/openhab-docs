@@ -5,6 +5,7 @@ title: TailWind - Bindings
 type: binding
 description: This binding controls garage doors through [TailWind](https://gotailwind.com/) smart garage controllers.
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.tailwind/README.md
+logo: "/logos/tailwind.svg"
 install: manual
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.tailwind/README.md
 head:
@@ -19,6 +20,8 @@ head:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # TailWind Binding
+
+<AddonLogo />
 
 This binding controls garage doors through [TailWind](https://gotailwind.com/) smart garage controllers.
 It uses the controller's local control API, so it works without the TailWind cloud service.

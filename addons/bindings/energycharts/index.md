@@ -5,6 +5,7 @@ title: Energy-Charts - Bindings
 type: binding
 description: This binding provides day-ahead electricity prices from [Energy-Charts](https://www.energy-charts.info/), run by Fraunhofer ISE.
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.energycharts/README.md
+logo: "/logos/energycharts.svg"
 install: manual
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.energycharts/README.md
 head:
@@ -19,6 +20,8 @@ head:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Energy-Charts Binding
+
+<AddonLogo />
 
 This binding provides day-ahead electricity prices from [Energy-Charts](https://www.energy-charts.info/), run by Fraunhofer ISE.
 No account or API key is needed.
