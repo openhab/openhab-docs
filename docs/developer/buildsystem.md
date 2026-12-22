@@ -51,6 +51,51 @@ If the embedded bundle's manifest is not properly exporting all needed packages,
   </properties>
 ```
 
+### Libraries requiring Jackson 2
+
+The openHAB runtime provides Jackson 3 (`tools.jackson.*`) only, Jackson 2 is no longer available at runtime.
+Bundles importing `com.fasterxml.jackson.core` or `com.fasterxml.jackson.databind` will not resolve.
+The annotations (`com.fasterxml.jackson.annotation`) are shared by Jackson 2 and 3.
+
+If a third-party library still depends on Jackson 2, embed a private copy into your bundle with scope `compile`.
+Use the `jackson2.version` and `jackson.annotations.version` properties defined in the add-ons parent POM:
+
+```xml
+  <dependencies>
+    <dependency>
+      <groupId>foo.bar</groupId>
+      <artifactId>library-using-jackson2</artifactId>
+      <version>1.0.0</version>
+      <scope>compile</scope>
+    </dependency>
+    <!-- library-using-jackson2 requires Jackson 2, embed a private copy -->
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-annotations</artifactId>
+      <version>${jackson.annotations.version}</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-core</artifactId>
+      <version>${jackson2.version}</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+      <version>${jackson2.version}</version>
+      <scope>compile</scope>
+    </dependency>
+  </dependencies>
+```
+
+Additional Jackson 2 modules required by the library (e.g. `jackson-dataformat-yaml`, `jackson-dataformat-cbor` or `jackson-datatype-jsr310`) are added the same way using `${jackson2.version}`.
+`jackson-dataformat-yaml` also requires `org.yaml:snakeyaml` in version `${jackson2.snakeyaml.version}`.
+
+Do not add Jackson 2 bundles to the `feature.xml`.
+See e.g. the Chromecast binding or the Polly Text-to-Speech add-on for working examples.
+
 ### External dependency
 
 In two cases using an "external" (i.e. not embedded) dependency is required:

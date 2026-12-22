@@ -32,19 +32,19 @@ openhab> bundle:list
 START LEVEL 100 , List Threshold: 50
  ID │ State  │ Lvl │ Version               │ Name
 ────┼────────┼─────┼───────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────
- 30 │ Active │  80 │ 2.20.0                │ Jackson-annotations
- 31 │ Active │  80 │ 2.20.1                │ Jackson-core
- 32 │ Active │  80 │ 2.20.1                │ jackson-databind
+ 30 │ Active │  80 │ 2.23.0                │ Jackson-annotations
+ 31 │ Active │  80 │ 3.3.0                 │ Jackson-core
+ 32 │ Active │  80 │ 3.3.0                 │ jackson-databind
  ...
-161 │ Active │  80 │ 5.2.0.202601040252    │ openHAB Core :: Bundles :: JAAS Authentication
-162 │ Active │  80 │ 5.2.0.202601040254    │ openHAB Core :: Bundles :: OAuth2Client
-163 │ Active │  80 │ 5.2.0.202601040258    │ openHAB Core :: Bundles :: Automation
-164 │ Active │  80 │ 5.2.0.202601040300    │ openHAB Core :: Bundles :: Automation Media Modules
+161 │ Active │  80 │ 5.3.0.202612160252    │ openHAB Core :: Bundles :: JAAS Authentication
+162 │ Active │  80 │ 5.3.0.202612160254    │ openHAB Core :: Bundles :: OAuth2Client
+163 │ Active │  80 │ 5.3.0.202612160258    │ openHAB Core :: Bundles :: Automation
+164 │ Active │  80 │ 5.3.0.202612160300    │ openHAB Core :: Bundles :: Automation Media Modules
 ...
-285 │ Active │  80 │ 5.2.0.202601040327    │ openHAB Add-ons :: Bundles :: Automation :: JavaScript Scripting
-286 │ Active │  80 │ 5.2.0.202601040331    │ openHAB Add-ons :: Bundles :: Astro Binding
-287 │ Active │  80 │ 5.2.0.202601040339    │ openHAB Add-ons :: Bundles :: Energi Data Service Binding
-288 │ Active │  80 │ 5.2.0.202601040345    │ openHAB Add-ons :: Bundles :: MQTT Broker Binding
+285 │ Active │  80 │ 5.3.0.202612160327    │ openHAB Add-ons :: Bundles :: Automation :: JavaScript Scripting
+286 │ Active │  80 │ 5.3.0.202612160331    │ openHAB Add-ons :: Bundles :: Astro Binding
+287 │ Active │  80 │ 5.3.0.202612160339    │ openHAB Add-ons :: Bundles :: Energi Data Service Binding
+288 │ Active │  80 │ 5.3.0.202612160345    │ openHAB Add-ons :: Bundles :: MQTT Broker Binding
 ```
 
 `grep` may be used to filter the output, e.g.:
