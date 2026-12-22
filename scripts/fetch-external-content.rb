@@ -10,55 +10,10 @@ require_relative "lib/addon_sidebar"
 require_relative "lib/thing_types_processor"
 require_relative "lib/process_utils"
 require_relative "lib/iconset_processor"
+require_relative "lib/external_docs"
 
 BASE_DIR = File.expand_path("..", File.dirname(__FILE__))
 RESOURCE_FOLDER = File.join(BASE_DIR, ".external-resources")
-
-def copy_file_safe(src, dst, source_url = nil)
-  if File.exist?(src)
-    FileUtils.mkdir_p(File.dirname(dst))
-    if File.extname(src).downcase == ".md" && source_url
-      process_markdown(File.dirname(src), File.basename(src), File.dirname(dst), source_url, File.basename(dst))
-      puts "    ✔ Processed #{File.basename(src)} -> #{dst}"
-    else
-      FileUtils.cp(src, dst)
-      puts "    ✔ Copied #{File.basename(src)} -> #{dst}"
-    end
-  else
-    warn "    ⚠️ Source file does not exist: #{src}"
-  end
-end
-
-def copy_dir_safe(src, dst)
-  if Dir.exist?(src)
-    FileUtils.mkdir_p(dst)
-    FileUtils.cp_r(File.join(src, "."), dst)
-    puts "    ✔ Copied directory #{src} -> #{dst}"
-  else
-    warn "    ⚠️ Source directory does not exist: #{src}"
-  end
-end
-
-def copy_glob_safe(pattern, dst_dir, exclude_fn = nil, source_url_fn = nil)
-  Dir.glob(pattern).each do |file|
-    next if File.directory?(file)
-    next if exclude_fn && exclude_fn.call(file)
-
-    relative_path = File.basename(file)
-    target_file = File.join(dst_dir, relative_path)
-
-    FileUtils.mkdir_p(File.dirname(target_file))
-    if File.extname(file).downcase == ".md" && source_url_fn
-      source_url = source_url_fn.call(relative_path)
-      process_markdown(File.dirname(file), File.basename(file), File.dirname(target_file), source_url, File.basename(target_file))
-      puts "    ✔ Processed #{File.basename(file)} -> #{target_file}"
-    else
-      FileUtils.cp(file, target_file)
-      puts "    ✔ Copied #{File.basename(file)} -> #{target_file}"
-    end
-  end
-  puts "    ✔ Copied glob #{pattern} -> #{dst_dir}"
-end
 
 def update_external_repositories
   FileUtils.mkdir_p(RESOURCE_FOLDER)
@@ -179,82 +134,20 @@ def main
   puts "  Copying ecosystem & apps documentation..."
 
   # HABPanel Config Docs
-  copy_file_safe(
+  ExternalDocs.copy_file_safe(
     File.join(RESOURCE_FOLDER, "openhab-webui/bundles/org.openhab.ui.habpanel/doc/habpanel.md"),
     File.join(BASE_DIR, "docs/ui/habpanel/habpanel.md"),
     "https://github.com/openhab/openhab-webui/blob/main/bundles/org.openhab.ui.habpanel/doc/habpanel.md"
   )
-  copy_dir_safe(
+  ExternalDocs.copy_dir_safe(
     File.join(RESOURCE_FOLDER, "openhab-webui/bundles/org.openhab.ui.habpanel/doc/images"),
     File.join(BASE_DIR, "docs/ui/habpanel/images")
   )
 
-  # openHABian Install Docs (excluding NEWSLOG.md)
-  copy_glob_safe(
-    File.join(RESOURCE_FOLDER, "openhabian/docs/*.md"),
-    File.join(BASE_DIR, "docs/installation"),
-    lambda { |f| File.basename(f) == "NEWSLOG.md" },
-    lambda { |fn| "https://github.com/openhab/openhabian/blob/main/docs/#{fn}" }
-  )
-  copy_dir_safe(
-    File.join(RESOURCE_FOLDER, "openhabian/docs/images"),
-    File.join(BASE_DIR, "docs/installation/images")
-  )
-
-  # Android Docs
-  copy_file_safe(
-    File.join(RESOURCE_FOLDER, "openhab-android/docs/USAGE.md"),
-    File.join(BASE_DIR, "docs/apps/android.md"),
-    "https://github.com/openhab/openhab-android/blob/main/docs/USAGE.md"
-  )
-  copy_dir_safe(
-    File.join(RESOURCE_FOLDER, "openhab-android/docs/images"),
-    File.join(BASE_DIR, "docs/apps/images")
-  )
-
-  # Garmin Docs
-  copy_file_safe(
-    File.join(RESOURCE_FOLDER, "openhab-garmin/docs/USAGE.md"),
-    File.join(BASE_DIR, "docs/apps/garmin/index.md"),
-    "https://github.com/openhab/openhab-garmin/blob/main/docs/USAGE.md"
-  )
-  copy_dir_safe(
-    File.join(RESOURCE_FOLDER, "openhab-garmin/docs/images"),
-    File.join(BASE_DIR, "docs/apps/garmin/images")
-  )
-
-  # SailfishOS Docs
-  copy_file_safe(
-    File.join(RESOURCE_FOLDER, "openhab-sailfishos/docs/USAGE.md"),
-    File.join(BASE_DIR, "docs/apps/sailfishos/index.md"),
-    "https://github.com/openhab/openhab-sailfishos/blob/main/docs/USAGE.md"
-  )
-  copy_dir_safe(
-    File.join(RESOURCE_FOLDER, "openhab-sailfishos/docs/images"),
-    File.join(BASE_DIR, "docs/apps/sailfishos/images")
-  )
-
-  # Alexa Docs
-  copy_file_safe(
-    File.join(RESOURCE_FOLDER, "openhab-alexa/docs/USAGE.md"),
-    File.join(BASE_DIR, "docs/ecosystem/alexa/index.md"),
-    "https://github.com/openhab/openhab-alexa/blob/main/docs/USAGE.md"
-  )
-  copy_dir_safe(
-    File.join(RESOURCE_FOLDER, "openhab-alexa/docs/images"),
-    File.join(BASE_DIR, "docs/ecosystem/alexa/images")
-  )
-
-  # Google Assistant Docs
-  copy_file_safe(
-    File.join(RESOURCE_FOLDER, "openhab-google-assistant/docs/USAGE.md"),
-    File.join(BASE_DIR, "docs/ecosystem/google-assistant/index.md"),
-    "https://github.com/openhab/openhab-google-assistant/blob/main/docs/USAGE.md"
-  )
-  copy_dir_safe(
-    File.join(RESOURCE_FOLDER, "openhab-google-assistant/docs/images"),
-    File.join(BASE_DIR, "docs/ecosystem/google-assistant/images")
-  )
+  # Apps, ecosystem & openHABian docs, which are maintained in their own repositories
+  ExternalDocs::SOURCES.each_key do |repository|
+    ExternalDocs.copy(repository, File.join(RESOURCE_FOLDER, repository), BASE_DIR)
+  end
 
   puts "  ✔ Copied ecosystem & apps documentation"
 
