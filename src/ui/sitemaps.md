@@ -151,7 +151,7 @@ Xtext Domain Specific Language and the sitemap file model can be found [here](ht
 The following element types may be used in a Sitemap definition file.
 
 | Element                                                        | Description                                                                                 |
-|-----------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+|----------------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | [Buttongrid](#element-type-buttongrid)                         | Renders a grid containing buttons.                                                          |
 | [Button](#element-type-button)                                 | Renders a button inside a Buttongrid that is used to send commands to a given Item.         |
 | [Chart](#element-type-chart)                                   | Adds a time-series chart object for [persisted](/docs/configuration/persistence.html) data. |
