@@ -1,6 +1,7 @@
 name: Fetch Docs Reusable
 # Generic action for fetching doc resources
 # This action is meant to be called by a detailed action for a specific repository, defining the necessary parameters.
+# Where the docs of each repository go is defined in scripts/lib/external_docs.rb.
 # This action is usually used to update stable documentation after the release of a new version from a specific repository.
 
 on:
@@ -17,114 +18,54 @@ on:
         required: false
         type: string
       base_source_repository:
-        description: The repository that holds the source resources to copy.
+        description: The repository that holds the source resources to copy. Has to be listed in `scripts/lib/external_docs.rb`.
         required: true
         type: string
       base_source_ref:
         description: The branch or tag ref that holds the source resources to copy.
         required: false
         type: string
-      base_folder:
-        description: The folder that holds the resources in the target repository.
-        required: true
-        type: string
-      base_file:
-        description: The default file name to rename as if `doc_base_file` defined. Defaults to `readme.md`.
-        default: readme.md
-        required: false
-        type: string
-      doc_base_name:
-        description: The doc file name prefix for lookup options.
-        required: false
-        type: string
-      doc_base_dir:
-        description: The doc directory path that holds the source resources to copy. Defaults to `/docs`.
-        default: /docs
-        required: false
-        type: string
-      doc_base_file:
-        description: The doc default file to rename as `base_file`.
-        required: false
-        type: string
-      doc_exclude_pattern:
-        description: A file name or pattern to exclude from the .md copy step (e.g., `README.md` or `*_test.md`).
-        required: false
-        type: string
-      image_base_dir:
-        description: The image directory path that holds the image resources. Defaults to `/images`.
-        default: /images
-        required: false
-        type: string
-      has_images:
-        description: If doc has images. Defaults to `false`.
-        default: false
-        required: false
-        type: boolean
-      is_self_contained:
-        description: If doc is self-contained. Defaults to `true`.
-        default: true
-        required: false
-        type: boolean
 
 jobs:
   fetchDocs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout main branch
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Checkout target branch
         uses: actions/checkout@v7
         with:
           ref: ${{ inputs.base_target_branch }}
+          path: target-branch
 
       - name: Checkout external repository
         uses: actions/checkout@v7
         with:
           repository: ${{ inputs.base_source_organization }}/${{ inputs.base_source_repository }}
-          path: ./external_repositories/${{ inputs.base_source_repository }}
+          path: external-repository
           ref: ${{ inputs.base_source_ref }}
 
-      - name: Initialize doc folder structure
-        run: mkdir -vp "${{ inputs.base_folder }}${{ inputs.has_images && inputs.image_base_dir || '' }}"
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '.ruby-version'
+          bundler-cache: false
 
-      # Remove existing doc resources if self-contained or doc file name prefix defined
-      - name: Remove existing doc resources
-        if: ${{ inputs.is_self_contained || inputs.doc_base_name }}
-        run: find $TARGET_DIR -iname "${{ inputs.doc_base_name }}*" -type f -exec rm -v {} \;
+      - name: Update docs in target branch
+        run: ruby scripts/fetch-external-doc.rb "$SOURCE_REPOSITORY" external-repository target-branch "$SOURCE_ORGANIZATION"
         env:
-          TARGET_DIR: ${{ inputs.base_folder }}
-
-      - name: Copy latest doc resources
-        run: |
-          if [ -z "${{ inputs.doc_exclude_pattern }}" ]; then
-            find $SOURCE_DIR -maxdepth 1 -iname "${{ inputs.doc_base_name }}*.md" -type f -exec cp -v {} $TARGET_DIR \;
-          else
-            find $SOURCE_DIR -maxdepth 1 -iname "${{ inputs.doc_base_name }}*.md" -not -iname "${{ inputs.doc_exclude_pattern }}" -type f -exec cp -v {} $TARGET_DIR \;
-          fi
-        env:
-          SOURCE_DIR: ./external_repositories/${{ inputs.base_source_repository }}${{ inputs.doc_base_dir }}
-          TARGET_DIR: ${{ inputs.base_folder }}
-
-      # Rename doc default file if parameter defined
-      - name: Rename doc default file
-        if: ${{ inputs.doc_base_file }}
-        run: mv -v ${{ inputs.doc_base_file }} ${{ inputs.base_file }}
-        working-directory: ${{ inputs.base_folder }}
-
-      # Copy image resources if has images
-      - name: Copy latest image resources
-        if: ${{ inputs.has_images }}
-        run: rsync -av --include='*/' --include='*.png' --include='*.svg' --include='*.bmp' --exclude='*' --prune-empty-dirs $SOURCE_DIR $TARGET_DIR
-        env:
-          SOURCE_DIR: ./external_repositories/${{ inputs.base_source_repository }}${{ inputs.doc_base_dir }}${{ inputs.image_base_dir }}/
-          TARGET_DIR: ${{ inputs.base_folder }}${{ inputs.image_base_dir }}/
-
-      - name: Remove external repository files
-        run: rm -rf ./external_repositories
+          SOURCE_REPOSITORY: ${{ inputs.base_source_repository }}
+          SOURCE_ORGANIZATION: ${{ inputs.base_source_organization }}
 
       # Create an automated pull request, if the resulting branch is ahead of the `base-target-branch`
       - name: Create pull request
         uses: peter-evans/create-pull-request@v8
         with:
+          path: target-branch
           commit-message: Automated ${{ inputs.base_source_repository }} Docs fetch
           committer: openHAB Bot <info@openhab.org>
           author: openHAB Bot <info@openhab.org>

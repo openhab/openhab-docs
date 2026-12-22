@@ -13,8 +13,3 @@ jobs:
     with:
       base_source_repository: openhab-android
       base_source_ref: ${{ github.event.client_payload.ref }}
-      base_folder: addons/uis/apps
-      base_file: android.md
-      doc_base_file: USAGE.md
-      has_images: true
-      is_self_contained: false
