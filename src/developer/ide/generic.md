@@ -23,7 +23,7 @@ will be available in your local repository and the demo project will be able to 
 ### Build project
 
 ::: warning
-Make sure you meet the prerequisites like the Java and Maven version. As of openHAB 5.x Java 21.x is required and at least mvn 3.8.6.
+Make sure you meet the prerequisites like the Java and Maven version. As of openHAB 5.x Java 21.x is required (Java 25 can be used, but is not officially supported for building) and at least mvn 3.9.6.
 :::
 
 Use Maven to build the projects you want to develop for. It is important to use the `mvn install` option to copy the artifact in your local repository.

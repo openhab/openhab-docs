@@ -34,6 +34,8 @@ openHABian is also available to kickstart your openHAB experience on existing De
 ## Prerequisites
 
 Make sure that you have an up to date **64-bit** OS with **Java 21** JVM platform installed on your host system.
+Java 21 is the recommended version, **Java 25** is supported as well.
+Other Java versions are not supported and openHAB will refuse to start.
 We recommended to use the openjdk package that comes with your Linux distribution.
 If in doubt, explicitly install a JVM based on OpenJDK.
 
@@ -47,7 +49,7 @@ Oracle Java is also suitable for most configurations, but it is not recommended 
 | [Azul Zulu](https://www.azul.com/downloads/?version=java-21-lts&package=jdk#zulu)    | Open source, fully certified Java SE compliant build of OpenJDK, embedded version optimized for ARM devices [available here](https://www.azul.com/downloads/#zulu) |                                                                                                                                                                                                                                                                                                               |
 | [Oracle Java](https://java.com/en/)                                                  | Full openHAB support on all platforms                                                                                                                              | [Licensing restrictions](https://www.infoq.com/news/2016/03/docker-java/), manual installation required on many Linux systems: [Ubuntu](https://help.ubuntu.com/community/Java), [Mint](https://community.linuxmint.com/tutorial/view/1091), and [Debian](https://wiki.debian.org/Java/Sun) are some examples |
 
-Please download and install the **64-bit version** of the **Java 21** version of the JVM.
+Please download and install the **64-bit version** of the **Java 21** (recommended) or **Java 25** version of the JVM.
 
 Check your current Java version by opening a command line console and typing `java -version`:
 
