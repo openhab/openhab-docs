@@ -5,6 +5,7 @@ title: Home Assistant Bridge - Bindings
 type: binding
 description: The Home Assistant Bridge binding (`hassbridge`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.hassbridge/README.md
+logo: "/logos/hassbridge.svg"
 install: manual
 children:
 - - doc/filtering
@@ -24,6 +25,8 @@ head:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # Home Assistant Bridge Binding
+
+<AddonLogo />
 
 The Home Assistant Bridge binding (`hassbridge`) connects to a Home Assistant instance via its native WebSocket API, exposing Home Assistant devices and entities as native openHAB Things, Channels, and Items with real-time, bi-directional synchronization.
 
