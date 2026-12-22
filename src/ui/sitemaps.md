@@ -5,8 +5,10 @@ title: Sitemaps
 # Sitemaps
 
 ::: tip
-Sitemaps have existed since the first versions of openHAB. Therefore you will probably encounter a lot of examples referring to them throughout the documentation and in older community discussions.
+Sitemaps have existed since the first versions of openHAB.
+Therefore you will probably encounter a lot of examples referring to them throughout the documentation and in older community discussions.
 ⚠️ **Keep in mind that the main UI is not currently able to display them**.
+Sitemaps are well suited for quick and simple configuration of a UI for mobile use, but have less capabilities.
 If you are a new user, it's probably a good idea to start [customizing your Overview page first](/docs/tutorial/auto_overview.html#customization-page-configuration).
 :::
 
@@ -17,11 +19,17 @@ This page is structured as follows:
 
 [[toc]]
 
-Sitemaps are text files with the `.sitemap` or `.sitemaps` extension, and are stored in the `$OPENHAB_CONF/sitemaps` directory.
-They can contain any number of sitemap definitions since openHAB 5.2.
-Sitemaps follow the syntax described in this article.
+Sitemaps can be defined through the UI, or in text files.
+The UI allows you to use UI controls for definition, or use the syntax of the text formats.
+You can switch between these different representations.
 
-For easy editing of sitemap definition files, we suggest to use one of the [openHAB supporting editors](/docs/configuration/editors.html).
+The text definitions can either be using a domain specific language (DSL) or [YAML](/docs/configuration/yaml.html).
+All documentation and examples on this page refer to the DSL syntax, but the concepts can be equally applied to other representation formats.
+
+DSL defined sitemaps can be stored in files with the `.sitemap` or `.sitemaps` extension in the `$OPENHAB_CONF/sitemaps` directory.
+They can contain any number of sitemap definitions since openHAB 5.2.
+
+For easy editing of DSL sitemap definition files, we suggest to use one of the [openHAB supporting editors](/docs/configuration/editors.html).
 These provide full IDE support for sitemap files, including syntax checking and auto-completion.
 
 The openHAB runtime distribution comes with a demo configuration package containing a sitemap file named [`demo.sitemap`](https://github.com/openhab/openhab-distro/blob/main/features/distro-resources/src/main/resources/sitemaps/demo.sitemap).
@@ -111,7 +119,7 @@ The `sitemap` element is **mandatory** in a Sitemap definition.
 This element shall be the first line in the sitemap file, and the following code block comprises the entire Sitemap definition.
 
 ```java
-sitemap <sitemapname> [label="<title of the main screen>"] {
+sitemap <sitemapname> [label="<title of the main screen>"] [icon=<iconref>] {
     [all sitemap elements]
 }
 ```
@@ -142,26 +150,27 @@ Xtext Domain Specific Language and the sitemap file model can be found [here](ht
 
 The following element types may be used in a Sitemap definition file.
 
-| Element                                  | Description                                                                               |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [Buttongrid](#element-type-buttongrid)   | Renders a grid containing buttons.                                                        |
-| [Button](#element-type-button)           | Renders a button inside a Buttongrid that is used to send commands to a given Item.       |
-| [Chart](#element-type-chart)             | Adds a time-series chart object for [persisted](persistence.html) data.                   |
-| [Colorpicker](#element-type-colorpicker) | Allows the user to choose a color from a color wheel.                                     |
-| [Colortemperaturepicker](#element-type-colortemperaturepicker) | Allows the user to choose a color temperature from a white color gradient. |
-| [Default](#element-type-default)         | Renders an Item in the default UI representation specified by the type of the given Item. |
-| [Frame](#element-type-frame)             | Establishes an area containing various other Sitemap elements.                            |
-| [Group](#element-type-group)             | Concentrates all elements of a given group in a nested block.                             |
-| [Image](#element-type-image)             | Renders an image given by an URL.                                                         |
-| [Input](#element-type-input)             | Renders an input field for text or numbers.                                               |
-| [Mapview](#element-type-mapview)         | Displays an OSM map based on a given Location Item.                                       |
-| [Selection](#element-type-selection)     | Provides a dropdown or modal popup presenting values to choose from for an Item.          |
-| [Setpoint](#element-type-setpoint)       | Renders a value between an increase and a decrease buttons.                               |
-| [Slider](#element-type-slider)           | Presents a value in a progress-bar-like slider.                                           |
-| [Switch](#element-type-switch)           | Renders an Item as an ON/OFF or multi-button switch.                                      |
-| [Text](#element-type-text)               | Renders an Item as text.                                                                  |
-| [Video](#element-type-video)             | Displays a video stream, given a direct URL.                                              |
-| [Webview](#element-type-webview)         | Displays the content of a webpage.                                                        |
+| Element                                                        | Description                                                                                 |
+|----------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| [Buttongrid](#element-type-buttongrid)                         | Renders a grid containing buttons.                                                          |
+| [Button](#element-type-button)                                 | Renders a button inside a Buttongrid that is used to send commands to a given Item.         |
+| [Chart](#element-type-chart)                                   | Adds a time-series chart object for [persisted](/docs/configuration/persistence.html) data. |
+| [Colorpicker](#element-type-colorpicker)                       | Allows the user to choose a color from a color wheel.                                       |
+| [Colortemperaturepicker](#element-type-colortemperaturepicker) | Allows the user to choose a color temperature from a white color gradient.                  |
+| [Default](#element-type-default)                               | Renders an Item in the default UI representation specified by the type of the given Item.   |
+| [Frame](#element-type-frame)                                   | Establishes an area containing various other Sitemap elements.                              |
+| [Group](#element-type-group)                                   | Concentrates all elements of a given group in a nested block.                               |
+| [Image](#element-type-image)                                   | Renders an image given by an URL.                                                           |
+| [Input](#element-type-input)                                   | Renders an input field for text or numbers.                                                 |
+| [Mapview](#element-type-mapview)                               | Displays an OSM map based on a given Location Item.                                         |
+| [Selection](#element-type-selection)                           | Provides a dropdown or modal popup presenting values to choose from for an Item.            |
+| [Setpoint](#element-type-setpoint)                             | Renders a value between an increase and a decrease buttons.                                 |
+| [Slider](#element-type-slider)                                 | Presents a value in a progress-bar-like slider.                                             |
+| [Switch](#element-type-switch)                                 | Renders an Item as an ON/OFF or multi-button switch.                                        |
+| [Text](#element-type-text)                                     | Renders an Item as text.                                                                    |
+| [Video](#element-type-video)                                   | Displays a video stream, given a direct URL.                                                |
+| [Webview](#element-type-webview)                               | Displays the content of a webpage.                                                          |
+| [Sitemap](#element-type-sitemap)                               | Renders a referenced sitemap nested into the current sitemap.                               |
 
 **Choosing the right element type:**
 Data presented by Sitemap elements will almost always originate from a referenced [Item](/docs/configuration/items.html).
@@ -173,8 +182,6 @@ This provides the flexibility to present Items in the way desired in your home a
 **General remarks on parameters:**
 
 - In the following definitions, parameters in `[square brackets]` are optional.
-
-- Parameters must be supplied in the order shown.
 
 - Common parameters, also known from [items definition](/docs/configuration/items.html#item-syntax):
   - `item` defines the name of the Item you want to present (e.g. `Temperature`), [more details](/docs/configuration/items.html#item-name).
@@ -208,7 +215,7 @@ sitemap demo label="My home automation" {
 
 UoM = [Units of Measurement](/docs/concepts/units-of-measurement.html)
 
-- Additional parameters such as `mappings` and `valuecolor` are described below.
+- Additional parameters such as `mappings`, `valuecolor` and `confirmCmd` are described below.
 
 ### Element Type 'Frame'
 
@@ -254,6 +261,9 @@ Presents data as normal text.
 Most Item types can be used; the values can be prepared and reformatted by using string formatters and transformations.
 Please refer to the documentation on [item State Presentation](/docs/configuration/items.html#state-presentation) for details.
 
+A Text element can be defined with or without child widgets.
+If defined with child widgets, clicking on the Text element will reveal a new view showing the defined child widgets.
+
 **Example:**
 
 ```java
@@ -272,6 +282,10 @@ A Group element can be defined with or without child widgets.
 
 If no child elements are defined, clicking on a Group element will reveal a new view showing all group items using the [Default](#element-type-default) element type.
 In this case, there is no way to override the parameters, change the default element type, change the order, use dynamic tags, or insert other elements (e.g. Chart, Image, Webview, etc) in the subframe generated by the Group element.
+
+The sorting of the members in the Group can be set as a global configuration with the `org.openhab.sitemap groupMembersSorting` configuration property (`Settings → System Services → Sitemap`).
+Allowed values are: empty (no sorting), `LABEL`, `NAME` or `METADATA`.
+If `METADATA` is used, the sorting will use the `widgetOrder` numeric metadata on the item, using the same logic as widget ordering in MainUI.
 
 If child widgets are defined, all Group Item children will not be shown anymore unless defined as a child widget.
 
@@ -568,6 +582,12 @@ Alternatively, the image file (e.g. YourImageFile.png) may be stored locally in 
 - `url` is the default URL from which to retrieve the image, if there is no associated Item or if the associated item's state is not a URL.
 - `refresh` is the refresh period of the image in milliseconds ("60000" for minutely updates).
 
+For security reasons, if `item` is used with a String Item containing the URL, the URL will only be used when whitelisted in the `org.openhab.sitemap allowedHosts` configuration property (`Settings → System Services → Sitemap`).
+An URL set in the `url` parameter does not need whitelisting.
+
+An Image element can be defined with or without child widgets.
+If defined with child widgets, clicking on the Image element will reveal a new view showing the defined child widgets.
+
 **Example:**
 
 ```java
@@ -596,6 +616,9 @@ An embedded and/or protected video is not supported.
 - `item` can refer to a String Item whose state is a URL to a video. Some clients may not (yet) consider `item`.
 - `url` is the default URL from which to retrieve the video if there is no associated Item or if the associated item's state is not a URL.
 - `encoding` should be set to "mjpeg" for an MJPEG video, or "HLS" for an HTTP Live Streaming playlist (file with .m3u8 extension).  If you omit the `encoding` parameter, openHAB will attempt to automatically select the correct format.
+
+For security reasons, if `item` is used with a String Item containing the URL, the URL will only be used when whitelisted in the `org.openhab.sitemap allowedHosts` configuration property (`Settings → System Services → Sitemap`).
+An URL set in the `url` parameter does not need whitelisting.
 
 **Example:**
 
@@ -655,6 +678,26 @@ See this [Tutorial](https://community.openhab.org/t/13761/1) for more details.
 - The visibility of multiple Chart objects may be toggled to simulate changing the Chart period; non-visible Chart widgets are NOT generated behind the scenes until they become visible.
 - When charting a group of item, make sure that every label is unique.
 
+### Element Type 'Sitemap'
+
+```java
+Sitemap [item=<itemname>] [name=<sitemapname>] [label="<labelname>"] [icon=<iconref>] [staticIcon=<iconref>]"
+```
+
+This element type will show a link to a sitemap.
+Clicking the link will navigate into the nested sitemap.
+Note the capital `S` in `Sitemap`, in contrast to the root `sitemap` element.
+
+- `name` if set, a link to the sitemap with that name will shown.
+- `item` if this is a String Item, the state of the Item will be used as the sitemap name to link to.
+
+**Example:**
+
+```java
+Sitemap name=myNestedSitemap label="Nested sitemap defined by name"
+Sitemap item=mySitemapItem label="Nested sitemap defined through item"
+```
+
 ## Mappings
 
 Mappings is an optional parameter for the [Switch](#element-type-switch) and [Selection](#element-type-selection) element types.
@@ -698,6 +741,53 @@ Icons are usable in Switch element but ignored in Selection element.
 In the sixth example above, as there are 2 commands provided separated by a colon, user interface will consider a press and release behavior, the first command (ON in the example) is sent to the item when the button is pressed and the second command (OFF in the example) is sent when the button is finally released.
 This behavior is only applicable for a `Switch` element.
 
+## Command Confirmation Dialog
+
+`confirmCmd` is an optional parameter for element types that can command an Item: [Switch](#element-type-switch), [Slider](#element-type-slider), [Selection](#element-type-selection), [Setpoint](#element-type-setpoint), [Colorpicker](#element-type-colorpicker), [Colortemperaturepicker](#element-type-colortemperaturepicker), [Button](#element-type-button), [Input](#element-type-input) and [Default](#element-type-default) element types.
+If set, a sitemap client UI will open a confirmation dialog when the control defined by the element is used to change the Item's state.
+The user is able to confirm or cancel the change.
+If the user cancels, the state of the Item will not be changed.
+This parameter may not be supported by all sitemap client UIs.
+
+In its basic form the parameter will show a default confirmation message:
+
+```java
+Switch item=DemoSwitch confirmCmd=true
+```
+
+The default message can be set in the sitemap `org.openhab.sitemap commandConfirmDialogMessage` configuration property (`Settings → System Services → Sitemap`), and will default to `Are you sure?` (translated to your local language).
+
+A specific message for the confirmation dialog can be defined by element:
+
+```java
+Switch item=DemoSwitch confirmCmd=[="Shall I do this?"]
+```
+
+Showing the confirmation dialog can be conditional, defined with rules analogous to rules for [Dynamic Sitemaps](#dynamic-sitemaps).
+The following example will only show a confirmation dialog when the current state of the Item is not `ON`.
+For a `Switch` Item this corresponds to showing the dialog when switching the Item `ON`.
+Note the condition is depending on the current state of the Item, not the target state.
+
+```java
+Switch item=DemoSwitch label="Confirm ON" confirmCmd=[!= ON]
+```
+
+The condition can be more complex and can depend on the state of other Items, for example:
+
+```java
+Slider item=DemoNumber label="Confirm DemoSwitch ON" confirmCmd=[DemoSwitch == ON]
+```
+
+Conditions can also be combined with a custom message:
+
+```java
+Switch item=DemoSwitch confirmCmd=[!= ON="Should I turn it on?"]
+```
+
+Command confirmation dialogs are not compatible with `Switch` or `Button` widgets with a `release` parameter.
+Specific UIs may react differently when both `confirmCmd` and a `release` mapping are set.
+BasicUI will show the widget but the widget will be unresponsive.
+
 ## Dynamic Sitemaps
 
 All Sitemap elements can be configured to be hidden, color highlighted or to have a [dynamic icon](/docs/configuration/items.html#dynamic-icons), depending on certain Item states.
@@ -716,7 +806,7 @@ If the parameter is not provided, the default is to display the Item.
 Visibility syntax:
 
 ```java
-visibility=[item_name operator value, item_name operator value AND item_name operator value, ... ]
+visibility=[item_name operator argument, item_name operator argument AND item_name operator argument, ... ]
 ```
 
 You can set as many conditions as you want.
@@ -728,6 +818,11 @@ Of course, it is possible to reference a different item in each comparison.
 Note that `item_name` and `operator` are both optional.
 If `item_name` is not provided, the Item name will default to the current Item.
 If an operator is not specified, the operator will default to `==`.
+
+If you specify an `item_name` but omit the `operator`, put a space between the `item_name` and the `argument` to avoid ambiguous syntax.
+E.g. `visibility=[Temp-1]`, where the `item_name` is `Temp`, the `argument` is `-1` and the operator is implied as `==`, will be rejected, as it could be interpreted to be an `argument` equal to `Temp-1` as well.
+Write `visibility=[Temp -1]` or `visibility=[Temp==-1]` instead.
+If it is meant to be interpreted as an `argument`, put quotes around it: `visibility=["Temp-1"]`.
 
 Valid comparison operators are:
 
@@ -759,9 +854,9 @@ The icon may be tinted depending on the state as well.
 **Label, Value and Icon Color Syntax:**
 
 ```java
-labelcolor=[item_name operator value = "color", item_name operator value AND item_name operator value = "color", ... ]
-valuecolor=[item_name operator value = "color", item_name operator value AND item_name operator value = "color", ... ]
-iconcolor=[item_name operator value = "color", item_name operator value AND item_name operator value = "color",... ]
+labelcolor=[item_name operator argument = "color", item_name operator argument AND item_name operator argument = "color", ... ]
+valuecolor=[item_name operator argument = "color", item_name operator argument AND item_name operator argument = "color", ... ]
+iconcolor=[item_name operator argument = "color", item_name operator argument AND item_name operator argument = "color",... ]
 ```
 
 You can set as many conditions as you want, along with a color for each condition.
@@ -861,7 +956,7 @@ The `icon` parameter can be used to provide conditional rules.
 Extended icon syntax:
 
 ```java
-icon=[item_name operator value = icon, item_name operator value AND item_name operator value = icon, ... ]
+icon=[item_name operator argument = icon, item_name operator argument AND item_name operator argument = icon, ... ]
 ```
 
 You can set as many conditions as you want, along with a reference to an icon for each condition.
@@ -943,5 +1038,3 @@ Explanation:
 
 - DateTime comparisons are relative to the current time and specified in seconds.
     So the expression `Lights_On_Time > 300` will return true if the DateTime Item is set to a value that's newer than the past 5 minutes (300 seconds).
-
-- Further examples for defining Sitemaps can be found in our [openHAB-Samples](https://github.com/openhab/openhab/wiki/Samples-Sitemap-Definitions) section.
