@@ -49,11 +49,15 @@ module ExternalDocs
     }
   }.freeze
 
-  # Copies the docs of a repository from its checkout in source_dir to the docs in target_dir
-  def self.copy(repository, source_dir, target_dir)
+  # Files of an images folder that are copied
+  IMAGE_EXTENSIONS = %w[.bmp .gif .jpeg .jpg .png .svg .webp].freeze
+
+  # Copies the docs of a repository from its checkout in source_dir to the docs in target_dir.
+  # The organization is the one the checkout comes from, it is used for the source and edit links.
+  def self.copy(repository, source_dir, target_dir, organization = "openhab")
     source = SOURCES.fetch(repository)
     docs_dir = File.join(source_dir, "docs")
-    source_url = ->(file) { "https://github.com/openhab/#{repository}/blob/main/docs/#{file}" }
+    source_url = ->(file) { "https://github.com/#{organization}/#{repository}/blob/main/docs/#{file}" }
 
     source[:files].each do |file, target|
       if file.include?("*")
@@ -65,22 +69,48 @@ module ExternalDocs
       end
     end
     copy_dir_safe(File.join(docs_dir, "images"), File.join(target_dir, source[:images]))
+    replace_organization(repository, source, target_dir, organization) unless organization == "openhab"
+  end
+
+  # The docs may define their source link themselves, which then points to openhab even in a fork
+  def self.replace_organization(repository, source, target_dir, organization)
+    source[:files].each do |file, target|
+      pages = file.include?("*") ? Dir.glob(File.join(target_dir, target, file)) : [File.join(target_dir, target)]
+      pages.each do |page|
+        content = File.read(page)
+        # Only the frontmatter is changed, links in the text are kept
+        updated = content.sub(/\A---\n.*?^---$/m) do |frontmatter|
+          frontmatter.gsub(%r{^(source|edit): https://github\.com/openhab/#{repository}/}) do
+            "#{$1}: https://github.com/#{organization}/#{repository}/"
+          end
+        end
+        File.write(page, updated) unless updated == content
+      end
+    end
   end
 
   # Replaces the docs of a repository in target_dir, see copy
-  def self.update(repository, source_dir, target_dir)
+  def self.update(repository, source_dir, target_dir, organization = "openhab")
     source = SOURCES.fetch(repository)
-    missing = source[:files].keys.select { |file| Dir.glob(File.join(source_dir, "docs", file)).empty? }
+    # Branches with the old structure have no docs folder, updating them would add pages that are never built
+    raise "No docs folder in #{target_dir}, only the VitePress structure is supported" unless Dir.exist?(File.join(target_dir, "docs"))
+
+    missing = source[:files].keys.select { |file| Dir.glob(File.join(source_dir, "docs", file)).none? { |path| regular_file?(path) } }
     raise "Missing in the docs of #{repository}: #{missing.join(', ')}" unless missing.empty?
 
     source[:replaces].each do |pattern|
       FileUtils.rm_rf(Dir.glob(File.join(target_dir, pattern)))
     end
-    copy(repository, source_dir, target_dir)
+    copy(repository, source_dir, target_dir, organization)
+  end
+
+  # Symlinks are not followed, as they could point to files outside of the source repository
+  def self.regular_file?(path)
+    File.file?(path) && !File.symlink?(path)
   end
 
   def self.copy_file_safe(src, dst, source_url = nil)
-    if File.exist?(src)
+    if regular_file?(src)
       FileUtils.mkdir_p(File.dirname(dst))
       if File.extname(src).downcase == ".md" && source_url
         process_markdown(File.dirname(src), File.basename(src), File.dirname(dst), source_url, File.basename(dst))
@@ -95,9 +125,22 @@ module ExternalDocs
   end
 
   def self.copy_dir_safe(src, dst)
-    if Dir.exist?(src)
+    if Dir.exist?(src) && !File.symlink?(src)
       FileUtils.mkdir_p(dst)
-      FileUtils.cp_r(File.join(src, "."), dst)
+      # "**" does not descend into symlinked folders
+      Dir.glob("**/*", base: src).each do |file|
+        path = File.join(src, file)
+        next if File.directory?(path)
+
+        unless regular_file?(path) && IMAGE_EXTENSIONS.include?(File.extname(file).downcase)
+          warn "    ⚠️ Skipped, not an image: #{path}"
+          next
+        end
+
+        target_file = File.join(dst, file)
+        FileUtils.mkdir_p(File.dirname(target_file))
+        FileUtils.cp(path, target_file)
+      end
       puts "    ✔ Copied directory #{src} -> #{dst}"
     else
       warn "    ⚠️ Source directory does not exist: #{src}"
@@ -106,7 +149,7 @@ module ExternalDocs
 
   def self.copy_glob_safe(pattern, dst_dir, exclude_fn = nil, source_url_fn = nil)
     Dir.glob(pattern).each do |file|
-      next if File.directory?(file)
+      next unless regular_file?(file)
       next if exclude_fn && exclude_fn.call(file)
 
       relative_path = File.basename(file)

@@ -5,11 +5,11 @@
 
 require_relative "lib/external_docs"
 
-repository, source_dir, target_dir = ARGV
+repository, source_dir, target_dir, organization = ARGV
 
-unless ARGV.size == 3 && ExternalDocs::SOURCES.key?(repository) && Dir.exist?(source_dir) && Dir.exist?(target_dir)
-  abort "Usage: ruby scripts/fetch-external-doc.rb <repository> <checkout of the repository> <checkout of the docs>\n" \
+unless (3..4).cover?(ARGV.size) && ExternalDocs::SOURCES.key?(repository) && Dir.exist?(source_dir) && Dir.exist?(target_dir)
+  abort "Usage: ruby scripts/fetch-external-doc.rb <repository> <checkout of the repository> <checkout of the docs> [organization]\n" \
         "Repositories: #{ExternalDocs::SOURCES.keys.join(', ')}"
 end
 
-ExternalDocs.update(repository, source_dir, target_dir)
+ExternalDocs.update(repository, source_dir, target_dir, organization || "openhab")

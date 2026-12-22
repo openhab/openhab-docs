@@ -56,9 +56,10 @@ jobs:
           bundler-cache: false
 
       - name: Update docs in target branch
-        run: ruby scripts/fetch-external-doc.rb "$SOURCE_REPOSITORY" external-repository target-branch
+        run: ruby scripts/fetch-external-doc.rb "$SOURCE_REPOSITORY" external-repository target-branch "$SOURCE_ORGANIZATION"
         env:
           SOURCE_REPOSITORY: ${{ inputs.base_source_repository }}
+          SOURCE_ORGANIZATION: ${{ inputs.base_source_organization }}
 
       # Create an automated pull request, if the resulting branch is ahead of the `base-target-branch`
       - name: Create pull request
