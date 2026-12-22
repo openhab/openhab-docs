@@ -582,7 +582,8 @@ Alternatively, the image file (e.g. YourImageFile.png) may be stored locally in 
 - `url` is the default URL from which to retrieve the image, if there is no associated Item or if the associated item's state is not a URL.
 - `refresh` is the refresh period of the image in milliseconds ("60000" for minutely updates).
 
-For security reasons, if `item` is used with with a String Item containing the URL, the URL will only be used when whitelisted in the `org.openhab.sitemap allowedHosts` configuration property (`Settings → System Services → Sitemap`).
+For security reasons, if `item` is used with a String Item containing the URL, the URL will only be used when whitelisted in the `org.openhab.sitemap allowedHosts` configuration property (`Settings → System Services → Sitemap`).
+An URL set in the `url` parameter does not need whitelisting.
 
 An Image element can be defined with or without child widgets.
 If defined with child widgets, clicking on the Image element will reveal a new view showing the defined child widgets.
@@ -616,7 +617,8 @@ An embedded and/or protected video is not supported.
 - `url` is the default URL from which to retrieve the video if there is no associated Item or if the associated item's state is not a URL.
 - `encoding` should be set to "mjpeg" for an MJPEG video, or "HLS" for an HTTP Live Streaming playlist (file with .m3u8 extension).  If you omit the `encoding` parameter, openHAB will attempt to automatically select the correct format.
 
-For security reasons, if `item` is used with with a String Item containing the URL, the URL will only be used when whitelisted in the `org.openhab.sitemap allowedHosts` configuration property (`Settings → System Services → Sitemap`).
+For security reasons, if `item` is used with a String Item containing the URL, the URL will only be used when whitelisted in the `org.openhab.sitemap allowedHosts` configuration property (`Settings → System Services → Sitemap`).
+An URL set in the `url` parameter does not need whitelisting.
 
 **Example:**
 

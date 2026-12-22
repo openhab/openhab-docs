@@ -140,7 +140,8 @@ module.exports = [
               { text: 'Rules', link: '/docs/configuration/yaml/rules' },
               { text: 'Rule Templates', link: '/docs/configuration/yaml/ruletemplates' },
               { text: 'Pages', link: '/docs/configuration/yaml/pages' },
-              { text: 'Widgets', link: '/docs/configuration/yaml/widgets' }
+              { text: 'Widgets', link: '/docs/configuration/yaml/widgets' },
+              { text: 'Sitemaps', link: '/docs/configuration/yaml/sitemaps' }
             ]
           }
         ]
