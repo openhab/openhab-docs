@@ -5,6 +5,7 @@ title: E3/DC - Bindings
 type: binding
 description: This binding integrates [E3/DC](https://www.e3dc.com/) home power plants over the RSCP interface.
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.e3dc/README.md
+logo: "/logos/e3dc.svg"
 install: manual
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.binding.e3dc/README.md
 head:
@@ -19,6 +20,8 @@ head:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # E3/DC Binding
+
+<AddonLogo />
 
 This binding integrates [E3/DC](https://www.e3dc.com/) home power plants over the RSCP interface.
 RSCP is the manufacturer's own protocol, so the binding controls far more than the Modbus interface offers, including the battery power settings and the individual wallboxes.
