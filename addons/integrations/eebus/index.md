@@ -5,6 +5,7 @@ title: EEBus Add-on - System Integrations
 type: io
 description: This add-on lets openHAB present itself as an [EEBus](https://www.eebus.org/) Controllable System (CS) on the local
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.io.eebus/README.md
+logo: "/logos/eebus.png"
 install: manual
 edit: https://github.com/openhab/openhab-addons/edit/main/bundles/org.openhab.io.eebus/README.md
 head:
@@ -19,6 +20,8 @@ head:
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
 
 # EEBus Add-on
+
+<AddonLogo />
 
 This add-on lets openHAB present itself as an [EEBus](https://www.eebus.org/) Controllable System (CS) on the local
 network, backed by the [jEEBus](https://www.openmuc.org/eebus/) SHIP/SPINE implementation from Fraunhofer ISE /
