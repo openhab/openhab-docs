@@ -191,7 +191,9 @@ This provides the flexibility to present Items in the way desired in your home a
 - When an [Item](/docs/configuration/items.html) is defined, you have the opportunity to assign a label and/or an icon at that point.
     If no label or icon are specified in the Sitemap, then the label and/or icon you assigned to the Item will be displayed.
     Setting a value for `label` or `icon`  or `staticIcon` of a Sitemap element will override the values defined for the linked Item.
-    There is an exception for chart, image, video, mapview and webview Sitemap elements: the item label is ignored and only the value of `label` is considered for the label.
+    For `icon` or `staticIcon`, use `none` to show no icon, hiding the icon defined on the Item.
+    An empty string is not a valid icon.
+    There is an exception for chart, image, video, mapview, webview and buttongrid Sitemap elements: the item label is ignored and only the value of `label` is considered for the label.
 
 - The parameters `icon` and `staticIcon` are exclusive; both allow choosing the icon to show next to the element but `staticIcon` also indicates not to try to create a dynamic icon (using the current state of a linked item). The value of these two parameters can optionally be enclosed in double quotes.
 
@@ -337,6 +339,7 @@ This is a typical element for simulating a remote control, for example.
 
 - (deprecated) `item` commands triggered by the buttons are sent to the item identified by this parameter. This parameter is only required if the `buttons` parameter is also used.
 - `label` if set, a header row will be displayed containing this label and the icon.
+    Note the `label` will not default to the `item` label.
 - (deprecated) `buttons` defines the position of each button within the grid and the command associated with each button; provided as an array.
 
 When buttons are defined by the `buttons` parameter, all buttons are linked to the same Item and a command can only be sent to that item when one button is clicked (and not when it is pressed and released); buttons never appear as selected, they do not display the current state of the linked Item.
@@ -448,9 +451,9 @@ Slider item=<itemname> [label="<labelname>"] [icon=<iconref>] [staticIcon=<iconr
 This type presents a value as a user-adjustable control which slides from left (0) to right (100).
 
 - `switchSupport` is a parameter without an assignment.
-  - Android app: If specified, a short press on the item row (except the slider itself) switches the item `ON` or `OFF`.
+  - Android and iOS apps: If specified, a short press on the item row (except the slider itself) switches the item `ON` or `OFF`.
+  - Apple Watch app: a separate toggle is shown above the slider.
   - This parameter has no effect in other UIs.
-
 - `minValue` (defaults to 0) and `maxValue` (defaults to 100) limit the possible range of the value (both included in the range).
 - `step` (defaults to 1) defines the distance between two possible/selectable datapoints on the slider.
 - `releaseOnly`: If specified, the new value is only sent on releasing the slider. Otherwise values are sent while sliding.
@@ -538,6 +541,7 @@ The content of a webpage will be presented live on your user interface next to o
 Please be aware that Webview elements are not usable by all user interface options.
 
 - `label` if set, a header row will be displayed containing this label and the icon.
+    Note the `label` will not default to the `item` label.
 - `height` is the number of element rows to fill.
 
 **Example:**
@@ -557,6 +561,7 @@ Mapview item=<itemname> [label="<labelname>"] [icon=<iconref>] [staticIcon=<icon
 Displays an [OSM](https://www.openstreetmap.org) map based on a given Location Item.
 
 - `label` if set, a header row will be displayed containing this label and the icon.
+    Note the `label` will not default to the `item` label.
 - `height` is the number of element rows to fill.
 
 **Example:**
@@ -578,6 +583,7 @@ The image must be available on a reachable website or webserver without password
 Alternatively, the image file (e.g. YourImageFile.png) may be stored locally in the $OPENHAB_CONF/html folder, and will be accessible through the static route, `https://<my.openHAB.device>:8080/static/YourImageFile.png`.
 
 - `label` if set, a header row will be displayed containing this label and the icon.
+    Note the `label` will not default to the `item` label.
 - `item` can refer to either an Image Item whose state is the raw data of the image, or a String Item whose state is an URL that points to an image. Some clients may not (yet) consider `item`.
 - `url` is the default URL from which to retrieve the image, if there is no associated Item or if the associated item's state is not a URL.
 - `refresh` is the refresh period of the image in milliseconds ("60000" for minutely updates).
@@ -613,6 +619,7 @@ An embedded and/or protected video is not supported.
 :::
 
 - `label` if set, a header row will be displayed containing this label and the icon.
+    Note the `label` will not default to the `item` label.
 - `item` can refer to a String Item whose state is a URL to a video. Some clients may not (yet) consider `item`.
 - `url` is the default URL from which to retrieve the video if there is no associated Item or if the associated item's state is not a URL.
 - `encoding` should be set to "mjpeg" for an MJPEG video, or "HLS" for an HTTP Live Streaming playlist (file with .m3u8 extension).  If you omit the `encoding` parameter, openHAB will attempt to automatically select the correct format.
@@ -639,29 +646,23 @@ period=xxxx [service="<service>"] [legend=true/false] [forceasitem=true/false] [
 Adds a time-series chart object for the display of logged data.
 
 - `label` if set, a header row will be displayed containing this label and the icon.
-
+    Note the `label` will not default to the `item` label.
 - `refresh` defines the refresh period of the Image (in milliseconds).
-
 - `service` sets the persistence service to use.
     If no service is specified, openHAB will use the first queryable persistence service it finds.
     Therefore, for an installation with only a single persistence service, this is not required.
-
 - `period` is the scale of the time axis.
     The time axis can be either entirely in the past ending at the present time, entirely in the future starting at the present time, or partly in the past and partly in the future around the present time.
     To do this, the value can be composed of two parts separated by the "-" character, the value before the "-" is then the scale in the past and the value after the "-" is the scale in the future.
     Valid values before and after the central character "-" are `h, 2h, 3h, ..., D, 2D, 3D, ..., W, 2W, 3W, ..., M, 2M, 3M, ..., Y, 2Y, ...` and any valid duration following the ISO8601 duration notation such as `P1Y6M` for the last year and a half or `PT1H30M` for the last hour and a half.
     If only a period is provided, i.e. without the final "-" character or without anything after the "-" character, only a period in the past is taken into account.
-
 - `legend` is used to show or to hide the chart legend.
     Valid values are `true` (always show the legend) and `false` (never show the legend).
     If this parameter is not set, the legend is hidden if there is only one chart series.
-
 - `forceasitem` is used to show the value of a `Group` instead of showing a graph for each member (which is the default).
-
 - `yAxisDecimalPattern` is used to format the values on the y axis.
     It accepts [DecimalFormat](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/text/DecimalFormat.html).
     For example with `#.##` a number has to decimals.
-
 - `interpolation` is used to change how the line is drawn between 2 datapoints.
     By default, a horizontal line (step) will be drawn between 2 datapoints of `Switch` or `Contact` items.
     All other item types will have a line (linear) connecting the datapoints.
