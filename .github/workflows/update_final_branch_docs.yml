@@ -39,6 +39,12 @@ jobs:
       - name: Run prepare-docs
         run: ruby scripts/prepare-docs.rb --no-placeholders
 
+      # pinning to digest to mitigate possible supply chain attack and to keep the output reproducible
+      - name: Compress PNG images
+        uses: docker://ghcr.io/oxipng/oxipng:v10.2.1@sha256:5dec3e14566814807780eda0c7732fd77f2ce4fc12878ba71af9b408e97b3eb2
+        with:
+          args: -o 2 --strip safe --quiet -r docs images addons
+
       - name: Configure Git
         run: |
           git config --global user.name "openhab-bot"
