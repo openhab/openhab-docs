@@ -139,6 +139,7 @@ This workflow:
 1. Runs automatically on pushes to the `main` branch, or on a nightly cron schedule.
 1. Clones both the `main` and `final` branches.
 1. Runs the Ruby pipeline (`ruby scripts/fetch-external-content.rb` and `ruby scripts/prepare-docs.rb --no-placeholders`).
+1. Losslessly compresses all PNG images using [oxipng](https://github.com/oxipng/oxipng).
 1. Commits the updated documentation and assets to the `final` branch.
 
 Commits pushed to the `final` branch automatically trigger our website hosting service to redeploy the preview/next documentation.
