@@ -3,7 +3,7 @@ id: dreame
 label: Dreame
 title: Dreame - Bindings
 type: binding
-description: This binding integrates supported Dreame robotic vacuums and Dreame or MOVA robotic lawn mowers with openHAB through
+description: This binding integrates supported Dreame and MOVA robotic vacuums and robotic lawn mowers with openHAB through
 source: https://github.com/openhab/openhab-addons/blob/main/bundles/org.openhab.binding.dreame/README.md
 logo: "/logos/dreame.svg"
 install: manual
@@ -14,7 +14,7 @@ head:
       content: "Dreame - Bindings"
   - - meta
     - property: og:description
-      content: "This binding integrates supported Dreame robotic vacuums and Dreame or MOVA robotic lawn mowers with openHAB through"
+      content: "This binding integrates supported Dreame and MOVA robotic vacuums and robotic lawn mowers with openHAB through"
 ---
 
 <!-- Attention authors: Do not edit directly. Please add your changes to the appropriate source repository -->
@@ -23,7 +23,7 @@ head:
 
 <AddonLogo />
 
-This binding integrates supported Dreame robotic vacuums and Dreame or MOVA robotic lawn mowers with openHAB through
+This binding integrates supported Dreame and MOVA robotic vacuums and robotic lawn mowers with openHAB through
 the Dreamehome or MOVAhome cloud.
 It uses the selected cloud service for authentication, discovery, commands, periodic status polling and MQTT live updates.
 
@@ -37,13 +37,13 @@ It uses the selected cloud service for authentication, discovery, commands, peri
 
 ## Vacuum Support
 
-The binding recognizes model identifiers in the `dreame.vacuum.*` family as vacuum candidates.
+The binding recognizes `dreame.vacuum.*` and `mova.vacuum.*` model identifiers returned by the Dreamehome or MOVAhome cloud as vacuum candidates.
 Discovery of the L50 Ultra Pro (`dreame.vacuum.r9445d`) has been confirmed by a community tester.
 MQTT subscription and reception during cleaning, pause and return-to-dock have also been confirmed.
 Cleaning, pause, return-to-dock and charging codes have been correlated with a community test on this model.
-Discovery offers a separate `vacuum` Thing in the inbox. Models with a protocol mapping in the
-[Home Assistant Dreame integration](https://github.com/foXaCe/dreame-vacuum/blob/main/docs/supported_devices.md)
-use the common Dreame property and action mappings and open an MQTT subscription with the existing account credentials
+Discovery offers a separate `vacuum` Thing in the inbox. The binding's model list draws on the
+[Dreame Vacuum device reference](https://dv.tasshack.com/guide/more/supported-devices).
+Models supported by the binding use the common Dreame property and action mappings and open an MQTT subscription with the existing account credentials
 and TLS settings. Other vacuum candidates remain visible in discovery, but their Thing reports that no verified protocol mapping exists.
 A supported Thing starts as `UNKNOWN` until valid device status arrives.
 Mower Things continue to use their existing discovery, commands and MQTT processing.
@@ -175,7 +175,7 @@ status remain numeric until their code meanings are confirmed.
 Unknown state codes are preserved as `UNKNOWN_<code>`.
 Device-state codes 19 and above differ between older and newer Dreame protocol variants. The binding selects the state
 schema from the model and, for transitional models, the firmware build using the `NEW_STATE` capability in the
-[reference device database](https://github.com/Tasshack/dreame-vacuum/blob/8556ef85132c3d73a5288dd00738636392dac633/custom_components/dreame_vacuum/dreame/const.py).
+[reference device database](https://github.com/Tasshack/dreame-vacuum/blob/fb5d3754fa1cef4247f6506cae5dd6731cbf0477/custom_components/dreame_vacuum/dreame/const.py).
 The corresponding old and new state tables follow the
 [reference state mapping](https://github.com/Tasshack/dreame-vacuum/blob/8556ef85132c3d73a5288dd00738636392dac633/custom_components/dreame_vacuum/dreame/types.py).
 Unknown models use the new schema, while unmapped values remain visible as `UNKNOWN_<code>`.
