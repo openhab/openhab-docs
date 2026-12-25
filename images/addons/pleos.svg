@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Rounded background tile -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#1B365D"/>
+
+  <!-- Brand title "P l e o s" -->
+  <text x="256" y="138" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="92" fill="#FFFFFF">P l e o s</text>
+
+  <!-- Telemetry signal waves -->
+  <path d="M184 216a104 104 0 0 1 144 0" fill="none" stroke="#38BDF8" stroke-width="18" stroke-linecap="round"/>
+  <path d="M216 252a60 60 0 0 1 80 0" fill="none" stroke="#7DD3FC" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Stylized modern EV/car silhouette -->
+  <path d="M120 344l32-64c8-16 24-24 40-24h128c16 0 32 8 40 24l32 64v72a16 16 0 0 1-16 16h-16a16 16 0 0 1-16-16v-16H168v16a16 16 0 0 1-16 16h-16a16 16 0 0 1-16-16v-72z" fill="#FFFFFF"/>
+
+  <!-- Windshield -->
+  <path d="M168 280h176l20 48H148l20-48z" fill="#1B365D"/>
+
+  <!-- Headlights -->
+  <rect x="140" y="352" width="48" height="20" rx="10" fill="#38BDF8"/>
+  <rect x="324" y="352" width="48" height="20" rx="10" fill="#38BDF8"/>
+
+  <!-- Telemetry data bar on grille -->
+  <rect x="216" y="356" width="80" height="12" rx="6" fill="#94A3B8"/>
+</svg>
