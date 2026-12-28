@@ -9580,6 +9580,11 @@
     "label": "Tedee Lock"
   },
   {
+    "bindingId": "tedee",
+    "id": "tedee:keypad",
+    "label": "Tedee Keypad"
+  },
+  {
     "bindingId": "telegram",
     "id": "telegram:telegramBot",
     "label": "Telegram Bot"
