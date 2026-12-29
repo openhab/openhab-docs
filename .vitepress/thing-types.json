@@ -2080,6 +2080,26 @@
     "label": "EcoFlow PowerStream"
   },
   {
+    "bindingId": "ecoflow",
+    "id": "ecoflow:stream-microinverter",
+    "label": "EcoFlow STREAM Micro Inverter"
+  },
+  {
+    "bindingId": "ecoflow",
+    "id": "ecoflow:stream-ac",
+    "label": "EcoFlow STREAM AC"
+  },
+  {
+    "bindingId": "ecoflow",
+    "id": "ecoflow:stream-max",
+    "label": "EcoFlow STREAM Max"
+  },
+  {
+    "bindingId": "ecoflow",
+    "id": "ecoflow:stream-pro",
+    "label": "EcoFlow STREAM Pro/Ultra"
+  },
+  {
     "bindingId": "ecotouch",
     "id": "ecotouch:geo",
     "label": "Waterkotte EcoTouch Geo"
