@@ -5105,6 +5105,16 @@
     "label": "RouterOS Wireless Client"
   },
   {
+    "bindingId": "mikrotik",
+    "id": "mikrotik:kidControl",
+    "label": "Kid Control"
+  },
+  {
+    "bindingId": "mikrotik",
+    "id": "mikrotik:device",
+    "label": "LAN Device"
+  },
+  {
     "bindingId": "milight",
     "id": "milight:rgbv2Led",
     "label": "Color Bulb (old)"
