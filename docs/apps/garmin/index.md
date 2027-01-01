@@ -105,7 +105,7 @@ Once the app is installed, you can configure the following settings by opening i
 | Setting                           | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |-----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **URL (e.g. `https://yourhost:yourport`). Note: HTTP works only on iOS; Android requires HTTPS with a valid certificate. For myopenhab.org, use `https://home.myopenhab.org`.** | Your openHAB URL. See [Connectivity](#connectivity) and [Using myopenHAB](#using-myopenhab) for details.                                                                                                                                                                                                                                                                      |
-| **Sitemap Name**                  | Name of the sitemap to display. See [Sitemap Setup](#sitemap-setup) for details.                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Sitemap Name**                  | Name of the sitemap to display (not its filename). See [Sitemap Setup](#sitemap-setup) for details.                                                                                                                                                                                                                                                                                                                                                                   |
 | **Enable this option if your openHAB installation supports the JSON-based REST API for sending commands.** | Enabled by default. When enabled, the app uses the JSON-based REST API to send commands. See [Sending Commands](#sending-commands) for details.                                                                                                                                                                                                                                                                                                                              |
 | **Webhook Identifier – A way to send commands if the JSON-based REST API is not available. See the documentation for setup instructions.** | If your openHAB version does not support the JSON-based REST API, you can disable the setting above and configure a custom webhook instead to send commands. See [Sending Commands](#sending-commands) for details.                                                                                                                                                                                                                                                                              |
 | **User Name (Basic Authentication)** | For basic authentication (used for [myopenHAB](#using-myopenhab), see below)                                                                                                                                                                                                                                                                                                                                                                                          |
@@ -336,18 +336,21 @@ Then enter the Webhook ID (`d1097152a4`) in the app settings:
 
 Check the [Sitemaps documentation](/docs/ui/sitemaps.html) to learn more about how sitemaps work.
 
-The sitemap name configured in the app must match the filename of the sitemap, excluding the `.sitemap` extension.
-For example, if the file is named `garmin_demo.sitemap`, set the sitemap name in the app settings to `garmin_demo`.
-
-When creating the sitemap through the UI, the sitemap name configured in the app is `uicomponents_` + sitemap name.
-For example, if the sitemap is named `Garmin_Demo` in the UI, set the sitemap name in the app settings to `uicomponents_Garmin_Demo`.
-
-The label defined within the sitemap file is displayed in the app UI, such as in glances and other views.
+The sitemap name configured in the app must match the name declared in the sitemap definition, not its filename. For file-based sitemaps, this is the name following the `sitemap` keyword.
 
 ```java
 sitemap garmin_demo label="My Home" {
 }
 ```
+
+In this example, set the sitemap name in the app settings to `garmin_demo`.
+
+Ensure that declared sitemap names are unique within your openHAB installation. If multiple definitions declare the same name, openHAB may serve an unexpected sitemap.
+
+When creating the sitemap through the UI, the sitemap name configured in the app is `uicomponents_` + sitemap name.
+For example, if the sitemap is named `Garmin_Demo` in the UI, set the sitemap name in the app settings to `uicomponents_Garmin_Demo`.
+
+The label defined within the sitemap definition is displayed in the app UI, such as in glances and other views.
 
 ### Supported Elements
 
