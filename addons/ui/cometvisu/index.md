@@ -267,6 +267,8 @@ String Logger
 </rsslog>
 ```
 
+*   Access: reading the log needs the user role, like reading Items through the REST API. If "Implicit User Role" is turned off in the API Security settings, the CometVisu only shows the log to clients in the "Trusted Networks".
+
 *   Fill the log from a rule:
 
 ```
